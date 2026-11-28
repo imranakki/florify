@@ -10,3 +10,4 @@ models/**/*.bin
 models/**/*.pt
 models/**/*.joblib
 data/raw/goemotions/
+data/raw/web/
