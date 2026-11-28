@@ -1,0 +1,11 @@
+{
+  "train_rows": 43410,
+  "train_duplicate_texts": 184,
+  "validation_rows": 5426,
+  "validation_duplicate_texts": 3,
+  "test_rows": 5427,
+  "test_duplicate_texts": 6,
+  "train_validation_overlap": 41,
+  "train_test_overlap": 32,
+  "validation_test_overlap": 10
+}

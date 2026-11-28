@@ -1,0 +1,73 @@
+flower,aliases,scientific_name,role,demo_price_cad
+Rose,rose,Rosa spp.,focal,3.50
+Tulip,tulip,Tulipa spp.,focal,3.00
+Carnation,carnation,Dianthus caryophyllus,secondary,2.00
+Lily,lily,Lilium spp.,focal,4.50
+Tiger Lily,tiger lily,Lilium lancifolium,focal,4.50
+Calla Lily,calla|calla lily,Zantedeschia spp.,focal,5.00
+Daisy,daisy,Leucanthemum spp. / Bellis perennis,secondary,1.50
+Sunflower,sunflower,Helianthus annuus,focal,3.50
+Chrysanthemum,chrysanthemum|mum,Chrysanthemum morifolium,secondary,2.00
+Orchid,orchid,Orchidaceae (e.g. Phalaenopsis),focal,6.00
+Peony,peony,Paeonia spp.,focal,5.50
+Hydrangea,hydrangea,Hydrangea macrophylla,focal,6.00
+Iris,iris,Iris spp.,secondary,2.50
+Lavender,lavender,Lavandula spp.,filler,1.50
+Lilac,lilac,Syringa vulgaris,secondary,4.00
+Gladiolus,gladiolus,Gladiolus spp.,focal,3.00
+Hyacinth,hyacinth,Hyacinthus orientalis,secondary,3.00
+Daffodil,daffodil,Narcissus pseudonarcissus,secondary,1.50
+Narcissus,narcissus,Narcissus spp.,secondary,2.00
+Jonquil,jonquil,Narcissus jonquilla,secondary,2.00
+Camellia,camellia,Camellia japonica,focal,4.00
+Gardenia,gardenia,Gardenia jasminoides,focal,5.00
+Magnolia,magnolia,Magnolia spp.,focal,5.00
+Lily of the Valley,lily of the valley|lily-of-the-valley,Convallaria majalis,secondary,5.00
+Sweet Pea,sweet pea|sweetpea,Lathyrus odoratus,secondary,2.50
+Snapdragon,snapdragon,Antirrhinum majus,secondary,2.50
+Stock,stock,Matthiola incana,secondary,2.50
+Zinnia,zinnia,Zinnia elegans,secondary,1.50
+Aster,aster,Callistephus chinensis / Aster spp.,secondary,1.50
+Anemone,anemone,Anemone coronaria,secondary,3.00
+Ranunculus,ranunculus,Ranunculus asiaticus,secondary,3.00
+Dahlia,dahlia,Dahlia spp.,focal,3.50
+Poppy,poppy,Papaver nudicaule / Papaver spp.,secondary,3.00
+Marigold,marigold,Tagetes spp. / Calendula officinalis,secondary,1.50
+Larkspur,larkspur,Consolida ajacis,secondary,2.00
+Tuberose,tuberose,Polianthes tuberosa,secondary,3.00
+Hellebore,hellebore,Helleborus spp.,secondary,3.50
+Amaryllis,amaryllis,Hippeastrum spp.,focal,6.00
+Sweet William,sweet william,Dianthus barbatus,secondary,1.50
+Forget-me-not,forget-me-not,Myosotis spp.,filler,1.50
+Violet,violet,Viola odorata,filler,1.50
+Heather,heather,Calluna vulgaris,filler,1.50
+Baby's Breath,baby's breath,Gypsophila paniculata,filler,1.00
+Stephanotis,stephanotis,Stephanotis floribunda,filler,3.00
+Jasmine,jasmine,Jasminum spp.,filler,2.50
+Honeysuckle,honeysuckle,Lonicera spp.,filler,2.00
+Heliotrope,heliotrope,Heliotropium arborescens,filler,2.00
+Salvia,salvia,Salvia spp.,filler,1.50
+Bachelor's Button,bachelor button|bachelor's button|bachelor's buttons|corn bottle|cornbottle|cornflower,Centaurea cyanus,filler,1.50
+Coreopsis,coreopsis,Coreopsis spp.,filler,1.50
+Goldenrod,goldenrod,Solidago spp.,filler,1.50
+Yarrow,yarrow|achillea millefolia,Achillea millefolia,filler,1.50
+Chamomile,chamomile,Matricaria chamomilla,filler,1.00
+Bells of Ireland,bells-of-ireland|bells of ireland,Moluccella laevis,filler,2.50
+Acacia,acacia|mimosa,Acacia dealbata,filler,2.50
+Orange Blossom,orange blossom,Citrus sinensis,filler,3.00
+Apple Blossom,apple blossom,Malus domestica,filler,3.00
+Forsythia,forsythia,Forsythia spp.,filler,2.00
+Fern,fern,Polypodiopsida (various),greenery,1.00
+Ivy,ivy,Hedera helix,greenery,1.00
+Myrtle,myrtle,Myrtus communis,greenery,1.50
+Rosemary,rosemary,Salvia rosmarinus,greenery,1.00
+Alstroemeria,alstroemeria,Alstroemeria spp.,secondary,2.00
+Lisianthus,lisianthus,Eustoma grandiflorum,secondary,3.00
+Freesia,freesia,Freesia spp.,secondary,2.50
+Delphinium,delphinium,Delphinium elatum,secondary,3.50
+Cosmos,cosmos,Cosmos bipinnatus,filler,1.50
+Statice,statice,Limonium sinuatum,filler,1.50
+Queen Anne's Lace,queen anne's lace,Daucus carota / Ammi majus,filler,1.50
+Star of Bethlehem,star of bethlehem,Ornithogalum spp.,secondary,2.50
+Black-eyed Susan,black-eyed susan,Rudbeckia hirta,filler,1.50
+Ginger,ginger,Alpinia purpurata,focal,5.00

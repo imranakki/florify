@@ -35,6 +35,8 @@ WEB_SOURCES = {
     "iastate": "https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers",
     "almanac": "https://www.almanac.com/flower-meanings-language-flowers",
     "clemson": "https://hgic.clemson.edu/the-secret-language-of-flowers-for-valentines-day/",
+    "saf": "https://safnow.org/aboutflowers/meanings-of-flowers/",
+    "illinois": "https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers",
 }
 
 GOEMOTIONS_LABELS = [
@@ -166,7 +168,7 @@ def page_lines(html):
 IASTATE_VARIANTS = {
     "pink", "red", "purple", "white", "yellow", "blue", "orange", "lavender", "magenta", "mixed",
     "scarlet", "moss", "variegated", "striped", "solid color", "dark crimson",
-    "white and red mixed", "white, dried",
+    "white and red mixed", "white, dried", "white, withered", "tea", "damask", "thornless", "leaf",
 }
 
 
@@ -258,6 +260,54 @@ def parse_clemson(html):
     return records
 
 
+def parse_saf(html):
+    """The Society of American Florists table: 'Carnation, pink' | 'gratitude'."""
+    soup = BeautifulSoup(html, "html.parser")
+    records = []
+    for row in soup.find("table").find_all("tr")[1:]:
+        cells = [re.sub(r"\s+,", ",", cell.get_text(" ", strip=True)) for cell in row.find_all(["th", "td"])]
+        if len(cells) == 2 and cells[1]:
+            records.append({"raw_name": cells[0], "meaning": clean_meaning(cells[1].replace("/", ", "))})
+    return records
+
+
+ILLINOIS_COLORS = {"pink", "red", "purple", "white", "yellow", "blue", "peach", "burgundy", "orange",
+                   "red and white", "striped", "solid", "general"}
+
+
+def parse_illinois(html):
+    """Illinois Extension lists 'Month - Flower' headings, each followed by meanings or 'Color - meaning'."""
+    lines = page_lines(html)
+    start = lines.index("January - Carnation")
+    end = lines.index("Special Occasion Flowers")
+    records, flower, skipping = [], None, False
+    for line in lines[start:end]:
+        heading = re.match(r"^[A-Z][a-z]+ ?[-–] ?(.+)$", line)
+        if heading and heading.group(0).split()[0] in MONTHS:
+            name = heading.group(1)
+            inner = re.search(r"\((.+)\)", name)
+            flower, skipping = (inner.group(1) if inner else name).strip(), False
+            continue
+        # The 'Arranging the Rose' block describes stem counts, not colors.
+        if line.startswith(("Arranging", "Colors of")):
+            skipping = line.startswith("Arranging")
+            continue
+        if skipping or flower is None or line in {"Cottage garden flower", "In many garden paintings"}:
+            continue
+        parts = re.split(r"\s*[-–]\s+|\s*[-–]\s*(?=[A-Z\"])", line, maxsplit=1)
+        if len(parts) == 2 and parts[0].lower() in ILLINOIS_COLORS:
+            variant = "" if parts[0].lower() == "general" else parts[0]
+            name = f"{flower}, {variant}" if variant else flower
+            records.append({"raw_name": name, "meaning": clean_meaning(re.sub(r"\(.*?\)", "", parts[1]))})
+        elif not line.startswith("Send armful"):
+            records.append({"raw_name": flower, "meaning": clean_meaning(line.replace("Symbol of ", ""))})
+    return records
+
+
+MONTHS = {"January", "February", "March", "April", "May", "June", "July", "August", "September",
+          "October", "November", "December"}
+
+
 def collect_flower_meanings():
     """Download all flower sources and return one flat table of raw (name, meaning) records."""
     rows = []
@@ -270,9 +320,11 @@ def collect_flower_meanings():
         rows.append({**record, "source": "dumont_1852", "source_url": BOOK_PAGES["dumont"],
                      "source_type": "public_domain_book", "era": "Victorian", "reliability": "historical_primary"})
 
-    parsers = {"iastate": parse_iastate, "almanac": parse_almanac, "clemson": parse_clemson}
+    parsers = {"iastate": parse_iastate, "almanac": parse_almanac, "clemson": parse_clemson,
+               "saf": parse_saf, "illinois": parse_illinois}
     reliability = {"iastate": "university_extension", "almanac": "editorial_reference",
-                   "clemson": "university_extension"}
+                   "clemson": "university_extension", "saf": "florist_trade_association",
+                   "illinois": "university_extension"}
     for name, url in WEB_SOURCES.items():
         html = download_file(url, RAW_DIR / "web" / f"{name}.html")
         for record in parsers[name](html):

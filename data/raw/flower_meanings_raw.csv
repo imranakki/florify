@@ -1048,12 +1048,12 @@ record_id,raw_name,meaning,source,source_url,source_type,era,reliability
 1047,"Rose, white","Innocence and purity, I am worthy of you, you’re heavenly, secrecy and silence",iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
 1048,"Rose, white and red mixed","Unity, flower emblem of England",iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
 1049,"Rose, white, dried",Death is preferable to loss of virtue,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
-1050,"white, withered","Transient impression, fleeting beauty, you made no impression",iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
-1051,tea,I’ll remember always,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
-1052,damask,Persian ambassador of love,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
-1053,thornless,Love at first sight,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
-1054,leaf,You may hope,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
-1055,"leaf, bouquet of mature blooms",Gratitude,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
+1050,"Rose, white, withered","Transient impression, fleeting beauty, you made no impression",iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
+1051,"Rose, tea",I’ll remember always,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
+1052,"Rose, damask",Persian ambassador of love,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
+1053,"Rose, thornless",Love at first sight,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
+1054,"Rose, leaf",You may hope,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
+1055,"Rose, bouquet of mature blooms",Gratitude,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
 1056,Smilax,Loveliness,iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
 1057,Snapdragon,"Deception, gracious lady",iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
 1058,Stephanotis,"Happiness in marriage, desire to travel",iastate,https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers,web_page,Modern,university_extension
@@ -1256,3 +1256,129 @@ record_id,raw_name,meaning,source,source_url,source_type,era,reliability
 1255,Violets,Faithfulness,clemson,https://hgic.clemson.edu/the-secret-language-of-flowers-for-valentines-day/,web_page,Modern,university_extension
 1256,Violets,Remembrance,clemson,https://hgic.clemson.edu/the-secret-language-of-flowers-for-valentines-day/,web_page,Modern,university_extension
 1257,Violets,Everlasting love,clemson,https://hgic.clemson.edu/the-secret-language-of-flowers-for-valentines-day/,web_page,Modern,university_extension
+1258,Alstroemeria,aspiring,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1259,Amaryllis,dramatic,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1260,Anemone,fragile,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1261,Apple Blossom,promis,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1262,Aster,contentment,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1263,Azalea,abundance,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1264,Baby's Breath,festivity,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1265,Bachelor Button,anticipation,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1266,Begonia,deep thoughts,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1267,Black-Eyed Susan,encouragement,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1268,Camellia,graciousness,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1269,"Carnation, pink",gratitude,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1270,"Carnation, red",flashy,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1271,"Carnation, striped",refusal,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1272,"Carnation, white",remembrance,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1273,"Carnation, yellow",cheerful,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1274,"Chrysanthemum, bronze",excitement,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1275,"Chrysanthemum, white",truth,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1276,"Chrysanthemum, red",sharing,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1277,"Chrysanthemum, yellow",secret admirer,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1278,Cosmos,peaceful,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1279,Crocus,foresight,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1280,Daffodil,chivalry,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1281,Delphinium,boldness,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1282,Daisy,innocence,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1283,Freesia,spirited,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1284,Forget-Me-Not,remember me forever,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1285,Gardenia,joy,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1286,Geranium,comfort,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1287,Ginger,proud,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1288,Gladiolus,strength of character,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1289,Heather,solitude,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1290,Hibiscus,delicate beauty,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1291,Holly,domestic happiness,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1292,Hyacinth,sincerity,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1293,Hydrangea,perseverance,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1294,Iris,inspiration,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1295,Ivy,fidelity,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1296,Jasmine,grace and elegance,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1297,Larkspur,beautiful spirit,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1298,Lavender,distrust,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1299,Lilac,first love,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1300,"Lily, Calla",regal,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1301,"Lily, Casablanca",celebration,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1302,"Lily, Day",enthusiasm,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1303,"Lily, Stargazer",ambition,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1304,Lisianthus,calming,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1305,Magnolia,dignity,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1306,Marigold,desire for riches,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1307,Nasturtium,patriotism,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1308,Orange Blossom,fertility,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1309,Orchid,delicate beauty,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1310,Pansy,loving thoughts,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1311,Passion flower,passion,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1312,Peony,healing,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1313,Poppy,consolation,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1314,Queen Anne's Lace,delicate femininity,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1315,Ranunculus,radiant,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1316,Rhododendron,beware,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1317,"Rose, pink","admiration, appreciation",saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1318,"Rose, red",passionate love,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1319,"Rose, red & white",unity,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1320,"Rose, white",purity,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1321,"Rose, yellow",friendship,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1322,Snapdragon,presumptuous,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1323,Star of Bethlehem,hope,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1324,Stephanotis,good luck,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1325,Statice,success,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1326,Sunflower,adoration,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1327,Sweetpea,shyness,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1328,Tuberose,pleasure,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1329,"Tulip, pink",caring,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1330,"Tulip, purple",royalty,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1331,"Tulip, red",declaration of love,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1332,"Tulip, white",forgiveness,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1333,"Tulip, yellow",hopelessly in love,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1334,Violet,faithfulness,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1335,Wisteria,steadfast,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1336,Yarrow,good health,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1337,Zinnia,thoughts of friends,saf,https://safnow.org/aboutflowers/meanings-of-flowers/,web_page,Modern,florist_trade_association
+1338,Carnation,Fascination,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1339,"Carnation, Pink",I'll never forget you,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1340,"Carnation, Red",Admiration,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1341,"Carnation, Purple",Capriciousness,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1342,"Carnation, White","Sweet and lovely, innocence, love",illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1343,"Carnation, Yellow",Disdain,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1344,"Carnation, Solid",Yes,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1345,"Carnation, Striped",I cannot be with you,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1346,Violet,modesty & humility,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1347,"Violet, Blue",Faithfulness,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1348,Daffodil,Regard,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1349,Daffodil,Unequaled love,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1350,Daffodil,The sun is always shining when I'm with you,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1351,Sweet Pea,Goodbye,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1352,Sweet Pea,Blissful pleasure,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1353,Sweet Pea,Delicate pleasures,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1354,Sweet Pea,Thank you for lovely time,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1355,Lily of the Valley,Return to happiness,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1356,Lily of the Valley,Sweetness,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1357,Lily of the Valley,Tears of Virgin Mary,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1358,Lily of the Valley,Humility,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1359,Rose,Emblem of Love!,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1360,"Rose, Red",Love,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1361,"Rose, Pink","Grace, Admiration",illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1362,"Rose, Peach",Modesty,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1363,"Rose, White","Purity, secrecy",illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1364,"Rose, Burgundy",Unconscious beauty,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1365,"Rose, Purple",Enchantment,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1366,"Rose, Orange",Fascination,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1367,"Rose, Yellow",Infidelity,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1368,Larkspur,Lightness,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1369,Gladiolus,Give me a break,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1370,Gladiolus,I'm really sincere,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1371,Gladiolus,Flower of the gladiators,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1372,Aster,love,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1373,Aster,Daintiness,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1374,Aster,Patience,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1375,marigold,Cruelty,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1376,marigold,Grief,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1377,marigold,Jealousy,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1378,Chrysanthemum,Truth,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1379,"Chrysanthemum, Red",I love you,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1380,"Chrysanthemum, White",Truth,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1381,"Chrysanthemum, Yellow",Slighted love,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1382,Narcissus,Egotism,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1383,Narcissus,Stay sweet,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
