@@ -148,6 +148,7 @@ def load_rules():
     rules["compiled_occasions"] = {name: re.compile(rf"\b(?:{pattern})")
                                    for name, pattern in rules["occasion_rules"].items()}
     rules["compiled_negative"] = re.compile(rf"\b(?:{rules['negative_pattern']})")
+    rules["compiled_grief"] = re.compile(rf"\b(?:{rules['grief_pattern']})")
     return rules
 
 

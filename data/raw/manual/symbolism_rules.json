@@ -1,52 +1,315 @@
 {
   "_about": "Hand-written rules by the project author. Each rule maps a regex over a flower meaning phrase to GoEmotions weights. Rules run in order and a matched span is removed before later rules run, so specific phrases win over single words. Not florist-validated.",
   "emotion_rules": [
-    ["decrease of love|slighted love|hopeless love|forsaken love|deserted love|rejected love|try to care", {"sadness": 0.7, "disappointment": 0.7}],
-    ["dangerous love|love is dangerous", {"love": 0.5, "fear": 0.5}],
-    ["secret love|secret bonds? of love|secret bond of love", {"love": 0.8, "nervousness": 0.3}],
-    ["mother'?s?'? undying love|mother'?s love|maternal love|female love|women love|chinese emblem for mother", {"love": 0.8, "caring": 0.6}],
-    ["alas! for my poor heart|my heart aches( for you)?", {"sadness": 0.6, "love": 0.5, "desire": 0.4}],
-    ["love at first sight|first emotions of love|declaration of love|confessions? of love|i love you|true love|eternal love|everlasting love|deep and enduring love|deep love|pure love|sweet love|happy love|loyal love|wedded love|perfect lover|bonds of love|love in a marriage|unequall?ed love|ambassador of love|romance|romantic love", {"love": 1.0}],
-    ["death is preferable to loss of virtue", {"disapproval": 0.5, "fear": 0.3}],
-    ["i'?ll never forget you|do not forget me|forget me not|thoughts of absent friends?|thinking \\(or in memory\\) or an absent friend|true love memories|remembrance|memories|memory|think of me|i think of you", {"caring": 0.6, "love": 0.3, "sadness": 0.3}],
-    ["mourning|grief|death|eternal sleep|my regrets follow you to the grave|tears of the virgin mary", {"grief": 1.0, "sadness": 0.6}],
-    ["deep sorrow or forgiveness", {"sadness": 0.7, "remorse": 0.7}],
-    ["i am sorry|please forgive me|forgiveness|forgive|sorry|repentance|penitence|remorse", {"remorse": 1.0}],
-    ["sorrow|sadness|tears|regrets?|melancholy|despondency|rejected", {"sadness": 1.0}],
-    ["farewell|good-?bye|departure|resignation|let me go", {"sadness": 0.6, "caring": 0.3}],
-    ["tranquilli?[sz]e my anxiety", {"caring": 0.6, "nervousness": 0.5}],
-    ["consolation|sympathy|comfort|i'?ll pray for you|prayers? for someone|i'?ll always be there|your presence soothes me|cure|healing|protection|shelter|take care of yourself for me", {"caring": 1.0}],
-    ["reconciliation|peace", {"caring": 0.5, "relief": 0.5, "optimism": 0.3}],
-    ["gratitude for being understood|thank you for understanding", {"gratitude": 1.0, "caring": 0.4}],
-    ["thank you for a lovely time|gratitude|thankfulness|thank you|thanks|grateful|appreciation", {"gratitude": 1.0}],
-    ["friendship|friends?|mutual support|support", {"caring": 0.7, "joy": 0.3, "love": 0.3}],
-    ["affection returned|desire for affection returned|lasting affection|deep affection|affection|fondness|bonds of affection", {"love": 0.7, "caring": 0.5}],
-    ["devotion|devoted|faithfulness|fidelity|loyalty|constancy|consistency|unchanging|watchfulness", {"love": 0.5, "admiration": 0.4}],
-    ["sincerity|sincere|truth|honesty|please believe me|believe me", {"approval": 0.6, "admiration": 0.3}],
-    ["you'?re lovely|you'?re adorable|you'?re heavenly|you'?re a flame in my heart|you'?ll always be beautiful to me|you are radiant with charms|beauty is your only attraction|thou art all that is lovely|beautiful eyes|beautiful lady|beauty and you|stay as sweet as you are", {"admiration": 0.8, "love": 0.5}],
-    ["admiration|adoration|reverence|respect|regard|esteem|worth|merit|nobility|dignity|majesty|royalty|grandeur|refinement|elegance|grace|gracious|graciousness|charming|charm|beauty|beautiful|lovely|loveliness|good taste|magnificent|luxury", {"admiration": 1.0}],
-    ["walking on air|perfect happiness|return (of|to) happiness|happy life|happiness|happy|joy|gladness|cheerfulness|cheerful|gaiety|gay|merriment|mirth|delight|blissful pleasures?|pleasure|sunshine|festivity|the sun is always shining", {"joy": 1.0}],
-    ["games and sports|sport|games?|play|playful|jest|joking|frivolous amusement|amusement|fun", {"amusement": 1.0}],
-    ["new beginnings?|fresh start|rebirth|self-regeneration|good luck|good fortune|luck|prosperity|success|wealth|riches|hope|anticipation|encouragement|optimism|faith|wishes will come true|good wishes|expectation", {"optimism": 1.0}],
-    ["victory|glory|triumph|fame|conquest|ambition|pride|haughtiness|i climb to greatness", {"pride": 1.0}],
-    ["strength|courage|valor|integrity|endurance|patience in adversity|patience|perseverance", {"admiration": 0.6, "optimism": 0.4}],
-    ["innocence|purity|pure|virginity|virtue|chastity|modesty|humility|simplicity|girlhood|sweetness|i am worthy of you", {"admiration": 0.5, "approval": 0.4}],
-    ["passion|ardou?r|desire|longing for you|longing|elope with me|kiss me|will you dance with me", {"desire": 0.8, "love": 0.6, "excitement": 0.3}],
-    ["enthusiasm|excitement|fascination|desire to travel", {"excitement": 0.8, "admiration": 0.3}],
-    ["bashful shame|bashfulness|bashful|shame|shyness|diffidence", {"embarrassment": 1.0}],
-    ["anxiety|anxious|trembling|timidity|nervousness", {"nervousness": 1.0}],
-    ["beware|danger|a deadly foe is near|horror|dread|fear", {"fear": 1.0}],
-    ["jealousy|jealously|jealous|envy", {"anger": 0.5, "annoyance": 0.5}],
-    ["hatred|hate|anger|cruelty|resentment|rudeness|hostile thoughts|declaring war|war", {"anger": 1.0}],
-    ["disdain|contempt|scorn|indifference|ill nature|sourness of temper|frigidity|heartlessness", {"disapproval": 0.7, "disgust": 0.3}],
-    ["refusal|rejection|no|sorry i can'?t be with you|wish i could be with you", {"disapproval": 0.5, "sadness": 0.5}],
-    ["disappointment|disappointed", {"disappointment": 1.0}],
-    ["deceit|deception|falsehood|false|treachery|infidelity|inconstancy|fickleness|capriciousness|capricious|coquetry|artifice|flattery|distrust|suspicion", {"disapproval": 0.6, "annoyance": 0.4}],
-    ["stupidity|folly|foolishness", {"disapproval": 0.5, "amusement": 0.3}],
-    ["surprise|astonishment", {"surprise": 1.0}],
-    ["inspiration|wisdom|imagination|thoughts|reverie|meditation|clear vision", {"curiosity": 0.4, "admiration": 0.4}],
-    ["calm repose|calm|tranquill?ity|repose|relief", {"relief": 1.0}],
-    ["yes|approval|good education", {"approval": 1.0}]
+    [
+      "decrease of love|slighted love|hopeless love|forsaken love|deserted love|rejected love|try to care",
+      {
+        "sadness": 0.7,
+        "disappointment": 0.7
+      }
+    ],
+    [
+      "dangerous love|love is dangerous",
+      {
+        "love": 0.5,
+        "fear": 0.5
+      }
+    ],
+    [
+      "secret love|secret bonds? of love|secret bond of love",
+      {
+        "love": 0.8,
+        "nervousness": 0.3
+      }
+    ],
+    [
+      "mother'?s?'? undying love|mother'?s love|maternal love|female love|women love|chinese emblem for mother",
+      {
+        "love": 0.8,
+        "caring": 0.6
+      }
+    ],
+    [
+      "alas! for my poor heart|my heart aches( for you)?",
+      {
+        "sadness": 0.6,
+        "love": 0.5,
+        "desire": 0.4
+      }
+    ],
+    [
+      "love at first sight|first emotions of love|declaration of love|confessions? of love|i love you|true love|eternal love|everlasting love|deep and enduring love|deep love|pure love|sweet love|happy love|loyal love|wedded love|perfect lover|bonds of love|love in a marriage|unequall?ed love|ambassador of love|romance|romantic love",
+      {
+        "love": 1.0
+      }
+    ],
+    [
+      "death is preferable to loss of virtue",
+      {
+        "disapproval": 0.5,
+        "fear": 0.3
+      }
+    ],
+    [
+      "i'?ll never forget you|do not forget me|forget me not|thoughts of absent friends?|thinking \\(or in memory\\) or an absent friend|true love memories|remembrance|memories|memory|think of me|i think of you",
+      {
+        "caring": 0.6,
+        "love": 0.3,
+        "sadness": 0.3
+      }
+    ],
+    [
+      "mourning|grief|death|eternal sleep|my regrets follow you to the grave|tears of the virgin mary",
+      {
+        "grief": 1.0,
+        "sadness": 0.6
+      }
+    ],
+    [
+      "deep sorrow or forgiveness",
+      {
+        "sadness": 0.7,
+        "remorse": 0.7
+      }
+    ],
+    [
+      "i am sorry|please forgive me|forgiveness|forgive|sorry|repentance|penitence|remorse",
+      {
+        "remorse": 1.0
+      }
+    ],
+    [
+      "sorrow|sadness|tears|regrets?|melancholy|despondency|rejected",
+      {
+        "sadness": 1.0
+      }
+    ],
+    [
+      "farewell|good-?bye|departure|resignation|let me go",
+      {
+        "sadness": 0.6,
+        "caring": 0.3
+      }
+    ],
+    [
+      "tranquilli?[sz]e my anxiety",
+      {
+        "caring": 0.6,
+        "nervousness": 0.5
+      }
+    ],
+    [
+      "consolation|sympathy|comfort|i'?ll pray for you|prayers? for someone|i'?ll always be there|your presence soothes me|cure|healing|protection|shelter|take care of yourself for me",
+      {
+        "caring": 1.0
+      }
+    ],
+    [
+      "reconciliation|peace",
+      {
+        "caring": 0.5,
+        "relief": 0.5,
+        "optimism": 0.3
+      }
+    ],
+    [
+      "gratitude for being understood|thank you for understanding",
+      {
+        "gratitude": 1.0,
+        "caring": 0.4
+      }
+    ],
+    [
+      "thank you for a lovely time|gratitude|thankfulness|thank you|thanks|grateful|appreciation",
+      {
+        "gratitude": 1.0
+      }
+    ],
+    [
+      "friendship|friends?|mutual support|support",
+      {
+        "caring": 0.7,
+        "joy": 0.3,
+        "love": 0.3
+      }
+    ],
+    [
+      "affection returned|desire for affection returned|lasting affection|deep affection|affection|fondness|bonds of affection",
+      {
+        "love": 0.7,
+        "caring": 0.5
+      }
+    ],
+    [
+      "devotion|devoted|faithfulness|fidelity|loyalty|constancy|consistency|unchanging|watchfulness",
+      {
+        "love": 0.5,
+        "admiration": 0.4
+      }
+    ],
+    [
+      "sincerity|sincere|truth|honesty|please believe me|believe me",
+      {
+        "approval": 0.6,
+        "admiration": 0.3
+      }
+    ],
+    [
+      "you'?re lovely|you'?re adorable|you'?re heavenly|you'?re a flame in my heart|you'?ll always be beautiful to me|you are radiant with charms|beauty is your only attraction|thou art all that is lovely|beautiful eyes|beautiful lady|beauty and you|stay as sweet as you are",
+      {
+        "admiration": 0.8,
+        "love": 0.5
+      }
+    ],
+    [
+      "admiration|adoration|reverence|respect|regard|esteem|worth|merit|nobility|dignity|majesty|royalty|grandeur|refinement|elegance|grace|gracious|graciousness|charming|charm|beauty|beautiful|lovely|loveliness|good taste|magnificent|luxury",
+      {
+        "admiration": 1.0
+      }
+    ],
+    [
+      "walking on air|perfect happiness|return (of|to) happiness|happy life|happiness|happy|joy|gladness|cheerfulness|cheerful|gaiety|gay|merriment|mirth|delight|blissful pleasures?|pleasure|sunshine|festivity|the sun is always shining",
+      {
+        "joy": 1.0
+      }
+    ],
+    [
+      "games and sports|sport|games?|play|playful|jest|joking|frivolous amusement|amusement|fun",
+      {
+        "amusement": 1.0
+      }
+    ],
+    [
+      "new beginnings?|fresh start|rebirth|self-regeneration|good luck|good fortune|luck|prosperity|success|wealth|riches|hope|anticipation|encouragement|optimism|faith|wishes will come true|good wishes|expectation",
+      {
+        "optimism": 1.0
+      }
+    ],
+    [
+      "victory|glory|triumph|fame|conquest|ambition|pride|haughtiness|i climb to greatness",
+      {
+        "pride": 1.0
+      }
+    ],
+    [
+      "strength|courage|valor|integrity|endurance|patience in adversity|patience|perseverance",
+      {
+        "admiration": 0.6,
+        "optimism": 0.4
+      }
+    ],
+    [
+      "innocence|purity|pure|virginity|virtue|chastity|modesty|humility|simplicity|girlhood|sweetness|i am worthy of you",
+      {
+        "admiration": 0.5,
+        "approval": 0.4
+      }
+    ],
+    [
+      "passion|ardou?r|desire|longing for you|longing|elope with me|kiss me|will you dance with me",
+      {
+        "desire": 0.8,
+        "love": 0.6,
+        "excitement": 0.3
+      }
+    ],
+    [
+      "enthusiasm|excitement|fascination|desire to travel",
+      {
+        "excitement": 0.8,
+        "admiration": 0.3
+      }
+    ],
+    [
+      "bashful shame|bashfulness|bashful|shame|shyness|diffidence",
+      {
+        "embarrassment": 1.0
+      }
+    ],
+    [
+      "anxiety|anxious|trembling|timidity|nervousness",
+      {
+        "nervousness": 1.0
+      }
+    ],
+    [
+      "beware|danger|a deadly foe is near|horror|dread|fear",
+      {
+        "fear": 1.0
+      }
+    ],
+    [
+      "jealousy|jealously|jealous|envy",
+      {
+        "anger": 0.5,
+        "annoyance": 0.5
+      }
+    ],
+    [
+      "hatred|hate|anger|cruelty|resentment|rudeness|hostile thoughts|declaring war|war",
+      {
+        "anger": 1.0
+      }
+    ],
+    [
+      "disdain|contempt|scorn|indifference|ill nature|sourness of temper|frigidity|heartlessness",
+      {
+        "disapproval": 0.7,
+        "disgust": 0.3
+      }
+    ],
+    [
+      "refusal|rejection|no|sorry i can'?t be with you|wish i could be with you",
+      {
+        "disapproval": 0.5,
+        "sadness": 0.5
+      }
+    ],
+    [
+      "disappointment|disappointed",
+      {
+        "disappointment": 1.0
+      }
+    ],
+    [
+      "deceit|deception|falsehood|false|treachery|infidelity|inconstancy|fickleness|capriciousness|capricious|coquetry|artifice|flattery|distrust|suspicion",
+      {
+        "disapproval": 0.6,
+        "annoyance": 0.4
+      }
+    ],
+    [
+      "stupidity|folly|foolishness",
+      {
+        "disapproval": 0.5,
+        "amusement": 0.3
+      }
+    ],
+    [
+      "surprise|astonishment",
+      {
+        "surprise": 1.0
+      }
+    ],
+    [
+      "inspiration|wisdom|imagination|thoughts|reverie|meditation|clear vision",
+      {
+        "curiosity": 0.4,
+        "admiration": 0.4
+      }
+    ],
+    [
+      "calm repose|calm|tranquill?ity|repose|relief",
+      {
+        "relief": 1.0
+      }
+    ],
+    [
+      "yes|approval|good education",
+      {
+        "approval": 1.0
+      }
+    ]
   ],
   "occasion_rules": {
     "romance": "love|passion|desire|declaration|confession|adoration|lover|ardou?r|flame in my heart|kiss me|elope|romance|longing",
@@ -59,6 +322,10 @@
     "new_beginning": "hope|new beginning|fresh start|rebirth|good luck|good fortune|prosperity|cure|return (of|to) happiness|anticipation",
     "wedding": "marriage|wedded|bridal|purity|innocence|eternal love"
   },
-  "negative_pattern": "jealous|disdain|hatred|hate|refusal|rejection|deceit|deception|falsehood|infidelity|cruelty|beware|danger|indifference|slighted|forsaken|distrust|frigidity|heartlessness|stupidity|folly|decrease of love|hopeless|death|mourning|grief|war|anger|resentment|horror|treachery|inconstancy|fickleness",
-  "era_weight": {"Modern": 1.0, "Victorian": 0.5}
+  "negative_pattern": "jealous|disdain|hatred|hate|refusal|rejection|deceit|deception|falsehood|infidelity|cruelty|beware|danger|indifference|slighted|forsaken|distrust|frigidity|heartlessness|stupidity|folly|decrease of love|hopeless|war|anger|resentment|horror|treachery|inconstancy|fickleness",
+  "era_weight": {
+    "Modern": 1.0,
+    "Victorian": 0.5
+  },
+  "grief_pattern": "mourning|grief|death|sorrow|tears|farewell|good-?bye|departure|eternal sleep"
 }
