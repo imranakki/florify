@@ -2,7 +2,7 @@
   "_about": "Hand-written rules by the project author. Each rule maps a regex over a flower meaning phrase to GoEmotions weights. Rules run in order and a matched span is removed before later rules run, so specific phrases win over single words. Not florist-validated.",
   "emotion_rules": [
     [
-      "decrease of love|slighted love|hopeless love|forsaken love|deserted love|rejected love|try to care",
+      "hopeless(ly)? (in )?love|decrease of love|slighted love|hopeless love|forsaken love|deserted love|rejected love|try to care",
       {
         "sadness": 0.7,
         "disappointment": 0.7
@@ -30,7 +30,7 @@
       }
     ],
     [
-      "alas! for my poor heart|my heart aches( for you)?",
+      "alas!? for my poor heart|my heart aches( for you)?",
       {
         "sadness": 0.6,
         "love": 0.5,
@@ -51,7 +51,7 @@
       }
     ],
     [
-      "i'?ll never forget you|do not forget me|forget me not|thoughts of absent friends?|thinking \\(or in memory\\) or an absent friend|true love memories|remembrance|memories|memory|think of me|i think of you",
+      "i'?ll never forget you|do not forget me|forget me not|thoughts of absent friends?|thinking \\(or in memory\\) or an absent friend|true love memories|remembrance|memories|memory|think of me|i think of you|remember me forever|i will think of it|i'?ll never tell|i (share|partake) your sentiments",
       {
         "caring": 0.6,
         "love": 0.3,
@@ -99,13 +99,13 @@
       }
     ],
     [
-      "consolation|sympathy|comfort|i'?ll pray for you|prayers? for someone|i'?ll always be there|your presence soothes me|cure|healing|protection|shelter|take care of yourself for me",
+      "caring|sharing|kindness|consolation|sympathy|comfort|i'?ll pray for you|prayers? for someone|i'?ll always be there|your presence soothes me|cure|healing|protection|shelter|take care of yourself for me",
       {
         "caring": 1.0
       }
     ],
     [
-      "reconciliation|peace",
+      "reconciliation|peaceful|peace",
       {
         "caring": 0.5,
         "relief": 0.5,
@@ -168,7 +168,7 @@
       }
     ],
     [
-      "walking on air|perfect happiness|return (of|to) happiness|happy life|happiness|happy|joy|gladness|cheerfulness|cheerful|gaiety|gay|merriment|mirth|delight|blissful pleasures?|pleasure|sunshine|festivity|the sun is always shining",
+      "walking on air|perfect happiness|return (of|to) happiness|happy life|happiness|happy|joy|gladness|cheerfulness|cheerful|gaiety|gay|merriment|mirth|delight|blissful pleasures?|(delicate |dangerous )?pleasures?|sunshine|festivity|the sun is always shining|celebration|contentment",
       {
         "joy": 1.0
       }
@@ -186,7 +186,7 @@
       }
     ],
     [
-      "victory|glory|triumph|fame|conquest|ambition|pride|haughtiness|i climb to greatness",
+      "victory|glory|triumph|fame|conquest|ambition|pride|haughtiness|i climb to greatness|proud|ambition",
       {
         "pride": 1.0
       }
@@ -199,7 +199,7 @@
       }
     ],
     [
-      "innocence|purity|pure|virginity|virtue|chastity|modesty|humility|simplicity|girlhood|sweetness|i am worthy of you",
+      "innocence|purity|pure|virginity|virtue|chastity|modesty|humility|simplicity|girlhood|sweetness|i'?m worthy of you|i am worthy of you",
       {
         "admiration": 0.5,
         "approval": 0.4
@@ -259,7 +259,7 @@
       }
     ],
     [
-      "refusal|rejection|no|sorry i can'?t be with you|wish i could be with you",
+      "refusal|rejection|no|sorry i can'?t be with you|wish i could be with you|i cannot be with you",
       {
         "disapproval": 0.5,
         "sadness": 0.5
@@ -299,15 +299,87 @@
       }
     ],
     [
-      "calm repose|calm|tranquill?ity|repose|relief",
+      "calm repose|calming|calm|tranquill?ity|repose|relief",
       {
         "relief": 1.0
+      }
+    ],
+    [
+      "forsaken|solitude|melancholy|fragile",
+      {
+        "sadness": 0.7
+      }
+    ],
+    [
+      "aspiring",
+      {
+        "optimism": 0.6,
+        "pride": 0.4
+      }
+    ],
+    [
+      "spirited|boldness|dramatic|flashy|adventurous|lightness|levity|open heart|fantastic extravagance",
+      {
+        "excitement": 0.6,
+        "joy": 0.4
+      }
+    ],
+    [
+      "amiability|amiableness|gentleness",
+      {
+        "caring": 0.5,
+        "admiration": 0.4
+      }
+    ],
+    [
+      "regal|radiant|delicate femininity|delicacy|daintiness|enchantment|heavenly|goodness|candou?r|youth|you are rich in attractions|finesse|gallantry|chivalry|justice",
+      {
+        "admiration": 0.7
+      }
+    ],
+    [
+      "trust|unity",
+      {
+        "approval": 0.5,
+        "caring": 0.4
+      }
+    ],
+    [
+      "secret admirer",
+      {
+        "love": 0.6,
+        "nervousness": 0.3
+      }
+    ],
+    [
+      "fruitfulness|fertility|chinese symbol for many children|good health|your presence revives me|my antidote",
+      {
+        "optimism": 0.8
+      }
+    ],
+    [
+      "uneasiness|instability|rashness",
+      {
+        "nervousness": 0.7
+      }
+    ],
+    [
+      "scandal|calumny|mistrust|presumption|presumptuous|egotism|a boaster|self-love|ingratitude|my bane",
+      {
+        "disapproval": 0.6,
+        "annoyance": 0.4
       }
     ],
     [
       "yes|approval|good education",
       {
         "approval": 1.0
+      }
+    ],
+    [
+      "love|loved|beloved|first love|old love|passionate love|symbol of love|emblem of love|love me|i love|forever mine|you'?re the only one|you'?ve made my life complete|it'?s heavenly to be with you|woman'?s love|marriage|wedded|love of nature",
+      {
+        "love": 1.0
       }
     ]
   ],

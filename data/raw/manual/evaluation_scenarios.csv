@@ -1,0 +1,45 @@
+scenario_id,category,text,expected_emotions,expected_flower_tags,romantic_ok
+1,romantic,I love you more every day and I want you to know how much you mean to me.,love|desire|admiration,romance|wedding,1
+2,romantic,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",love|desire|joy,romance,1
+3,romantic,I can't stop thinking about you since our first date.,love|desire|excitement,romance,1
+4,romantic,Our anniversary is coming up and I want to remind my husband how deeply I love him.,love|joy|admiration,romance|wedding,1
+5,friendship,You have been my best friend for ten years and I am so lucky to have you.,caring|joy|gratitude,friendship|celebration,0
+6,friendship,Just wanted to send something nice to my roommate to brighten her week.,caring|joy|optimism,friendship|celebration,0
+7,friendship,"Thanks for always being there, buddy. You're a true friend.",caring|gratitude|joy,friendship|thank_you,0
+8,friendship,I miss my friend who moved away and want her to know I think of her often.,caring|love|sadness,friendship|sympathy,0
+9,gratitude,Thank you so much for helping me move last weekend.,gratitude|caring,thank_you|friendship,0
+10,gratitude,I'm grateful to my neighbor for watching my dog while I was in the hospital.,gratitude|caring,thank_you|friendship,0
+11,gratitude,I really appreciate everything my mom has done for me over the years.,gratitude|love|admiration,thank_you|admiration,0
+12,gratitude,Thank you to the nurses who took care of my father.,gratitude|admiration|caring,thank_you|admiration,0
+13,apology,"I'm so sorry I forgot our dinner, please forgive me.",remorse|love|caring,apology|friendship,1
+14,apology,I said hurtful things to my sister and I regret it deeply.,remorse|caring|love,apology|friendship,0
+15,apology,I want to apologize to my coworker for taking credit for her idea.,remorse|caring,apology,0
+16,apology,I messed up and broke my friend's trust. I want to make it right.,remorse|caring,apology|friendship,0
+17,bereavement,I'm sad that she lost someone and I want to comfort her.,caring|grief|love,sympathy,0
+18,bereavement,My deepest condolences on the passing of your grandmother.,caring|grief|sadness,sympathy,0
+19,bereavement,My colleague's father died last week and I want to show support.,caring|grief,sympathy,0
+20,bereavement,We are mourning our friend and want flowers for the memorial.,grief|caring|love,sympathy,0
+21,celebration,We finally finished the big project and it's time to celebrate!,joy|pride|excitement,celebration|admiration,0
+22,celebration,Congratulations on graduating! I'm so proud of you.,pride|joy|admiration,celebration|admiration|new_beginning,0
+23,celebration,My sister just got engaged and I'm thrilled for her.,joy|excitement|love,celebration|wedding,0
+24,celebration,Our team won the championship and I want to celebrate with the coach.,joy|pride|admiration,celebration|admiration,0
+25,birthday,Happy birthday to my amazing dad!,joy|love|admiration,celebration|admiration|friendship,0
+26,birthday,My best friend is turning 30 and I want to make her day special.,joy|caring|excitement,celebration|friendship,0
+27,birthday,Happy birthday to my coworker who always makes the office brighter.,joy|admiration,celebration|admiration,0
+28,birthday,It's my grandmother's 90th birthday and we love her so much.,joy|love|admiration,celebration|admiration,0
+29,admiration,I admire how hard my mentor works and how much she has taught me.,admiration|gratitude,admiration|thank_you,0
+30,admiration,You handled that difficult situation with so much grace. I respect you.,admiration|approval,admiration,0
+31,admiration,My teacher is an inspiration and I want to honor her.,admiration|gratitude,admiration,0
+32,admiration,Your courage during treatment has amazed everyone who knows you.,admiration|caring|optimism,admiration|new_beginning,0
+33,reconciliation,"After our fight, I want to make up with my partner and start fresh.",remorse|love|optimism,apology|romance|new_beginning,1
+34,reconciliation,My brother and I haven't spoken in months and I want to reconnect.,caring|remorse|optimism,apology|friendship,0
+35,reconciliation,Let's put our argument behind us. Our friendship matters more.,caring|remorse|optimism,apology|friendship,0
+36,reconciliation,I want to patch things up with my mother after our disagreement.,caring|remorse|love,apology|friendship,0
+37,mixed,"I'm happy you got the new job, but I'll really miss working with you.",joy|sadness|caring,celebration|friendship|new_beginning,0
+38,mixed,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",sadness|excitement|caring,friendship|new_beginning,0
+39,mixed,"I'm nervous about the surgery tomorrow, but grateful for your support.",gratitude|nervousness|caring,thank_you|friendship,0
+40,mixed,"I'm proud of my son for leaving home, even though I'll miss him.",pride|sadness|love,admiration|new_beginning,0
+41,professional,Thank you to our client for ten years of partnership.,gratitude|admiration,thank_you|admiration,0
+42,professional,Congratulations to my manager on her promotion.,pride|admiration|joy,celebration|admiration,0
+43,professional,Welcome to the team! We're glad to have you.,joy|optimism|caring,celebration|new_beginning|friendship,0
+44,professional,I want to thank my colleague for covering my shifts while I was sick.,gratitude|caring,thank_you|friendship,0

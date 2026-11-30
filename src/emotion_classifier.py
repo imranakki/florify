@@ -395,6 +395,11 @@ def evaluate_reference():
 
     P_val, P_test = predict(X_val), predict(X_test)
     thresholds = tune_thresholds(Y_val, P_val)
+    if order == list(range(len(GOEMOTIONS_LABELS))):
+        # Same label order as ours, so a local copy loads with load_emotion_model like our models.
+        model.save_pretrained(MODELS_DIR / "reference_samlowe")
+        tokenizer.save_pretrained(MODELS_DIR / "reference_samlowe")
+        save_thresholds("reference_samlowe", thresholds)
     return save_results("reference_samlowe", P_val, P_test, Y_val, Y_test, thresholds, {
         "source": f"https://huggingface.co/{REFERENCE_MODEL}",
         "note": "Pretrained by a third party on the GoEmotions train split. Not trained in this project.",

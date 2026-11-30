@@ -1,0 +1,20 @@
+case_type,text,expected
+sarcasm,"Oh great, another Monday. I just love being stuck in traffic.",annoyance
+sarcasm,"Wow, thanks a lot for ruining my day.",annoyance|anger
+sarcasm,"Sure, because that worked so well last time.",disapproval|annoyance
+negation,I am not happy with how this turned out.,disappointment
+negation,"I don't hate it, it's actually pretty nice.",approval|admiration
+negation,It's not that I don't appreciate you.,gratitude
+mixed,"I'm happy for you, but I'll miss you terribly.",joy|sadness
+mixed,"Proud of you, though a little jealous honestly.",pride|annoyance
+mixed,I'm relieved the surgery is over but still scared.,relief|fear
+implicit_romance,I keep finding excuses to sit next to her in class.,love|desire
+implicit_romance,Every song on the radio reminds me of him.,love
+implicit_romance,I wish I could hold her hand when we walk home.,desire|love
+ambiguous,I can't believe you did that.,surprise
+ambiguous,Well that happened.,neutral|realization
+ambiguous,You really outdid yourself this time.,admiration
+rare,My grandfather passed away last night and I can't stop crying.,grief|sadness
+rare,I finally finished my thesis and I'm so proud of myself.,pride|joy
+rare,Phew. The test results came back negative.,relief
+rare,I'm so nervous about my job interview tomorrow.,nervousness

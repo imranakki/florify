@@ -1,0 +1,33 @@
+flower_id,name,color,expected_emotions
+1,Acacia,Any,caring|love|joy
+13,Camellia,Any,love|admiration
+14,Camellia,Pink,desire|love
+16,Camellia,White,admiration|love
+19,Carnation,Pink,love|gratitude|caring
+22,Carnation,Variegated,disapproval|sadness
+24,Carnation,Yellow,disapproval|disappointment
+31,Coreopsis,Any,joy
+39,Forget-me-not,Any,love|caring|sadness
+42,Gardenia,Any,love|admiration|joy
+45,Goldenrod,Any,optimism
+50,Hellebore,Any,nervousness|disapproval
+56,Hyacinth,Purple,remorse|sadness
+59,Hyacinth,Yellow,annoyance|anger
+61,Iris,Any,optimism|admiration|caring
+75,Lily,Orange,anger
+77,Lily,White,admiration|approval
+79,Lily of the Valley,Any,joy|admiration
+80,Lisianthus,Any,relief
+88,Poppy,Any,caring|sadness
+91,Poppy,Yellow,optimism|pride
+96,Rose,Coral,caring|joy
+97,Rose,Dark Red,grief|sadness|embarrassment
+101,Rose,Pink,joy|admiration|gratitude
+103,Rose,Red,love|desire
+106,Rose,Yellow,joy|caring|annoyance
+107,Rosemary,Any,caring|sadness|love
+112,Statice,Any,pride|optimism
+116,Sweet Pea,Any,joy|gratitude|sadness
+121,Tulip,Pink,caring
+125,Tulip,White,remorse
+126,Tulip,Yellow,love|sadness|joy
