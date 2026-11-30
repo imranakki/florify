@@ -1,0 +1,18 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ipynb_checkpoints
+notebooks
+results
+docs
+tests
+data/raw/goemotions
+data/raw/web
+data/processed
+# Only the deployed emotion model is needed at runtime.
+models/reference_samlowe
+models/bilstm
+models/transformer_distilroberta_base
+.env

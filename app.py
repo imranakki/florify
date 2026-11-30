@@ -5,12 +5,12 @@ Run locally:
 Docs: http://localhost:8000/docs
 """
 
+import json
 import os
 import time
 from contextlib import asynccontextmanager
 from typing import Literal, Optional
 
-import numpy as np
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field, field_validator
@@ -164,8 +164,8 @@ def generate(request: BouquetRequest):
 
 
 def flower_record(row):
-    record = {key: (None if isinstance(value, float) and np.isnan(value) else value) for key, value in row.items()}
-    record["flower_id"] = int(record["flower_id"])
+    # A JSON round trip turns numpy scalars into plain Python values and NaN into null.
+    record = json.loads(row.to_json())
     record["meanings"] = record.pop("meaning").split("; ")
     record.pop("meaning_sources", None)
     return record

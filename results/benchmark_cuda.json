@@ -1,0 +1,37 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "cpu_threads": 10,
+  "emotion_model": "transformer_roberta_base",
+  "requests_per_endpoint": 44,
+  "startup_seconds_including_imports": 4.03,
+  "process_rss_mb_after_startup": 1198,
+  "process_rss_mb_increase_from_startup": 1079,
+  "gpu_peak_allocated_mb_during_requests": 757,
+  "latency": {
+    "/v1/emotions": {
+      "mean_ms": 6.3,
+      "p50_ms": 6.0,
+      "p95_ms": 7.2,
+      "max_ms": 9.1
+    },
+    "/v1/flowers/recommend": {
+      "mean_ms": 29.3,
+      "p50_ms": 29.3,
+      "p95_ms": 30.6,
+      "max_ms": 31.2
+    },
+    "/v1/bouquets/generate": {
+      "mean_ms": 43.4,
+      "p50_ms": 39.0,
+      "p95_ms": 67.6,
+      "max_ms": 88.7
+    },
+    "optimization_only": {
+      "mean_ms": 19.9,
+      "p50_ms": 15.1,
+      "p95_ms": 42.7,
+      "max_ms": 64.0
+    }
+  }
+}

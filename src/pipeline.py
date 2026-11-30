@@ -209,7 +209,8 @@ def display_bouquet(result):
     print("Emotions:", ", ".join(f"{k} {v:.2f}" for k, v in list(result["emotions"].items())[:4]))
     print("Intent:", result["intent"])
     for flower in result["bouquet"]["flowers"]:
-        print(f"  {flower['quantity']} x {flower['color']} {flower['name']}: {flower['explanation']}")
+        color = "" if flower["color"] == "Any" else flower["color"] + " "
+        print(f"  {flower['quantity']} x {color}{flower['name']}: {flower['explanation']}")
     print("Alignment:", result["bouquet"]["emotional_alignment"], "| demo price CAD", result["bouquet"]["demo_price_total"])
     for warning in result["warnings"]:
         print("Warning:", warning)

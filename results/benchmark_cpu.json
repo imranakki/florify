@@ -1,0 +1,37 @@
+{
+  "device": "cpu",
+  "gpu": null,
+  "cpu_threads": 10,
+  "emotion_model": "transformer_roberta_base",
+  "requests_per_endpoint": 44,
+  "startup_seconds_including_imports": 3.7,
+  "process_rss_mb_after_startup": 1037,
+  "process_rss_mb_increase_from_startup": 918,
+  "gpu_peak_allocated_mb_during_requests": null,
+  "latency": {
+    "/v1/emotions": {
+      "mean_ms": 17.3,
+      "p50_ms": 17.2,
+      "p95_ms": 20.1,
+      "max_ms": 22.6
+    },
+    "/v1/flowers/recommend": {
+      "mean_ms": 44.9,
+      "p50_ms": 44.3,
+      "p95_ms": 48.5,
+      "max_ms": 51.9
+    },
+    "/v1/bouquets/generate": {
+      "mean_ms": 58.2,
+      "p50_ms": 53.2,
+      "p95_ms": 86.2,
+      "max_ms": 95.6
+    },
+    "optimization_only": {
+      "mean_ms": 20.2,
+      "p50_ms": 15.8,
+      "p95_ms": 45.0,
+      "max_ms": 57.4
+    }
+  }
+}
