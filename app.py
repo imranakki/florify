@@ -148,8 +148,11 @@ def recommend(request: RecommendRequest):
 
 @app.post("/v1/bouquets/generate")
 def generate(request: BouquetRequest):
-    overrides = {key: value for key in ["max_colors", "min_flowers", "max_per_flower"]
-                 if (value := getattr(request, key)) is not None}
+    overrides = {}
+    for key in ["max_colors", "min_flowers", "max_per_flower"]:
+        value = getattr(request, key)
+        if value is not None:
+            overrides[key] = value
     result = generate_bouquet(
         request.text, STATE, occasion=request.occasion, relationship=request.relationship,
         budget=request.budget, currency=request.currency, total_stems=request.total_stems,

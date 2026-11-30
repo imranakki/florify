@@ -224,7 +224,7 @@ def train_bilstm(config):
     device = get_device()
     (X_train, Y_train), (X_val, Y_val), (X_test, Y_test) = load_splits(config["train_rows"])
     vocab = build_vocab(X_train)
-    T_train, T_val, T_test = encode(X_train, vocab), encode(X_val, vocab), encode(X_test, vocab)
+    T_train, T_val = encode(X_train, vocab), encode(X_val, vocab)
     y_train = torch.tensor(Y_train)
     y_val = torch.tensor(Y_val)
 
@@ -295,7 +295,8 @@ def transformer_predict_fn(model, tokenizer, device, max_len=64, batch_size=64):
     return predict
 
 
-def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32, grad_accumulation=1):
+def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32, grad_accumulation=1,
+                      class_weighting=False):
     from transformers import AutoModelForSequenceClassification, AutoTokenizer, get_linear_schedule_with_warmup
 
     set_seed()
@@ -315,7 +316,12 @@ def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32,
     use_bf16 = device.type == "cuda" and torch.cuda.is_bf16_supported()
     amp_dtype = torch.bfloat16 if use_bf16 else torch.float16
     scaler = torch.amp.GradScaler(enabled=device.type == "cuda" and not use_bf16)
-    loss_fn = torch.nn.BCEWithLogitsLoss()
+    pos_weight = None
+    if class_weighting:
+        # Rare labels get a larger positive weight: sqrt(negatives / positives), capped at 10.
+        positives = Y_train.sum(axis=0).clip(min=1)
+        pos_weight = torch.tensor(np.clip(np.sqrt((len(Y_train) - positives) / positives), 1, 10), dtype=torch.float32).to(device)
+    loss_fn = torch.nn.BCEWithLogitsLoss(pos_weight=pos_weight)
     y_train, y_val = torch.tensor(Y_train), torch.tensor(Y_val)
 
     def batch_loss(texts, labels):
@@ -325,7 +331,7 @@ def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32,
         return loss_fn(logits.float(), labels.to(device))
 
     history, best_val_loss = [], float("inf")
-    name = "transformer_" + pretrained.split("/")[-1].replace("-", "_")
+    name = "transformer_" + pretrained.split("/")[-1].replace("-", "_") + ("_weighted" if class_weighting else "")
     out_dir = MODELS_DIR / name
     start = time.perf_counter()
     for epoch in range(1, epochs + 1):
@@ -366,7 +372,7 @@ def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32,
     return save_results(name, P_val, P_test, Y_val, Y_test, thresholds, {
         "hyperparameters": {"pretrained": pretrained, "lr": lr, "batch_size": batch_size,
                             "grad_accumulation": grad_accumulation, "epochs": epochs, "max_len": 64,
-                            "precision": "bf16" if use_bf16 else "fp16",
+                            "precision": "bf16" if use_bf16 else "fp16", "class_weighting": class_weighting,
                             "best_epoch": int(np.argmin([h["val_loss"] for h in history]) + 1)},
         "history": history,
         "train_seconds": round(train_seconds, 1),
@@ -450,6 +456,7 @@ if __name__ == "__main__":
     parser.add_argument("--lr", type=float, default=3e-5)
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--grad-accumulation", type=int, default=1)
+    parser.add_argument("--class-weighting", action="store_true", help="weight rare labels in the BCE loss")
     args = parser.parse_args()
     config = CONFIGS[args.mode]
     set_seed()
@@ -458,6 +465,7 @@ if __name__ == "__main__":
     elif args.model == "bilstm":
         train_bilstm(config)
     elif args.model == "transformer":
-        train_transformer(config, args.pretrained, args.lr, args.batch_size, args.grad_accumulation)
+        train_transformer(config, args.pretrained, args.lr, args.batch_size, args.grad_accumulation,
+                          args.class_weighting)
     else:
         evaluate_reference()

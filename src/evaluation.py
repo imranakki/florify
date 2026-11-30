@@ -52,7 +52,7 @@ def rule_based_ranking(flowers, reps, intent):
 
 
 def bouquet_for(method, text, artifacts, rng, total_stems=12, budget=50.0, n_simple=4):
-    """Return (ranked table of chosen flowers, stem counts, constraint dict, seconds)."""
+    """Return (chosen flowers, stem counts, constraint dict, intent, seconds)."""
     start = time.perf_counter()
     flowers, reps = artifacts["flowers"], artifacts["reps"]
     vectors = artifacts["manifest"]["flower_representation"]["vectors"]
@@ -90,7 +90,7 @@ def score_bouquet(chosen, x, constraints, scenario, artifacts, text_embedding):
     expected = normalized(vector_from({e: 1.0 for e in scenario["expected_emotions"].split("|")}))
     metrics = {}
     for name in ["rule", "nlp", "embedding_emotion"]:
-        bouquet_vector = normalized(x @ np.array([normalized(v) for v in reps[name][rows]])) if len(rows) else np.zeros(28)
+        bouquet_vector = normalized(x @ np.array([normalized(v) for v in reps[name][rows]])) if len(rows) else np.zeros(len(GOEMOTIONS_LABELS))
         metrics[f"alignment_{name}"] = 1 - np.abs(expected - bouquet_vector).sum() / 2
     tags = set(scenario["expected_flower_tags"].split("|"))
     fits_occasion = chosen["occasion"].fillna("").apply(lambda t: bool(tags & set(t.split("|")))).to_numpy()
@@ -132,7 +132,8 @@ def export_human_form(bouquets, seed=42):
     """Blind rating sheet: methods are shuffled and hidden behind letters. Ratings start empty."""
     rng = np.random.default_rng(seed)
     form_rows, key_rows = [], []
-    for scenario_id, group in bouquets[bouquets["method"].isin(["random", "rule_based", "hybrid", "hybrid_cpsat"])].groupby("scenario_id"):
+    rated = bouquets[bouquets["method"].isin(["random", "rule_based", "hybrid", "hybrid_cpsat"])]
+    for scenario_id, group in rated.groupby("scenario_id"):
         group = group.iloc[rng.permutation(len(group))]
         for letter, (_, row) in zip("ABCD", group.iterrows()):
             form_rows.append({"scenario_id": scenario_id, "message": row["text"], "option": letter, "bouquet": row["bouquet"],

@@ -173,7 +173,7 @@ IASTATE_VARIANTS = {
 
 
 def parse_iastate(html):
-    """Iowa State lists 'Flower—meaning' lines with indented 'color—meaning' sub-lines."""
+    """Iowa State lists flower and meaning lines, then color and meaning sub-lines, split by a long dash."""
     lines = page_lines(html)
     start = lines.index("Meaning of Flowers") + 1
     end = lines.index("Other Symbolism")
@@ -271,6 +271,8 @@ def parse_saf(html):
     return records
 
 
+MONTHS = {"January", "February", "March", "April", "May", "June", "July", "August", "September",
+          "October", "November", "December"}
 ILLINOIS_COLORS = {"pink", "red", "purple", "white", "yellow", "blue", "peach", "burgundy", "orange",
                    "red and white", "striped", "solid", "general"}
 
@@ -302,10 +304,6 @@ def parse_illinois(html):
         elif not line.startswith("Send armful"):
             records.append({"raw_name": flower, "meaning": clean_meaning(line.replace("Symbol of ", ""))})
     return records
-
-
-MONTHS = {"January", "February", "March", "April", "May", "June", "July", "August", "September",
-          "October", "November", "December"}
 
 
 def collect_flower_meanings():

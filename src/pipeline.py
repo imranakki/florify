@@ -31,7 +31,8 @@ from src.recommender import (EMBEDDING_MODEL, embed, explain, load_encoder, load
 MODEL_VERSION = "1.0.0"
 MANIFEST_PATH = MODELS_DIR / "manifest.json"
 FLOWERS_ARTIFACT = MODELS_DIR / "flowers.csv"
-TRAINED_MODELS = ["baseline", "bilstm", "transformer_distilroberta_base", "transformer_roberta_base"]
+TRAINED_MODELS = ["baseline", "bilstm", "transformer_distilroberta_base", "transformer_roberta_base",
+                  "transformer_roberta_base_weighted"]
 
 LIMITATIONS = [
     "Flower meanings come from Victorian floral dictionaries and modern North American references. Other cultures read flowers differently.",
@@ -167,7 +168,7 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
     feasible = optimization is not None and not optimization["violations"]
     demo_total = round(sum(f["quantity"] * f["demo_unit_price_cad"] for f in bouquet_flowers), 2)
     warnings.append("Real prices are unavailable. The budget check uses demonstration prices, so estimated_price is null.")
-    alignment = None if not feasible else round(1 - optimization["l1_distance"] / 2, 4)
+    alignment = round(1 - optimization["l1_distance"] / 2, 4) if feasible else None
     top_emotions = sorted(zip(GOEMOTIONS_LABELS, probabilities), key=lambda pair: -pair[1])[:6]
     return {
         "model_version": MODEL_VERSION,
