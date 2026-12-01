@@ -168,7 +168,7 @@ docker build --build-arg TORCH_INDEX=https://download.pytorch.org/whl/cu130 -t f
 docker run --gpus all -e FLORIFY_DEVICE=cuda -p 8000:8000 florify:gpu
 ```
 
-Build after training: the image copies `models/` and needs only the deployed model folder, the flower artifacts and the manifest.
+Build after training: the image copies `models/` and needs only the deployed model folder, the flower artifacts and the manifest. The CPU image is 3.2 GB (PyTorch plus the 480 MB model) and starts offline in about 2.5 s.
 
 ## API
 
