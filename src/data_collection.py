@@ -180,17 +180,17 @@ def parse_iastate(html):
     text = "\n".join(lines[start:end])
     text = re.sub(r"\(see also:.*?\)", "", text, flags=re.S)
     # A line that starts with the dash continues the previous line.
-    text = re.sub(r"\n—", "—", text)
+    text = re.sub("\n\u2014", "\u2014", text)
 
     records, parent = [], ""
     for line in text.split("\n"):
         line = line.strip()
         if not line:
             continue
-        if "—" not in line:
+        if "\u2014" not in line:
             parent = line
             continue
-        name, meaning = line.split("—", 1)
+        name, meaning = line.split("\u2014", 1)
         name = name.strip()
         if name.lower() in IASTATE_VARIANTS or re.match(r"^(bouquet|a single)", name.lower()):
             raw_name = f"{parent}, {name}" if name else parent

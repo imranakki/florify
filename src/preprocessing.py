@@ -136,7 +136,7 @@ def find_alias(words, catalog):
 
 def split_phrases(meaning):
     """'Love, I love you' -> ['love', 'i love you']."""
-    meaning = meaning.lower().replace("’", "'").replace("—", ",")
+    meaning = meaning.lower().replace("’", "'").replace("\u2014", ",")
     phrases = [re.sub(r"^(and|or|also) ", "", p.strip(" .;:'\"")) for p in re.split(r"[,;.]", meaning)]
     return [p for p in phrases if p]
 

@@ -1,3 +1,7 @@
+# Florify: translating emotions into floral compositions
+
+Scientific report. Every number below comes from files in `results/`, produced by the code in `src/` and the notebooks in `notebooks/`.
+
 ## 1. Problem definition
 
 Input: a free-text message $T$ written by a person who wants to send flowers.
@@ -66,7 +70,7 @@ Occasion tags are derived from the meanings by keyword rules. The sources do not
 
 ### 3.3 Bouquet compositions
 
-The Hugging Face sample `username13579/flower-bouquet-caption-dataset-sample` has 63 captioned bouquet photos. Almost all show one species (mean 1.1). The captions give no colors, occasions or prices. We use it only as a sanity check on bouquet size. Evaluation scenarios and stress-test problems are author-written or synthetic and labeled as such.
+The Hugging Face sample `username13579/flower-bouquet-caption-dataset-sample` has 63 captioned bouquet photos. Almost all show one species (mean 1.1). The captions give no colors, occasions or prices. We use the sample only as a sanity check on bouquet size. Evaluation scenarios and stress-test problems are author-written or synthetic and labeled as such.
 
 ## 4. Emotion classification
 
@@ -82,7 +86,7 @@ $$\mathcal L = -\frac{1}{28}\sum_j \big[y_j \log \sigma(z_j) + (1-y_j)\log(1 - \
 
 1. TF-IDF (unigrams and bigrams, sublinear tf, 100k features) with one logistic regression per label. $C$ chosen on validation macro F1.
 2. BiLSTM: 128-dim embeddings learned from scratch, one bidirectional LSTM layer (128 per direction), max pooling over time, dropout 0.3, linear output. Adam, learning rate 0.002, batch 64, best epoch by validation loss.
-3. Transformers: DistilRoBERTa-base and RoBERTa-base with a linear head, AdamW, linear warmup and decay, 4 epochs, max 64 tokens, bf16 mixed precision. Best epoch by validation loss; the deployed model is the one with the highest validation macro F1.
+3. Transformers: DistilRoBERTa-base and RoBERTa-base with a linear head, AdamW, linear warmup and decay, 4 epochs, max 64 tokens, bf16 mixed precision. Best epoch by validation loss. A third run trains RoBERTa-base with a class-weighted loss: the positive term of label $j$ is multiplied by $w_j = \min(10, \max(1, \sqrt{(n-n_j)/n_j}))$, where $n_j$ counts training examples with label $j$. The deployed model has the highest validation macro F1 among the models we trained.
 4. Reference: `SamLowe/roberta-base-go_emotions`, evaluated only.
 
 ### 4.3 Thresholds
@@ -114,3 +118,89 @@ with $\phi$ the MiniLM sentence embedding, $\nu_i$, $\gamma_i$, $\rho_i$ the sha
 $$\min_{\mathbf x \in \mathbb Z^n_{\ge 0}} \Big\lVert \hat{\mathbf e} - \frac{1}{N}\sum_i x_i \hat{\mathbf f}_i \Big\rVert_1 - \frac{\lambda}{N}\sum_i x_i r_i$$
 
 subject to $\sum_i x_i = N$, $\sum_i p_i x_i \le B$, $x_i \le \min(\text{stock}_i, \lceil N/2 \rceil)$, at least 3 flowers, at most 3 named colors, at least 1 focal stem, at most 40% filler. Solved greedily (baseline) and exactly with CP-SAT after scaling by 1000 and adding deviation variables $d_j \ge |T_j - \sum_i x_i F_{ij}|$. Soft constraints relax in a fixed order when infeasible; size and budget never relax.
+
+Each chosen flower also gets a reason: the intended emotions the flower carries, its share $x_i \hat f_{ij} / \sum_k x_k \hat f_{kj}$ of each emotion in the bouquet, the occasions its meanings fit, its role, and the reason for its stem count. A bouquet-level summary compares the target mix with the delivered mix and names strong candidates left out.
+
+## 9. Results
+
+### 9.1 Emotion classification
+
+GoEmotions test set, thresholds tuned on validation.
+
+| Model | Val macro F1 | Test micro F1 | Test macro F1 | Test weighted F1 | Hamming loss | Exact match | Train time |
+|---|---|---|---|---|---|---|---|
+| TF-IDF + LogReg ($C=4$) | 0.477 | 0.540 | 0.454 | 0.541 | 0.0444 | 0.339 | 13 s CPU |
+| BiLSTM (best epoch 5) | 0.464 | 0.559 | 0.448 | 0.558 | 0.0413 | 0.379 | 30 s |
+| DistilRoBERTa | 0.489 | 0.594 | 0.473 | 0.595 | 0.0374 | 0.406 | 314 s |
+| RoBERTa-base | 0.494 | 0.598 | 0.472 | 0.597 | 0.0372 | 0.407 | 540 s |
+| RoBERTa-base, class-weighted (deployed) | 0.558 | 0.602 | 0.538 | 0.606 | 0.0370 | 0.408 | 540 s |
+| SamLowe RoBERTa (reference only) | 0.531 | 0.599 | 0.509 | 0.598 | 0.0374 | 0.415 | not trained here |
+
+Observations:
+
+- Per-label thresholds matter. With a single 0.5 cut, the baseline's test macro F1 falls from 0.454 to 0.371.
+- The plain RoBERTa-base run scored F1 0 on `grief`, `pride` and `relief` (77, 111 and 153 training examples). Class weighting raised `grief` to 0.50, `pride` to 0.46 and `relief` to 0.44, and raised macro F1 by 0.066 with no loss in micro F1.
+- The BiLSTM gains on frequent labels over TF-IDF and loses on rare ones (`grief` F1 0).
+- The most frequent confusions of the deployed model involve `neutral`: 81 `neutral` comments predicted as `annoyance`, 66 `approval` comments predicted as `neutral`. The boundary between neutral and a weak emotion is unclear in the data itself.
+- On a 19-sentence probe set written by the author, no model handles sarcasm; transformers handle negation better than TF-IDF.
+
+### 9.2 Flower representations
+
+Manual validation on 32 combinations (top-1 hit / recall@3): rules 0.938 / 0.911, embeddings 0.844 / 0.729, classifier on phrases 0.688 / 0.656. The classifier labels about half the meaning phrases `neutral` because bare nouns ("innocence", "wealth") rarely carry emotion in Reddit comments. Rules are deployed. The author wrote both the rules and the annotations, which favors the rules.
+
+### 9.3 Optimization
+
+On the 44 scenarios (12 stems, CAD 50 demonstration budget), CP-SAT reaches an objective lower or equal to greedy in 98% of scenarios (strictly lower in 89%), with mean alignment 0.808 against 0.791. Both always satisfy every constraint. CP-SAT takes a median 17 ms, greedy 1.4 ms. On synthetic problems with 40 candidates and up to 48 stems, CP-SAT stays below 150 ms median.
+
+### 9.4 Bouquets
+
+| Method | Align. (rule) | Align. (NLP) | Occasion fit | Inappropriate | Constraints met | Distinct flowers |
+|---|---|---|---|---|---|---|
+| random | 0.266 | 0.183 | 0.239 | 0.153 | 0.477 | 4.0 |
+| rule_based | 0.333 | 0.243 | 0.909 | 0.085 | 0.886 | 4.0 |
+| emotion | 0.482 | 0.298 | 0.636 | 0.000 | 0.614 | 4.0 |
+| semantic | 0.419 | 0.252 | 0.574 | 0.034 | 0.477 | 4.0 |
+| hybrid | 0.471 | 0.292 | 0.858 | 0.011 | 0.591 | 4.0 |
+| hybrid_greedy | 0.517 | 0.291 | 0.752 | 0.008 | 1.000 | 5.1 |
+| hybrid_cpsat | 0.530 | 0.306 | 0.722 | 0.009 | 1.000 | 4.8 |
+
+Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (38 of 44, p < 0.001), rule_based (36 of 44, p < 0.001) and semantic (33 of 44, p = 0.0005). Differences against emotion-only ranking (p = 0.29) and hybrid with even split (p = 0.31) are not significant.
+
+### 9.5 Serving
+
+44 requests per endpoint through the FastAPI app:
+
+| | GPU (RTX 3060 Laptop) | CPU (16 threads) |
+|---|---|---|
+| Startup, including imports | 4.0 s | 3.7 s |
+| Process memory after startup | 1,198 MB | 1,037 MB |
+| GPU memory, peak during requests | 757 MB | n/a |
+| `/v1/emotions` mean / P95 | 5.9 / 6.7 ms | 16.8 / 19.2 ms |
+| `/v1/bouquets/generate` mean / P95 | 44.0 / 75.9 ms | 59.6 / 89.1 ms |
+| Optimization alone mean / P95 | 20.0 / 47.2 ms | 21.4 / 47.9 ms |
+
+## 10. Discussion
+
+- The ranking does most of the emotional work. Optimization adds guarantees (size, budget, color, diversity, focal and filler rules) and a small, non-significant alignment gain.
+- The optimizer lowers occasion fit (0.858 to 0.722, bereavement 1.00 to 0.58) because its objective rewards emotion match and sees occasion only through the relevance term. A future version should add occasion fit to the objective explicitly and tune its weight on a separate development set, not on these 44 scenarios.
+- Intent translation matters more than raw classifier accuracy for bouquets. "I'm sad she lost someone" has 0.86 sadness, yet the target becomes 58% caring, and the bouquet follows.
+- Class weighting was the single largest classifier improvement. Rare emotions such as grief matter far more for flowers than for Reddit comments.
+
+## 11. Limitations
+
+- 136 flower and color combinations, below the target of 200. No further reliable structured source was found, and no rows were invented. Popular florist flowers such as gerbera appear in no source used.
+- Meanings come from Victorian English and modern North American sources. White flowers signal mourning in parts of East Asia; the system does not model this.
+- Flower vectors and the evaluation scenarios were written by one person, who also wrote the rules. No florist validated them.
+- Proxy metrics are not human judgments. The human rating protocol in `docs/human_evaluation.md` is ready, and no ratings were collected.
+- Prices and stock are demonstration values; the API returns `estimated_price: null`.
+- Intent rules read English only and miss sarcasm, paraphrase and long-range negation. Sarcastic messages get sincere bouquets.
+- GoEmotions comes from Reddit. Messages written for gifts differ in tone and vocabulary.
+
+## 12. Future work
+
+1. Collect the human ratings and florist feedback, then fit the hybrid weights and $\lambda$ on those ratings.
+2. Add occasion fit to the optimizer objective.
+3. Add non-Western symbolism sources and a `culture` request field.
+4. Replace demonstration prices with a supplier price feed.
+5. Fine-tune the classifier further on gift-message text once labeled examples exist.
+6. Add color harmony rules from floristry practice to the aesthetic constraints.

@@ -28,7 +28,7 @@ Emotional alignment: 0.89 | demonstration price: CAD 33.50
 Each flower in the API response carries:
 
 - `explanation`: the documented meanings behind the choice, with their sources
-- `why_chosen`: which of your intended emotions the flower carries and what share of the bouquet's total it supplies, the occasions its meanings fit, its role (focal, secondary, filler, greenery), and why it got its stem count
+- `why_chosen`: which of your intended emotions the flower carries and the flower's share of the bouquet total for each, the occasions its meanings fit, its role (focal, secondary, filler, greenery), and the reason for its stem count
 - `reasoning`: the same facts as structured data
 
 The bouquet also has a `reasoning` summary comparing the emotion mix aimed for with the mix delivered, and naming strong candidates left out.
