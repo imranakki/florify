@@ -135,6 +135,7 @@ def recommend(request: RecommendRequest):
             "semantic_score": round(float(row["semantic_score"]), 4),
             "occasion_score": round(float(row["occasion_score"]), 4),
             "meanings": meanings, "explanation": explanation, "sources": row["sources"].split("|"),
+            "why_ranked": why_ranked(row),
         })
     return {
         "model_version": MODEL_VERSION,
@@ -144,6 +145,14 @@ def recommend(request: RecommendRequest):
         "flowers": flowers,
         "processing_time_ms": elapsed_ms(start),
     }
+
+
+def why_ranked(row):
+    """One sentence naming the score parts behind a flower's rank."""
+    parts = [f"emotion match {row['emotion_score']:.2f}", f"meaning similarity to your message {row['semantic_score']:.2f}"]
+    if row["occasion_score"] > 0:
+        parts.append("fits the occasion")
+    return "Ranked by " + ", ".join(parts) + "."
 
 
 @app.post("/v1/bouquets/generate")

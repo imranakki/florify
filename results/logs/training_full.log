@@ -37,3 +37,12 @@ Key                        | Status     |
 transformer_roberta_base: test micro F1 0.598, macro F1 0.472
 === reference
 reference_samlowe: test micro F1 0.599, macro F1 0.509
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+
+{'epoch': 1, 'train_loss': 0.3619475420156785, 'val_loss': 0.24352040611704556} 135s
+{'epoch': 2, 'train_loss': 0.22691581657448553, 'val_loss': 0.22013953853765186} 270s
+{'epoch': 3, 'train_loss': 0.19620082349072565, 'val_loss': 0.21195786774509998} 405s
+{'epoch': 4, 'train_loss': 0.17789123571569868, 'val_loss': 0.210990614801854} 540s
+transformer_roberta_base_weighted: test micro F1 0.601, macro F1 0.538

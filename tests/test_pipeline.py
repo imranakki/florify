@@ -23,7 +23,9 @@ def test_end_to_end_output_is_complete_and_json_serializable(artifacts):
         assert result["bouquet"]["feasible"]
         assert result["bouquet"]["total_stems"] == 12
         for flower in result["bouquet"]["flowers"]:
-            assert flower["explanation"] and flower["meanings"]
+            assert flower["explanation"] and flower["meanings"] and flower["why_chosen"]
+            shares = [e["share_supplied"] for e in flower["reasoning"]["emotions_carried"]]
+            assert all(0 <= share <= 1 for share in shares)
             row = artifacts["flowers"].set_index("flower_id").loc[flower["flower_id"]]
             # Every cited meaning exists in the documented flower data.
             assert all(m in row["meaning"] for m in flower["meanings"])

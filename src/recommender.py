@@ -219,6 +219,69 @@ def explain(flower_row, target, phrases, max_phrases=3):
     return text[0].upper() + text[1:], chosen["phrase"].tolist()
 
 
+ROLE_TEXT = {"focal": "a focal flower, the visual center of the bouquet",
+             "secondary": "a secondary flower that supports the focal blooms",
+             "filler": "a filler flower that adds volume between larger blooms",
+             "greenery": "greenery that frames the flowers"}
+
+
+def selection_reason(flower_row, flower_vector, target, quantities, vectors, index, intent=None):
+    """Explain why the optimizer chose this flower and this many stems.
+
+    quantities and vectors cover the whole bouquet; index is this flower's position in them.
+    The share of emotion j supplied by flower i is x_i f_ij / sum_k x_k f_kj on L1-normalized vectors.
+    """
+    intent = intent or {}
+    target = np.asarray(target, dtype=float).copy()
+    target[NEUTRAL] = 0
+    target = target / target.sum() if target.sum() > 0 else target
+    normalized = vectors / np.maximum(vectors.sum(axis=1, keepdims=True), 1e-12)
+    normalized[:, NEUTRAL] = 0
+    bouquet_mass = quantities @ normalized
+    own_mass = quantities[index] * normalized[index]
+    contribution = target * normalized[index]
+
+    carried = [j for j in np.argsort(-contribution)[:3] if contribution[j] > 0.01]
+    emotions = [{"emotion": GOEMOTIONS_LABELS[j],
+                 "target_weight": round(float(target[j]), 3),
+                 "share_supplied": round(float(own_mass[j] / bouquet_mass[j]), 3) if bouquet_mass[j] > 0 else 0.0}
+                for j in carried]
+
+    wanted_tags = set(intent.get("flower_occasion_tags", []))
+    flower_tags = set(str(flower_row.get("occasion") or "").split("|")) - {""}
+    occasion_match = sorted(wanted_tags & flower_tags)
+    role = flower_row.get("role", "secondary")
+    total = int(quantities.sum())
+    share = quantities[index] / total if total else 0.0
+
+    parts = []
+    if emotions:
+        named = ", ".join(f"{e['emotion']} ({e['share_supplied']:.0%} of the bouquet's {e['emotion']})" for e in emotions)
+        parts.append(f"Carries your intended {named}.")
+    if occasion_match:
+        tags = [t.replace("_", " ") for t in occasion_match]
+        named = tags[0] if len(tags) == 1 else ", ".join(tags[:-1]) + " and " + tags[-1]
+        parts.append(f"Its documented meanings fit {named} occasions.")
+    parts.append(f"Serves as {ROLE_TEXT.get(role, role)}.")
+    if share >= 0.34:
+        parts.append(f"Gets {quantities[index]} of {total} stems because it matches the main emotions most closely.")
+    elif quantities[index] == 1:
+        parts.append("One stem adds its meaning without shifting the bouquet's balance.")
+    else:
+        parts.append(f"{quantities[index]} stems balance its emotions against the rest of the bouquet.")
+    if flower_row.get("has_conflict"):
+        parts.append("Some sources also give a less positive reading, named in the explanation.")
+    return {
+        "summary": " ".join(parts),
+        "emotions_carried": emotions,
+        "occasion_match": occasion_match,
+        "role": role,
+        "stem_share": round(float(share), 3),
+        "ranking": {key: round(float(flower_row[key]), 4)
+                    for key in ["score", "emotion_score", "semantic_score", "occasion_score"] if key in flower_row},
+    }
+
+
 def main():
     from src.emotion_classifier import load_emotion_model
 

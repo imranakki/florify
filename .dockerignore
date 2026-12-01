@@ -14,5 +14,6 @@ data/processed
 # Only the deployed emotion model is needed at runtime.
 models/reference_samlowe
 models/bilstm
+models/transformer_roberta_base/
 models/transformer_distilroberta_base
 .env

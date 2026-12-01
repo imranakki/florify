@@ -25,8 +25,8 @@ from src.emotion_classifier import METRICS_DIR, MODELS_DIR, apply_thresholds, lo
 from src.intent import extract_intent
 from src.optimizer import default_constraints, make_candidates, optimize_bouquet
 from src.preprocessing import PROCESSED_DIR, normalize_text
-from src.recommender import (EMBEDDING_MODEL, embed, explain, load_encoder, load_representations,
-                             recommend_flowers)
+from src.recommender import (EMBEDDING_MODEL, NEUTRAL, embed, explain, load_encoder, load_representations,
+                             recommend_flowers, selection_reason)
 
 MODEL_VERSION = "1.0.0"
 MANIFEST_PATH = MODELS_DIR / "manifest.json"
@@ -136,7 +136,7 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
     if currency.upper() != "CAD":
         warnings.append(f"Prices exist only in CAD demonstration values, so the budget is read as CAD, not {currency}.")
     constraints = {**default_constraints(total_stems, budget), **(constraint_overrides or {})}
-    bouquet_flowers, optimization = [], None
+    bouquet_flowers, optimization, reasoning = [], None, None
     if len(ranked) == 0:
         warnings.append("No flower is left after the exclusions.")
     else:
@@ -151,6 +151,8 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
                 continue
             row = ranked.iloc[i]
             explanation, meanings = explain(row, target, artifacts["phrases"])
+            why = selection_reason(row, candidate_arrays["vectors"][i], target, optimization["x"],
+                                   candidate_arrays["vectors"], i, intent)
             bouquet_flowers.append({
                 "flower_id": int(row["flower_id"]),
                 "name": row["name"],
@@ -159,11 +161,14 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
                 "quantity": int(quantity),
                 "meanings": meanings,
                 "explanation": explanation,
+                "why_chosen": why["summary"],
+                "reasoning": why,
                 "sources": row["sources"].split("|"),
                 "relevance_score": round(float(row["score"]), 4),
                 "demo_unit_price_cad": float(row["demo_price_cad"]),
             })
         bouquet_flowers.sort(key=lambda f: -f["quantity"])
+        reasoning = bouquet_reasoning(intent, target, optimization["x"], candidate_arrays["vectors"], ranked)
 
     feasible = optimization is not None and not optimization["violations"]
     demo_total = round(sum(f["quantity"] * f["demo_unit_price_cad"] for f in bouquet_flowers), 2)
@@ -198,11 +203,39 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
                 "seconds": round(optimization["seconds"], 4),
             },
             "feasible": feasible,
+            "reasoning": reasoning,
         },
         "warnings": warnings,
         "limitations": LIMITATIONS,
         "processing_time_ms": round(1000 * (time.perf_counter() - start), 1),
     }
+
+
+def emotion_mix(vector, top=4):
+    """Top emotions of a vector as shares of its total, neutral excluded."""
+    vector = np.asarray(vector, dtype=float).copy()
+    vector[NEUTRAL] = 0
+    total = vector.sum()
+    if total == 0:
+        return {}
+    return {GOEMOTIONS_LABELS[j]: round(float(vector[j] / total), 3) for j in np.argsort(-vector)[:top] if vector[j] > 0}
+
+
+def bouquet_reasoning(intent, target, quantities, vectors, ranked):
+    """Bouquet-level 'why': the emotion mix aimed for, the mix delivered, and strong flowers left out."""
+    normalized = vectors / np.maximum(vectors.sum(axis=1, keepdims=True), 1e-12)
+    delivered = emotion_mix(quantities @ normalized)
+    aimed = emotion_mix(target)
+    left_out = [f"{'' if r.color == 'Any' else r.color + ' '}{r.name}" for i, r in enumerate(ranked.itertuples())
+                if quantities[i] == 0][:3]
+    felt = ", ".join(intent["sender_emotions"]) or "no strong emotion"
+    summary = (f"Your message reads as {felt}. The bouquet aims to express "
+               + ", ".join(f"{k} ({v:.0%})" for k, v in aimed.items())
+               + ". The chosen stems deliver " + ", ".join(f"{k} ({v:.0%})" for k, v in delivered.items()) + ".")
+    if left_out:
+        summary += (f" Also ranked high but left out: {', '.join(left_out)}. Adding them would move the emotion mix"
+                    " further from the target or break a size, budget, color or diversity limit.")
+    return {"summary": summary, "target_mix": aimed, "bouquet_mix": delivered, "ranked_but_not_used": left_out}
 
 
 def display_bouquet(result):
@@ -212,6 +245,9 @@ def display_bouquet(result):
     for flower in result["bouquet"]["flowers"]:
         color = "" if flower["color"] == "Any" else flower["color"] + " "
         print(f"  {flower['quantity']} x {color}{flower['name']}: {flower['explanation']}")
+        print(f"      Why: {flower['why_chosen']}")
+    if result["bouquet"]["reasoning"]:
+        print("Why this bouquet:", result["bouquet"]["reasoning"]["summary"])
     print("Alignment:", result["bouquet"]["emotional_alignment"], "| demo price CAD", result["bouquet"]["demo_price_total"])
     for warning in result["warnings"]:
         print("Warning:", warning)

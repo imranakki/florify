@@ -1,0 +1,8 @@
+method,alignment_rule,alignment_nlp,alignment_embedding_emotion,occasion_fit,semantic_relevance,inappropriate_share,constraints_met,distinct_flowers,diversity_entropy,seconds
+random,0.266,0.183,0.118,0.239,0.139,0.153,0.477,4.0,1.386,0.009
+rule_based,0.333,0.243,0.124,0.909,0.219,0.085,0.886,4.0,1.386,0.009
+emotion,0.482,0.298,0.135,0.636,0.195,0.0,0.614,4.0,1.386,0.012
+semantic,0.419,0.252,0.136,0.574,0.309,0.034,0.477,4.0,1.386,0.012
+hybrid,0.471,0.292,0.136,0.858,0.234,0.011,0.591,4.0,1.386,0.012
+hybrid_greedy,0.517,0.291,0.135,0.752,0.227,0.008,1.0,5.136,1.436,0.014
+hybrid_cpsat,0.53,0.306,0.137,0.722,0.231,0.009,1.0,4.841,1.384,0.034

@@ -2,7 +2,7 @@
   "model_version": "1.0.0",
   "created": "2026-12-02",
   "emotion_model": {
-    "name": "transformer_roberta_base",
+    "name": "transformer_roberta_base_weighted",
     "architecture": "roberta-base fine-tuned, sigmoid head",
     "hyperparameters": {
       "pretrained": "roberta-base",
@@ -12,6 +12,7 @@
       "epochs": 4,
       "max_len": 64,
       "precision": "bf16",
+      "class_weighting": true,
       "best_epoch": 4
     },
     "selection_rule": "highest validation macro F1 among models trained in this project",
@@ -19,7 +20,8 @@
       "baseline": 0.477,
       "bilstm": 0.4635,
       "transformer_distilroberta_base": 0.4886,
-      "transformer_roberta_base": 0.4936
+      "transformer_roberta_base": 0.4936,
+      "transformer_roberta_base_weighted": 0.5577
     }
   },
   "labels": [
@@ -53,34 +55,34 @@
     "neutral"
   ],
   "thresholds": {
-    "admiration": 0.5,
-    "amusement": 0.35,
-    "anger": 0.5,
-    "annoyance": 0.2,
-    "approval": 0.25,
-    "caring": 0.15,
-    "confusion": 0.25,
-    "curiosity": 0.2,
-    "desire": 0.45,
-    "disappointment": 0.15,
-    "disapproval": 0.25,
-    "disgust": 0.3,
-    "embarrassment": 0.2,
-    "excitement": 0.4,
-    "fear": 0.2,
-    "gratitude": 0.55,
-    "grief": 0.5,
-    "joy": 0.2,
-    "love": 0.3,
-    "nervousness": 0.1,
-    "optimism": 0.2,
-    "pride": 0.5,
-    "realization": 0.2,
+    "admiration": 0.65,
+    "amusement": 0.7,
+    "anger": 0.8,
+    "annoyance": 0.5,
+    "approval": 0.5,
+    "caring": 0.55,
+    "confusion": 0.65,
+    "curiosity": 0.55,
+    "desire": 0.7,
+    "disappointment": 0.6,
+    "disapproval": 0.55,
+    "disgust": 0.85,
+    "embarrassment": 0.75,
+    "excitement": 0.8,
+    "fear": 0.75,
+    "gratitude": 0.85,
+    "grief": 0.45,
+    "joy": 0.7,
+    "love": 0.75,
+    "nervousness": 0.75,
+    "optimism": 0.6,
+    "pride": 0.35,
+    "realization": 0.7,
     "relief": 0.5,
-    "remorse": 0.25,
-    "sadness": 0.25,
-    "surprise": 0.2,
-    "neutral": 0.2
+    "remorse": 0.65,
+    "sadness": 0.75,
+    "surprise": 0.6,
+    "neutral": 0.35
   },
   "preprocessing": {
     "normalize_text": "collapse whitespace, keep case, punctuation and emoji",
@@ -88,26 +90,26 @@
   },
   "training_metrics": {
     "validation": {
-      "micro_f1": 0.6102998789087541,
-      "macro_f1": 0.4936113616284257,
-      "weighted_f1": 0.6076836852254565,
-      "micro_precision": 0.5593419506462984,
-      "micro_recall": 0.671473354231975,
-      "macro_precision": 0.4864751019930655,
-      "macro_recall": 0.5256460976480051,
-      "hamming_loss": 0.03601047864778053,
-      "exact_match": 0.42370070033173607
+      "micro_f1": 0.6114658720022704,
+      "macro_f1": 0.557675370820691,
+      "weighted_f1": 0.6144064907974542,
+      "micro_precision": 0.5585947627689914,
+      "micro_recall": 0.6753918495297806,
+      "macro_precision": 0.5379349541885207,
+      "macro_recall": 0.5998231305587473,
+      "hamming_loss": 0.036043388973724395,
+      "exact_match": 0.4203833394765942
     },
     "test": {
-      "micro_f1": 0.5982650739476678,
-      "macro_f1": 0.47161880952428203,
-      "weighted_f1": 0.5966705492479979,
-      "micro_precision": 0.5438914027149321,
-      "micro_recall": 0.6647179649233687,
-      "macro_precision": 0.46196547508294655,
-      "macro_recall": 0.5134740118993434,
-      "hamming_loss": 0.037181815788780964,
-      "exact_match": 0.40648608807812786
+      "micro_f1": 0.6014898900319262,
+      "macro_f1": 0.5375755064762537,
+      "weighted_f1": 0.605931113685483,
+      "micro_precision": 0.5458408447077002,
+      "micro_recall": 0.6697740559330068,
+      "macro_precision": 0.5093679645898787,
+      "macro_recall": 0.5926483896161943,
+      "hamming_loss": 0.03696464766116508,
+      "exact_match": 0.4077759351391192
     }
   },
   "dataset_version": {
@@ -120,7 +122,7 @@
     "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
   },
   "artifacts": {
-    "emotion_model_dir": "models/transformer_roberta_base",
+    "emotion_model_dir": "models/transformer_roberta_base_weighted",
     "flowers": "models/flowers.csv",
     "flower_representations": "models/flower_representations.npz",
     "flower_phrases": "models/flower_phrases.csv"

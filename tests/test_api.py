@@ -28,7 +28,7 @@ def test_emotions_returns_all_labels(client):
 def test_recommend_returns_grounded_explanations(client):
     body = client.post("/v1/flowers/recommend", json={"text": "I am so sorry, please forgive me.", "top_k": 5}).json()
     assert len(body["flowers"]) == 5
-    assert all(flower["meanings"] and flower["sources"] for flower in body["flowers"])
+    assert all(flower["meanings"] and flower["sources"] and flower["why_ranked"] for flower in body["flowers"])
 
 
 def test_generate_bouquet_respects_size_and_budget(client):
@@ -42,6 +42,8 @@ def test_generate_bouquet_respects_size_and_budget(client):
     assert bouquet["demo_price_total"] <= 50
     assert 0 <= bouquet["emotional_alignment"] <= 1
     assert len({f["flower_id"] for f in bouquet["flowers"]}) >= 3
+    assert all(f["why_chosen"] and f["reasoning"]["role"] for f in bouquet["flowers"])
+    assert bouquet["reasoning"]["summary"] and bouquet["reasoning"]["bouquet_mix"]
 
 
 def test_only_text_is_required(client):
