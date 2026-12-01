@@ -6,6 +6,7 @@ order as the classifier. Three ways to build f_i:
     A. rules:     regex rules from data/raw/manual/symbolism_rules.json
     B. nlp:       the trained emotion classifier applied to each documented meaning
     C. embedding: sentence-embedding similarity between meanings and emotion descriptions
+    D. codex:     labels Codex proposed offline for each meaning phrase (never called at inference)
 
 Ranking uses the cosine similarity s_i = e.f_i / (|e| |f_i|) between the target vector e and f_i,
 optionally mixed with semantic and occasion scores.
@@ -94,6 +95,23 @@ def share(phrases, pattern, flower_ids):
     return np.array([sums[i] / totals[i] for i in flower_ids])
 
 
+CODEX_LABELS_PATH = MANUAL_DIR / "codex_phrase_labels.csv"
+
+
+def codex_phrase_vectors(phrases):
+    """Phrase vectors from labels Codex proposed offline (data/raw/manual/codex_phrase_labels.csv).
+
+    Codex saw only the meaning phrases, never flower names, and never runs at inference time.
+    """
+    labels = pd.read_csv(CODEX_LABELS_PATH).set_index("phrase")["labels"].to_dict()
+    vectors = np.zeros((len(phrases), len(GOEMOTIONS_LABELS)))
+    for row, phrase in enumerate(phrases):
+        for item in labels.get(phrase, "neutral:1").split("|"):
+            label, weight = item.split(":")
+            vectors[row, GOEMOTIONS_LABELS.index(label)] = float(weight)
+    return vectors
+
+
 def load_encoder(device=None):
     from sentence_transformers import SentenceTransformer
     return SentenceTransformer(EMBEDDING_MODEL, device=device)
@@ -117,6 +135,10 @@ def build_representations(flowers, emotion_predict=None, encoder=None):
         "grief_share": share(phrases, rules["compiled_grief"], flower_ids),
         "romance_share": share(phrases, rules["compiled_occasions"]["romance"], flower_ids),
     }
+    if CODEX_LABELS_PATH.exists():
+        result["codex"] = aggregate(phrases, codex_phrase_vectors(phrases["phrase"]), flower_ids)
+        # Average of two independent annotators: the project author's rules and Codex.
+        result["rule_codex"] = (result["rule"] + result["codex"]) / 2
     if emotion_predict is not None:
         nlp_phrase_vectors = emotion_predict(phrases["phrase"].tolist())
         result["nlp"] = aggregate(phrases, nlp_phrase_vectors, flower_ids)

@@ -99,7 +99,7 @@ Each combination has meaning phrases $k$ with source weights $w_k$ (modern 1.0, 
 
 $$\mathbf f_i = \frac{\sum_k w_k \mathbf v_k}{\sum_k w_k}$$
 
-Three choices of $\mathbf v_k$: (A) ordered regex rules mapping phrases to GoEmotions labels, (B) the trained classifier applied to the phrase, (C) clipped cosine similarity between MiniLM embeddings of the phrase and of short emotion descriptions. A 32-flower subset was annotated by the author before looking at any output, and the approach with the best top-1 hit rate is deployed.
+Four choices of $\mathbf v_k$: (A) ordered regex rules mapping phrases to GoEmotions labels, (B) the trained classifier applied to the phrase, (C) clipped cosine similarity between MiniLM embeddings of the phrase and of short emotion descriptions, (D) labels proposed offline by Codex. For D, Codex saw only the 357 unique phrase texts in an empty read-only folder, with no flower names and no validation answers, and a JSON schema limited the answer to 1 to 3 GoEmotions labels with weights. Codex is a labeling helper only: the system never calls Codex at inference. The prompt and schema are in `docs/`. A 32-flower subset was annotated by the author before looking at any output, and the approach with the best top-1 hit rate is deployed.
 
 ## 6. Intent
 
@@ -146,7 +146,9 @@ Observations:
 
 ### 9.2 Flower representations
 
-Manual validation on 32 combinations (top-1 hit / recall@3): rules 0.938 / 0.911, embeddings 0.844 / 0.729, classifier on phrases 0.688 / 0.656. The classifier labels about half the meaning phrases `neutral` because bare nouns ("innocence", "wealth") rarely carry emotion in Reddit comments. Rules are deployed. The author wrote both the rules and the annotations, which favors the rules.
+Manual validation on 32 combinations (top-1 hit / recall@3): rules 0.938 / 0.911, average of rules and Codex 0.906 / 0.896, embeddings 0.844 / 0.729, Codex 0.781 / 0.760, classifier on phrases 0.688 / 0.656.
+
+Rules and Codex agree on the top label of 62.5% of phrases (Cohen's kappa 0.588, moderate agreement). Codex labels 24.9% of phrases neutral, the rules 6.7%. Most disagreements are judgment calls ("friendship": caring for the rules, love for Codex). The classifier labels about half the meaning phrases `neutral` because bare nouns ("innocence", "wealth") rarely carry emotion in Reddit comments. Rules are deployed. The author wrote both the rules and the annotations, which favors the rules; the rule and Codex average scores close behind and depends less on one person's judgment.
 
 ### 9.3 Optimization
 
@@ -190,7 +192,7 @@ Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (38 of 44, p <
 
 - 136 flower and color combinations, below the target of 200. No further reliable structured source was found, and no rows were invented. Popular florist flowers such as gerbera appear in no source used.
 - Meanings come from Victorian English and modern North American sources. White flowers signal mourning in parts of East Asia; the system does not model this.
-- Flower vectors and the evaluation scenarios were written by one person, who also wrote the rules. No florist validated them.
+- Flower vectors and the evaluation scenarios were written by one person, who also wrote the rules. Codex labels give a second, automatic annotator, but no florist or human panel validated the vectors.
 - Proxy metrics are not human judgments. The human rating protocol in `docs/human_evaluation.md` is ready, and no ratings were collected.
 - Prices and stock are demonstration values; the API returns `estimated_price: null`.
 - Intent rules read English only and miss sarcasm, paraphrase and long-range negation. Sarcastic messages get sincere bouquets.

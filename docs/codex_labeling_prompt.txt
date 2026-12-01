@@ -1,0 +1,14 @@
+You are annotating a dataset. Below is a list of short phrases. Each phrase is a documented symbolic meaning of a flower, taken from Victorian flower dictionaries and modern horticulture references. You do not know which flower each phrase belongs to, and you must not guess.
+
+Task: for each phrase, list the emotions a person would be expressing if they sent a message with this meaning. Use only these 28 GoEmotions labels:
+admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral
+
+Rules:
+- Give 1 to 3 emotions per phrase, each with a weight from 0 to 1 (1 = the phrase clearly expresses this emotion).
+- Judge only the words of the phrase. Do not add outside knowledge about flowers or add meanings the phrase does not state.
+- Negative meanings get negative emotions (for example "jealousy" -> annoyance or anger). Do not soften them.
+- If a phrase carries no emotion (for example "variety" or "flower emblem of holland"), answer neutral with weight 1.
+- Return every phrase exactly once, copied exactly as given, in the same order.
+- Do not read or write any files. Answer only with the JSON.
+
+Phrases, one per line:

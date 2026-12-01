@@ -1,0 +1,358 @@
+phrase,labels
+friendship,love:0.8|caring:0.7
+secret love,love:1
+aspiring,desire:0.9|optimism:0.7
+pride,pride:1
+timidity,nervousness:0.9|fear:0.6
+splendid beauty,admiration:1
+pastoral poetry,neutral:1
+dramatic,neutral:1
+forsaken,sadness:1|disappointment:0.8
+fragile,neutral:1
+preference,approval:0.8
+fame speaks him great and good,admiration:0.9|approval:0.9
+promis,neutral:1
+variety,neutral:1
+afterthought,neutral:1
+i partake your sentiments,approval:0.9
+i will think of it,neutral:1
+after-thought,neutral:1
+symbol of love,love:1
+daintiness,neutral:1
+contentment,joy:0.9
+love,love:1
+patience,neutral:1
+everlasting love,love:1
+festivity,joy:0.9|excitement:0.8
+celibacy,neutral:1
+delicacy,neutral:1
+single blessedness,joy:0.7
+anticipation,excitement:0.7
+good luck,optimism:0.9
+justice,neutral:1
+encouragement,optimism:0.9|caring:0.7
+beauty,admiration:0.9
+regal,neutral:1
+deep affection,love:1|caring:0.8
+graciousness,caring:0.7
+longing for you,desire:1|love:0.8
+you're a flame in my heart,love:1|desire:0.9
+you're adorable,admiration:1|love:0.8
+fascination,curiosity:0.9|admiration:0.7
+women love,love:1
+female love,love:1
+mother's love,love:1|caring:0.9
+devotion,love:0.9|caring:0.8
+alas! for my poor heart,sadness:1
+woman's love,love:1
+i'll never forget you,love:0.8|caring:0.8
+mother's undying love and gratitude,love:1|gratitude:1|caring:0.9
+gratitude,gratitude:1
+capriciousness,neutral:1
+unpredictable,neutral:1
+whimsical charm,admiration:0.8|amusement:0.6
+adventurous,excitement:0.7|curiosity:0.6
+my heart aches for you,sadness:0.9|love:0.8|desire:0.8
+admiration,admiration:1
+alas for my poor heart,sadness:1
+my heart aches,sadness:1
+deep love,love:1
+deep love and affection,love:1|caring:0.8
+flashy,neutral:1
+refusal,disapproval:0.9
+no,disapproval:0.7
+sorry i can't be with you,remorse:0.9|sadness:0.8
+wish i could be with you,desire:1|sadness:0.7
+i cannot be with you,neutral:1
+sweet and lovely,admiration:0.9|love:0.7
+innocence,neutral:1
+pure love,love:1
+woman's good luck gift,optimism:0.8
+sweet love,love:1
+good luck and faithfulness,optimism:0.9
+remembrance,neutral:1
+disdain,disapproval:1|disgust:0.8
+disappointment,disappointment:1
+rejection,disapproval:0.9
+cheerful,joy:1
+patience in adversity,neutral:1
+truth,neutral:1
+excitement,excitement:1
+i love,love:1
+i love you,love:1
+sharing,caring:0.6
+slighted love,sadness:0.9|disappointment:0.9|love:0.8
+secret admirer,admiration:1|love:0.7
+always cheerful,joy:1
+peaceful,neutral:1
+regard,approval:0.7|caring:0.6
+self-love,love:1
+unequalled love,love:1
+you're the only one,love:0.9
+the sun is always shining when i'm with you,joy:1|love:0.9
+chivalry,caring:0.7
+unequaled love,love:1
+instability,neutral:1
+good taste,approval:0.9
+i share your sentiments,approval:0.9
+loyal love,love:1
+i'll never tell,neutral:1
+purity,neutral:1
+true friendship,love:0.8|caring:0.8
+boldness,neutral:1
+magic,neutral:1
+confidence and shelter,optimism:0.7|caring:0.7
+secret bonds of love,love:1
+forget me not,desire:0.8
+true love,love:1
+memories,neutral:1
+true love memories,love:1
+do not forget me,desire:0.9
+remember me forever,desire:0.9
+spirited,excitement:0.7
+you're lovely,admiration:1
+joy,joy:1
+proud,pride:1
+give me a break,annoyance:0.9
+i'm really sincere,neutral:1
+flower of the gladiators,neutral:1
+integrity,neutral:1
+strength,neutral:1
+victory,pride:0.8|joy:0.8
+strength of character,admiration:0.7
+good fortune,optimism:0.8
+solitude,neutral:1
+protection,caring:0.8
+wishes will come true,optimism:1
+faithfulness,neutral:1
+eternal love,love:1
+scandal,disapproval:0.9
+calumny,disapproval:0.9|anger:0.6
+tranquilize my anxiety,nervousness:1|desire:0.7
+anxiety,nervousness:1|fear:0.7
+generous and devoted affection,love:1|caring:0.9
+bonds of love,love:1
+the colour of my fate,neutral:1
+sport,neutral:1
+game,neutral:1
+play,amusement:0.7
+games and sports,neutral:1
+rashness,neutral:1
+sincerity,neutral:1
+constancy,neutral:1
+consistency and sincerity,neutral:1
+playful joy,joy:1|amusement:0.9
+i am sorry,remorse:1
+please forgive me,remorse:1
+sorrow,sadness:1
+deep sorrow or forgiveness,sadness:1|caring:0.6
+unobtrusive loveliness,admiration:0.9
+loveliness,admiration:0.9
+i'll pray for you,caring:0.9
+prayers for someone,caring:0.8
+purity and loveliness,admiration:0.9
+jealousy,annoyance:0.9|anger:0.8
+a boaster,pride:0.9|disapproval:0.6
+heartlessness,disapproval:0.9
+thank you for understanding,gratitude:1
+frigidity,disapproval:0.7
+gratitude for being understood,gratitude:1
+frigidity and heartlessness,disapproval:0.9
+perseverance,neutral:1
+message,neutral:1
+your friendship means so much to me,love:0.9|gratitude:0.9|caring:0.8
+faith,optimism:0.7
+hope,optimism:1
+trust,approval:0.7
+wisdom,neutral:1
+valor,neutral:1
+inspiration,admiration:0.7|optimism:0.7
+fidelity,neutral:1
+marriage,neutral:1
+wedded love,love:1
+affection,love:1|caring:0.8
+amiability,caring:0.7
+amiableness,caring:0.7
+grace and elegance,admiration:0.8
+grace,admiration:0.7
+elegance,admiration:0.8
+i desire a return of affection,desire:1|love:0.9
+desire,desire:1
+love me,desire:1
+affection returned,love:1|joy:0.7
+sympathy,caring:1|sadness:0.6
+desire for affection returned,desire:1|love:0.9
+lightness,neutral:1
+levity,amusement:0.8
+open heart,caring:0.8|love:0.7
+fickleness (pink or simple varieties),disapproval:0.8
+beautiful spirit,admiration:1
+fickleness,disapproval:0.8
+haughtiness,pride:0.9|disapproval:0.6
+distrust,disapproval:0.8|nervousness:0.6
+mistrust,disapproval:0.8|nervousness:0.6
+first emotions of love,love:1
+old love,love:1
+joy of youth,joy:1
+first love,love:1
+youthful innocence,neutral:1
+youth,neutral:1
+majesty,admiration:0.8
+hatred,anger:1|disgust:0.9
+ambition,desire:0.9
+sweetness,caring:0.6
+purity and modesty,neutral:1
+virginity,neutral:1
+it's heavenly to be with you,joy:1|love:0.9
+heavenly,admiration:0.8|joy:0.7
+celebration,joy:1|excitement:0.8
+falsehood,disapproval:0.9
+gaiety,joy:1
+i'm walking on air,joy:1|excitement:0.8
+false and gay,joy:0.9|disapproval:0.8
+happy,joy:1
+gay,joy:0.9
+walking on air,joy:1|excitement:0.8
+return of happiness,joy:1|relief:0.7
+tears of the virgin mary,sadness:0.8
+return to happiness,joy:1|relief:0.7
+humility,neutral:1
+you've made my life complete,love:1|joy:0.9|gratitude:0.8
+happiness,joy:1
+tears of virgin mary,sadness:0.8
+calming,relief:0.8
+love of nature,love:1
+nobility,neutral:1
+dignity,neutral:1
+uneasiness,nervousness:1|fear:0.6
+grief,grief:1|sadness:0.9
+cruelty,disapproval:0.9|anger:0.7
+desire for riches,desire:1
+hebrew emblem of marriage,neutral:1
+love in a marriage,love:1
+egotism,pride:0.9|disapproval:0.6
+formality,neutral:1
+stay as sweet as you are,approval:0.9|caring:0.7
+stay sweet,approval:0.8|caring:0.7
+your purity equals your loveliness,admiration:1|approval:0.8
+fruitfulness,neutral:1
+fertility,neutral:1
+refinement,admiration:0.6
+beautiful lady,admiration:1
+chinese symbol for many children,neutral:1
+luxury,neutral:1
+delicate beauty,admiration:0.9
+shame,embarrassment:1
+bashfulness,embarrassment:0.8|nervousness:0.8
+happy life,joy:1
+happy marriage,joy:1
+bashful,embarrassment:0.8|nervousness:0.8
+romance,love:0.9|desire:0.7
+prosperity,neutral:1
+new beginnings,optimism:0.8
+healing,relief:0.7
+consolation,caring:0.9|relief:0.7
+sleep,neutral:1
+eternal sleep,grief:0.8|sadness:0.7
+oblivion,neutral:1
+imagination,neutral:1
+fantastic extravagance,admiration:0.7|excitement:0.6
+pleasure,joy:1
+my bane,annoyance:0.9|anger:0.7
+my antidote,relief:0.9
+wealth,neutral:1
+success,pride:0.8|joy:0.7
+delicate femininity,neutral:1
+you are rich in attractions,admiration:1|desire:0.7
+you are radiant with charms,admiration:1
+ingratitude,disapproval:0.9|disappointment:0.7
+radiant,admiration:0.7
+beauty always new,admiration:1
+simplicity,neutral:1
+passion,desire:0.9|excitement:0.8
+emblem of love!,love:1
+unconscious beauty,admiration:0.9
+modesty,neutral:1
+bashful shame,embarrassment:1|nervousness:0.8
+mourning,grief:1|sadness:0.9
+love at first sight,love:1
+desire and enthusiasm,desire:1|excitement:1
+perfect happiness,joy:1
+please believe me,desire:0.7
+gentleness,caring:0.8
+appreciation,gratitude:0.9|admiration:0.8
+enchantment,admiration:0.9|joy:0.8
+love and passion,love:1|desire:0.9
+passionate love,love:1|desire:0.9
+unity,neutral:1
+flower emblem of england,neutral:1
+i am worthy of you,pride:0.9
+silence,neutral:1
+innocence and purity,neutral:1
+you're heavenly,admiration:1|love:0.7
+secrecy and silence,neutral:1
+i'm worthy of you,pride:0.9
+reverence,admiration:1
+a new beginning,optimism:0.8
+a fresh start,optimism:0.9
+secrecy,neutral:1
+decrease of love,sadness:0.8|disappointment:0.7
+jealously,annoyance:0.9|anger:0.8
+infidelity,disapproval:0.9|anger:0.7
+try to care,desire:0.8
+gladness,joy:1
+your presence revives me,joy:0.9|relief:0.8
+i think of you,caring:0.7
+forever mine,love:0.9|desire:0.8
+presumption,disapproval:0.8|pride:0.6
+deception,disapproval:0.9
+gracious lady,admiration:0.8|approval:0.7
+presumptuous,disapproval:0.8|pride:0.6
+happiness in marriage,joy:1
+desire to travel,desire:1
+lasting beauty,admiration:1
+bonds of affection,love:1|caring:0.8
+promptness,neutral:1
+you'll always be beautiful to me,admiration:1|love:0.9
+adoration,love:1|admiration:1
+false riches,disapproval:0.8|disappointment:0.7
+departure,neutral:1
+delicate pleasures,joy:0.9
+good-bye,neutral:1
+blissful pleasure,joy:1
+thank you for a lovely time,gratitude:1|joy:0.9
+blissful pleasures,joy:1
+goodbye,neutral:1
+shyness,nervousness:0.9|embarrassment:0.7
+thank you for lovely time,gratitude:1|joy:0.9
+gallantry,caring:0.7
+finesse,neutral:1
+dangerous pleasures,joy:0.8|excitement:0.7
+fame,neutral:1
+declaration of love,love:1
+perfect lover,love:0.9|admiration:0.9
+flower emblem of holland,neutral:1
+deep and enduring love,love:1
+rebirth,optimism:0.7
+caring,caring:1
+royalty,neutral:1
+believe me,desire:0.7
+beautiful eyes,admiration:1
+forgiveness,caring:0.7
+hopeless love,love:1|sadness:0.9|disappointment:0.8
+there's sunshine in your smile,admiration:0.9|joy:0.9
+sunshine in your smile,admiration:0.9|joy:0.9
+hopelessly in love,love:1|desire:0.9
+watchfulness,neutral:1
+modesty & humility,neutral:1
+i'll always be there,caring:1
+candour,neutral:1
+rural happiness,joy:1
+war,anger:0.8
+good health,neutral:1
+thoughts of absent friends,caring:0.8|love:0.7
+lasting affection,love:1|caring:0.8
+thoughts of friends,caring:0.7
+lasting affection provider,love:0.9|caring:0.9
+thinking (or in memory) or an absent friend,caring:0.8
+goodness,approval:0.8

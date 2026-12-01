@@ -107,6 +107,7 @@ Hand-written project files, all labeled as such:
 - `data/raw/manual/symbolism_rules.json`: meaning-to-emotion and meaning-to-occasion rules.
 - `data/raw/manual/evaluation_scenarios.csv`: 44 synthetic test messages.
 - `data/raw/manual/flower_validation.csv`, `difficult_cases.csv`, `emotion_descriptions.json`.
+- `data/raw/manual/codex_phrase_labels.csv`: emotion labels for the 357 meaning phrases, proposed offline by Codex as a second annotator. Codex saw only the phrase text (prompt and schema in `docs/`). The API never calls Codex. On the 32-flower check: rules 0.94 top-1, rules and Codex averaged 0.91, Codex alone 0.78.
 
 ## Run locally
 

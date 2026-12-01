@@ -256,7 +256,7 @@ def display_bouquet(result):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--build-manifest", action="store_true")
-    parser.add_argument("--flower-vectors", default="rule", choices=["rule", "nlp", "embedding_emotion"])
+    parser.add_argument("--flower-vectors", default="rule", choices=["rule", "nlp", "embedding_emotion", "codex", "rule_codex"])
     parser.add_argument("--text", default="I want to thank my friend for always supporting me.")
     args = parser.parse_args()
     if args.build_manifest:
