@@ -2,18 +2,20 @@
   "model_version": "1.0.0",
   "created": "2026-12-02",
   "emotion_model": {
-    "name": "transformer_roberta_base_weighted",
-    "architecture": "roberta-base fine-tuned, sigmoid head",
+    "name": "transformer_roberta_large_weighted",
+    "architecture": "roberta-large fine-tuned, sigmoid head",
     "hyperparameters": {
-      "pretrained": "roberta-base",
-      "lr": 2e-05,
-      "batch_size": 32,
-      "grad_accumulation": 1,
+      "pretrained": "roberta-large",
+      "lr": 1.5e-05,
+      "batch_size": 16,
+      "grad_accumulation": 2,
       "epochs": 4,
       "max_len": 64,
       "precision": "bf16",
       "class_weighting": true,
-      "best_epoch": 4
+      "seed": 42,
+      "optimizer": "adamw8bit",
+      "best_epoch": 3
     },
     "selection_rule": "highest validation macro F1 among models trained in this project",
     "validation_macro_f1": {
@@ -21,7 +23,13 @@
       "bilstm": 0.4635,
       "transformer_distilroberta_base": 0.4886,
       "transformer_roberta_base": 0.4936,
-      "transformer_roberta_base_weighted": 0.5577
+      "transformer_roberta_base_weighted": 0.5577,
+      "transformer_deberta_v3_base_weighted": 0.5465,
+      "transformer_modernbert_base_weighted": 0.5582,
+      "transformer_modernbert_base_weighted_lr2e5": 0.5606,
+      "transformer_electra_large_discriminator_weighted": 0.5405,
+      "transformer_roberta_large_weighted": 0.5657,
+      "transformer_roberta_large_weighted_lr1e5": 0.5603
     }
   },
   "labels": [
@@ -55,34 +63,34 @@
     "neutral"
   ],
   "thresholds": {
-    "admiration": 0.65,
+    "admiration": 0.7,
     "amusement": 0.7,
-    "anger": 0.8,
-    "annoyance": 0.5,
+    "anger": 0.75,
+    "annoyance": 0.45,
     "approval": 0.5,
-    "caring": 0.55,
-    "confusion": 0.65,
-    "curiosity": 0.55,
-    "desire": 0.7,
-    "disappointment": 0.6,
+    "caring": 0.7,
+    "confusion": 0.55,
+    "curiosity": 0.8,
+    "desire": 0.9,
+    "disappointment": 0.55,
     "disapproval": 0.55,
     "disgust": 0.85,
-    "embarrassment": 0.75,
-    "excitement": 0.8,
+    "embarrassment": 0.9,
+    "excitement": 0.7,
     "fear": 0.75,
     "gratitude": 0.85,
-    "grief": 0.45,
-    "joy": 0.7,
+    "grief": 0.6,
+    "joy": 0.65,
     "love": 0.75,
     "nervousness": 0.75,
-    "optimism": 0.6,
-    "pride": 0.35,
-    "realization": 0.7,
-    "relief": 0.5,
-    "remorse": 0.65,
-    "sadness": 0.75,
-    "surprise": 0.6,
-    "neutral": 0.35
+    "optimism": 0.65,
+    "pride": 0.5,
+    "realization": 0.8,
+    "relief": 0.7,
+    "remorse": 0.85,
+    "sadness": 0.9,
+    "surprise": 0.8,
+    "neutral": 0.25
   },
   "preprocessing": {
     "normalize_text": "collapse whitespace, keep case, punctuation and emoji",
@@ -90,26 +98,26 @@
   },
   "training_metrics": {
     "validation": {
-      "micro_f1": 0.6114658720022704,
-      "macro_f1": 0.557675370820691,
-      "weighted_f1": 0.6144064907974542,
-      "micro_precision": 0.5585947627689914,
-      "micro_recall": 0.6753918495297806,
-      "macro_precision": 0.5379349541885207,
-      "macro_recall": 0.5998231305587473,
-      "hamming_loss": 0.036043388973724395,
-      "exact_match": 0.4203833394765942
+      "micro_f1": 0.6179634027098757,
+      "macro_f1": 0.5657105179509001,
+      "weighted_f1": 0.6186209182991691,
+      "micro_precision": 0.5573192239858906,
+      "micro_recall": 0.6934169278996866,
+      "macro_precision": 0.5498662645956301,
+      "macro_recall": 0.6042036915311163,
+      "hamming_loss": 0.03600389658259175,
+      "exact_match": 0.41024695908588277
     },
     "test": {
-      "micro_f1": 0.6014898900319262,
-      "macro_f1": 0.5375755064762537,
-      "weighted_f1": 0.605931113685483,
-      "micro_precision": 0.5458408447077002,
-      "micro_recall": 0.6697740559330068,
-      "macro_precision": 0.5093679645898787,
-      "macro_recall": 0.5926483896161943,
-      "hamming_loss": 0.03696464766116508,
-      "exact_match": 0.4077759351391192
+      "micro_f1": 0.6092448639644642,
+      "macro_f1": 0.5480645898918487,
+      "weighted_f1": 0.6115955901775145,
+      "micro_precision": 0.5432603044931303,
+      "micro_recall": 0.6934744825406858,
+      "macro_precision": 0.5290328014115739,
+      "macro_recall": 0.6009461505597448,
+      "hamming_loss": 0.03705019874174103,
+      "exact_match": 0.3957987838584853
     }
   },
   "dataset_version": {
@@ -122,7 +130,7 @@
     "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
   },
   "artifacts": {
-    "emotion_model_dir": "models/transformer_roberta_base_weighted",
+    "emotion_model_dir": "models/transformer_roberta_large_weighted",
     "flowers": "models/flowers.csv",
     "flower_representations": "models/flower_representations.npz",
     "flower_phrases": "models/flower_phrases.csv"

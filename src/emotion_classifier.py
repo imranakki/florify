@@ -296,26 +296,37 @@ def transformer_predict_fn(model, tokenizer, device, max_len=64, batch_size=64):
 
 
 def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32, grad_accumulation=1,
-                      class_weighting=False):
+                      class_weighting=False, tokenizer_name=None, mixed_precision=True, epochs=None, seed=SEED,
+                      optimizer_name="adamw", name=None):
     from transformers import AutoModelForSequenceClassification, AutoTokenizer, get_linear_schedule_with_warmup
 
-    set_seed()
+    set_seed(seed)
     device = get_device()
     (X_train, Y_train), (X_val, Y_val), (X_test, Y_test) = load_splits(config["train_rows"])
-    tokenizer = AutoTokenizer.from_pretrained(pretrained)
+    # DeBERTa-v3's spm.model fails to load in transformers 5; a repo with the same vocabulary works.
+    tokenizer = AutoTokenizer.from_pretrained(tokenizer_name or pretrained)
+    # Load fp32 weights: transformers 5 keeps a checkpoint's stored dtype, and DeBERTa-v3 is stored in fp16,
+    # which overflows to NaN once AdamW updates the weights.
     model = AutoModelForSequenceClassification.from_pretrained(
-        pretrained, num_labels=len(GOEMOTIONS_LABELS), problem_type="multi_label_classification",
+        pretrained, dtype=torch.float32, num_labels=len(GOEMOTIONS_LABELS), problem_type="multi_label_classification",
         id2label=dict(enumerate(GOEMOTIONS_LABELS)), label2id={l: i for i, l in enumerate(GOEMOTIONS_LABELS)},
     ).to(device)
 
-    epochs = config["transformer_epochs"]
+    epochs = epochs or config["transformer_epochs"]
     steps = epochs * int(np.ceil(len(X_train) / (batch_size * grad_accumulation)))
-    optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.01)
+    if optimizer_name == "adamw8bit":
+        # 8-bit optimizer states let 300M+ parameter models fit in 6 GB of GPU memory.
+        import bitsandbytes as bnb
+        optimizer = bnb.optim.AdamW8bit(model.parameters(), lr=lr, weight_decay=0.01)
+    else:
+        optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.01)
     scheduler = get_linear_schedule_with_warmup(optimizer, int(0.1 * steps), steps)
     # bf16 needs no loss scaling. Older GPUs fall back to fp16 with a GradScaler.
-    use_bf16 = device.type == "cuda" and torch.cuda.is_bf16_supported()
+    # DeBERTa-v3 overflows to NaN under autocast, so it trains with mixed_precision=False (full fp32).
+    amp_enabled = device.type == "cuda" and mixed_precision
+    use_bf16 = amp_enabled and torch.cuda.is_bf16_supported()
     amp_dtype = torch.bfloat16 if use_bf16 else torch.float16
-    scaler = torch.amp.GradScaler(enabled=device.type == "cuda" and not use_bf16)
+    scaler = torch.amp.GradScaler(enabled=amp_enabled and not use_bf16)
     pos_weight = None
     if class_weighting:
         # Rare labels get a larger positive weight: sqrt(negatives / positives), capped at 10.
@@ -326,12 +337,12 @@ def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32,
 
     def batch_loss(texts, labels):
         batch = tokenizer(texts, padding=True, truncation=True, max_length=64, return_tensors="pt").to(device)
-        with torch.autocast(device.type, dtype=amp_dtype, enabled=device.type == "cuda"):
+        with torch.autocast(device.type, dtype=amp_dtype, enabled=amp_enabled):
             logits = model(**batch).logits
         return loss_fn(logits.float(), labels.to(device))
 
     history, best_val_loss = [], float("inf")
-    name = "transformer_" + pretrained.split("/")[-1].replace("-", "_") + ("_weighted" if class_weighting else "")
+    name = name or "transformer_" + pretrained.split("/")[-1].replace("-", "_").lower() + ("_weighted" if class_weighting else "")
     out_dir = MODELS_DIR / name
     start = time.perf_counter()
     for epoch in range(1, epochs + 1):
@@ -357,6 +368,8 @@ def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32,
             val_loss = total / len(X_val)
         history.append({"epoch": epoch, "train_loss": epoch_loss / len(X_train), "val_loss": float(val_loss)})
         print(history[-1], f"{time.perf_counter() - start:.0f}s")
+        if not np.isfinite(val_loss):
+            raise RuntimeError("Loss became NaN; retry with --no-mixed-precision or a lower learning rate.")
         if val_loss < best_val_loss:
             best_val_loss = val_loss
             model.save_pretrained(out_dir)
@@ -372,7 +385,8 @@ def train_transformer(config, pretrained="roberta-base", lr=3e-5, batch_size=32,
     return save_results(name, P_val, P_test, Y_val, Y_test, thresholds, {
         "hyperparameters": {"pretrained": pretrained, "lr": lr, "batch_size": batch_size,
                             "grad_accumulation": grad_accumulation, "epochs": epochs, "max_len": 64,
-                            "precision": "bf16" if use_bf16 else "fp16", "class_weighting": class_weighting,
+                            "precision": ("bf16" if use_bf16 else "fp16") if amp_enabled else "fp32",
+                            "class_weighting": class_weighting, "seed": seed, "optimizer": optimizer_name,
                             "best_epoch": int(np.argmin([h["val_loss"] for h in history]) + 1)},
         "history": history,
         "train_seconds": round(train_seconds, 1),
@@ -457,6 +471,12 @@ if __name__ == "__main__":
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--grad-accumulation", type=int, default=1)
     parser.add_argument("--class-weighting", action="store_true", help="weight rare labels in the BCE loss")
+    parser.add_argument("--tokenizer", default=None, help="load the tokenizer from another repo with the same vocabulary")
+    parser.add_argument("--no-mixed-precision", action="store_true", help="train in full fp32")
+    parser.add_argument("--epochs", type=int, default=None)
+    parser.add_argument("--seed", type=int, default=SEED)
+    parser.add_argument("--optimizer", choices=["adamw", "adamw8bit"], default="adamw")
+    parser.add_argument("--name", default=None, help="model directory name under models/")
     args = parser.parse_args()
     config = CONFIGS[args.mode]
     set_seed()
@@ -466,6 +486,7 @@ if __name__ == "__main__":
         train_bilstm(config)
     elif args.model == "transformer":
         train_transformer(config, args.pretrained, args.lr, args.batch_size, args.grad_accumulation,
-                          args.class_weighting)
+                          args.class_weighting, args.tokenizer, not args.no_mixed_precision, args.epochs, args.seed,
+                          args.optimizer, args.name)
     else:
         evaluate_reference()

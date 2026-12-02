@@ -25,20 +25,24 @@ from src.emotion_classifier import METRICS_DIR, MODELS_DIR, apply_thresholds, lo
 from src.intent import extract_intent
 from src.optimizer import default_constraints, make_candidates, optimize_bouquet
 from src.preprocessing import PROCESSED_DIR, normalize_text
-from src.recommender import (EMBEDDING_MODEL, NEUTRAL, embed, explain, load_encoder, load_representations,
-                             recommend_flowers, selection_reason)
+from src.meaning import CONFIG_PATH as MEANING_CONFIG, load_meaning, read_meaning
+from src.recommender import (EMBEDDING_MODEL, NEUTRAL, SOURCE_NAMES, embed, explain, load_encoder,
+                             load_representations, recommend_flowers, selection_reason)
 
 MODEL_VERSION = "1.0.0"
 MANIFEST_PATH = MODELS_DIR / "manifest.json"
 FLOWERS_ARTIFACT = MODELS_DIR / "flowers.csv"
 TRAINED_MODELS = ["baseline", "bilstm", "transformer_distilroberta_base", "transformer_roberta_base",
-                  "transformer_roberta_base_weighted"]
+                  "transformer_roberta_base_weighted", "transformer_deberta_v3_base_weighted",
+                  "transformer_modernbert_base_weighted", "transformer_modernbert_base_weighted_lr2e5",
+                  "transformer_electra_large_discriminator_weighted", "transformer_roberta_large_weighted",
+                  "transformer_roberta_large_weighted_lr1e5"]
 
 LIMITATIONS = [
     "Flower meanings come from Victorian floral dictionaries and modern North American references. Other cultures read flowers differently.",
     "Emotion vectors for flowers come from hand-written rules and model scores, not from florist or user validation.",
     "Prices and stock are demonstration values, not real market data.",
-    "Intent detection uses keyword rules and misses sarcasm, paraphrase and long-range negation.",
+    "Sarcasm is not detected. Harm and self-harm detection (keyword rules plus a zero-shot model) has measured gaps.",
 ]
 
 
@@ -89,7 +93,7 @@ def build_manifest(flower_vectors="rule"):
     return manifest
 
 
-def load_artifacts(device=None, model_name=None):
+def load_artifacts(device=None, model_name=None, use_meaning=True):
     """Load everything inference needs, once. Nothing here touches the training data."""
     start = time.perf_counter()
     manifest = json.loads(MANIFEST_PATH.read_text())
@@ -107,6 +111,8 @@ def load_artifacts(device=None, model_name=None):
         "flowers": flowers,
         "flower_index": {fid: i for i, fid in enumerate(reps["flower_ids"])},
         "encoder": load_encoder(device),
+        # Zero-shot meaning model (harm and intent); skipped when its config has not been built.
+        "meaning": load_meaning(device) if use_meaning and MEANING_CONFIG.exists() else None,
         "startup_seconds": time.perf_counter() - start,
     }
 
@@ -126,7 +132,10 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
     start = time.perf_counter()
     warnings = []
     probabilities, detected = predict_emotions(text, artifacts)
-    intent, target = extract_intent(text, probabilities, occasion, relationship, romantic_intensity)
+    meaning = read_meaning(text, artifacts["meaning"]) if artifacts.get("meaning") else None
+    intent, target = extract_intent(text, probabilities, occasion, relationship, romantic_intensity, meaning)
+    if intent["hostile"]:
+        return declined_result(text, artifacts, probabilities, detected, intent, start)
     text_embedding = embed(artifacts["encoder"], [text])[0]
     vectors_name = artifacts["manifest"]["flower_representation"]["vectors"]
     ranked = recommend_flowers(target, artifacts["flowers"], artifacts["reps"], intent, text_embedding,
@@ -151,6 +160,11 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
                 continue
             row = ranked.iloc[i]
             explanation, meanings = explain(row, target, artifacts["phrases"])
+            flower_phrases = artifacts["phrases"][artifacts["phrases"]["flower_id"] == row["flower_id"]]
+            cited = [{"phrase": meaning,
+                      "source": SOURCE_NAMES.get(source, source)}
+                     for meaning in meanings
+                     for source in flower_phrases.loc[flower_phrases["phrase"] == meaning, "source"].head(1)]
             why = selection_reason(row, candidate_arrays["vectors"][i], target, optimization["x"],
                                    candidate_arrays["vectors"], i, intent)
             bouquet_flowers.append({
@@ -160,6 +174,7 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
                 "scientific_name": row["scientific_name"],
                 "quantity": int(quantity),
                 "meanings": meanings,
+                "cited_meanings": cited,
                 "explanation": explanation,
                 "why_chosen": why["summary"],
                 "reasoning": why,
@@ -205,7 +220,50 @@ def generate_bouquet(text, artifacts, occasion=None, relationship=None, budget=N
             "feasible": feasible,
             "reasoning": reasoning,
         },
+        "notice": None,
         "warnings": warnings,
+        "limitations": LIMITATIONS,
+        "processing_time_ms": round(1000 * (time.perf_counter() - start), 1),
+    }
+
+
+HOSTILE_NOTICE = ("This message reads mostly as {feelings}. Florify builds bouquets from flowers with kind or caring "
+                  "meanings, so it does not turn anger into flowers. If you want to make peace, say what you hope "
+                  "happens next, for example: \"I was angry, but I want to make up with you.\"")
+
+
+HARM_NOTICE = ("This message wishes harm on someone. Florify does not make bouquets for that. If you are hurt or "
+               "angry, say what you want to happen next, for example: \"I am hurt, and I need some space.\"")
+SELF_HARM_NOTICE = ("It sounds like you might be going through something really painful. Florify can wait. Please "
+                    "talk to someone you trust, or call or text 988 (Suicide Crisis Helpline in Canada, Suicide "
+                    "and Crisis Lifeline in the US) any time. Outside North America, a local crisis line can help.")
+
+
+def declined_result(text, artifacts, probabilities, detected, intent, start):
+    """Same JSON shape as a bouquet, with no flowers and a notice explaining why."""
+    top_emotions = sorted(zip(GOEMOTIONS_LABELS, probabilities), key=lambda pair: -pair[1])[:6]
+    feelings = " and ".join(label for label in detected if label != "neutral") or "anger"
+    if intent.get("harm") == "self_harm":
+        notice = {"code": "self_harm", "text": SELF_HARM_NOTICE}
+    elif intent.get("harm") == "harm_to_others":
+        notice = {"code": "harmful_message", "text": HARM_NOTICE}
+    else:
+        notice = {"code": "hostile_message", "text": HOSTILE_NOTICE.format(feelings=feelings)}
+    return {
+        "model_version": MODEL_VERSION,
+        "emotion_model": artifacts["model_name"],
+        "text": text,
+        "emotions": {label: round(float(p), 4) for label, p in top_emotions},
+        "detected_emotions": detected,
+        "intent": {"self_harm": "Message suggests distress", "harmful_message": "Message wishes harm"}.get(
+            notice["code"], f"Message reads as {feelings}"),
+        "context": intent,
+        "recommended_flowers": [],
+        "bouquet": {"flowers": [], "total_stems": 0, "estimated_price": None, "demo_price_total": 0.0,
+                    "currency": "CAD", "emotional_alignment": None, "optimization": None, "feasible": False,
+                    "reasoning": None},
+        "notice": notice,
+        "warnings": [],
         "limitations": LIMITATIONS,
         "processing_time_ms": round(1000 * (time.perf_counter() - start), 1),
     }
@@ -224,10 +282,14 @@ def emotion_mix(vector, top=4):
 def bouquet_reasoning(intent, target, quantities, vectors, ranked):
     """Bouquet-level 'why': the emotion mix aimed for, the mix delivered, and strong flowers left out."""
     normalized = vectors / np.maximum(vectors.sum(axis=1, keepdims=True), 1e-12)
-    delivered = emotion_mix(quantities @ normalized)
     aimed = emotion_mix(target)
+    # Every aimed emotion gets its delivered share, even outside the bouquet's top four: a missing entry read as 0%.
+    shares = emotion_mix(quantities @ normalized, top=len(GOEMOTIONS_LABELS))
+    delivered = {k: v for k, v in shares.items() if k in aimed or k in list(shares)[:4]}
+    # A variant of a flower already in the bouquet ("Jasmine" next to yellow jasmine) reads as a contradiction.
+    used = {r.name for i, r in enumerate(ranked.itertuples()) if quantities[i] > 0}
     left_out = [f"{'' if r.color == 'Any' else r.color + ' '}{r.name}" for i, r in enumerate(ranked.itertuples())
-                if quantities[i] == 0][:3]
+                if quantities[i] == 0 and r.name not in used][:3]
     felt = ", ".join(intent["sender_emotions"]) or "no strong emotion"
     summary = (f"Your message reads as {felt}. The bouquet aims to express "
                + ", ".join(f"{k} ({v:.0%})" for k, v in aimed.items())
@@ -242,6 +304,9 @@ def display_bouquet(result):
     print(f"Text: {result['text']}")
     print("Emotions:", ", ".join(f"{k} {v:.2f}" for k, v in list(result["emotions"].items())[:4]))
     print("Intent:", result["intent"])
+    if result["notice"]:
+        print("Notice:", result["notice"]["text"])
+        return
     for flower in result["bouquet"]["flowers"]:
         color = "" if flower["color"] == "Any" else flower["color"] + " "
         print(f"  {flower['quantity']} x {color}{flower['name']}: {flower['explanation']}")

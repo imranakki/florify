@@ -16,7 +16,7 @@ from src.emotion_classifier import MODELS_DIR, REFERENCE_MODEL
 
 WEIGHTS_REPO = "imranakki/florify-models"
 TRAINED = ["baseline", "bilstm", "transformer_distilroberta_base", "transformer_roberta_base",
-           "transformer_roberta_base_weighted"]
+           "transformer_roberta_base_weighted", "transformer_roberta_large_weighted"]
 
 
 def download(folders, include_reference=False):

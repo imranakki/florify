@@ -13,6 +13,7 @@ import pandas as pd
 
 from src.data_collection import GOEMOTIONS_LABELS
 from src.intent import extract_intent, vector_from
+from src.meaning import read_meaning
 from src.optimizer import check_constraints, default_constraints, make_candidates, optimize_bouquet
 from src.pipeline import load_artifacts, predict_emotions
 from src.preprocessing import MANUAL_DIR
@@ -57,7 +58,8 @@ def bouquet_for(method, text, artifacts, rng, total_stems=12, budget=50.0, n_sim
     flowers, reps = artifacts["flowers"], artifacts["reps"]
     vectors = artifacts["manifest"]["flower_representation"]["vectors"]
     probabilities, _ = predict_emotions(text, artifacts)
-    intent, target = extract_intent(text, probabilities)
+    meaning = read_meaning(text, artifacts["meaning"]) if artifacts.get("meaning") else None
+    intent, target = extract_intent(text, probabilities, meaning=meaning)
     constraints = {**default_constraints(total_stems, budget), **(overrides or {})}
 
     if method == "random":

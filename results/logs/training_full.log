@@ -46,3 +46,96 @@ Key                        | Status     |
 {'epoch': 3, 'train_loss': 0.19620082349072565, 'val_loss': 0.21195786774509998} 405s
 {'epoch': 4, 'train_loss': 0.17789123571569868, 'val_loss': 0.210990614801854} 540s
 transformer_roberta_base_weighted: test micro F1 0.601, macro F1 0.538
+=== deberta-v3-base weighted
+  warnings.warn(
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-base
+Key                                     | Status     | 
+----------------------------------------+------------+-
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.14/site-packages/transformers/utils/hub.py", line 537, in cached_files
+    hf_hub_download(
+    ~~~~~~~~~~~~~~~^
+        path_or_repo_id,
+        ^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        tqdm_class=tqdm_class,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/anaconda3/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py", line 85, in _inner_fn
+    validate_repo_id(arg_value)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py", line 133, in validate_repo_id
+    raise HFValidationError(
+    ...<2 lines>...
+    )
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/home/imranakki/Downloads/flowers/models/transformer_deberta_v3_base_weighted'. Use `repo_type` argument if needed.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/imranakki/Downloads/flowers/src/emotion_classifier.py", line 470, in <module>
+    train_transformer(config, args.pretrained, args.lr, args.batch_size, args.grad_accumulation,
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      args.class_weighting, args.tokenizer)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/imranakki/Downloads/flowers/src/emotion_classifier.py", line 367, in train_transformer
+    model = AutoModelForSequenceClassification.from_pretrained(out_dir).to(device)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.14/site-packages/transformers/models/auto/auto_factory.py", line 345, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/opt/anaconda3/lib/python3.14/site-packages/transformers/models/auto/configuration_auto.py", line 397, in from_pretrained
+    config_dict, unused_kwargs = PreTrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.14/site-packages/transformers/configuration_utils.py", line 792, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.14/site-packages/transformers/configuration_utils.py", line 844, in _get_config_dict
+    resolved_config_file = cached_file(
+        pretrained_model_name_or_path,
+    ...<8 lines>...
+        subfolder=subfolder,
+    )
+  File "/opt/anaconda3/lib/python3.14/site-packages/transformers/utils/hub.py", line 370, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/opt/anaconda3/lib/python3.14/site-packages/transformers/utils/hub.py", line 595, in cached_files
+    raise OSError(f"{e}") from e
+OSError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/home/imranakki/Downloads/flowers/models/transformer_deberta_v3_base_weighted'. Use `repo_type` argument if needed.
+{'epoch': 1, 'train_loss': nan, 'val_loss': nan} 175s
+{'epoch': 2, 'train_loss': nan, 'val_loss': nan} 346s
+{'epoch': 3, 'train_loss': nan, 'val_loss': nan} 516s
+{'epoch': 4, 'train_loss': nan, 'val_loss': nan} 684s
+=== deberta-v3-base weighted fp32
+  warnings.warn(
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/imranakki/Downloads/flowers/src/emotion_classifier.py", line 476, in <module>
+    train_transformer(config, args.pretrained, args.lr, args.batch_size, args.grad_accumulation,
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      args.class_weighting, args.tokenizer, not args.no_mixed_precision)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/imranakki/Downloads/flowers/src/emotion_classifier.py", line 364, in train_transformer
+    raise RuntimeError("Loss became NaN; retry with --no-mixed-precision or a lower learning rate.")
+RuntimeError: Loss became NaN; retry with --no-mixed-precision or a lower learning rate.
+{'epoch': 1, 'train_loss': nan, 'val_loss': nan} 155s
+=== deberta-v3-base weighted, fp32 weights + bf16 autocast
+
+[W1202 09:19:41.285290141 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 2162688, total: 6088359936).
+{'epoch': 1, 'train_loss': 0.36511532169035354, 'val_loss': 0.24432279357952338} 218s
+{'epoch': 2, 'train_loss': 0.2264151564105209, 'val_loss': 0.22061592688694062} 435s
+{'epoch': 3, 'train_loss': 0.1923003680054918, 'val_loss': 0.2122969952481636} 652s
+{'epoch': 4, 'train_loss': 0.16803221404003235, 'val_loss': 0.2137547796430774} 869s
+transformer_deberta_v3_base_weighted: test micro F1 0.596, macro F1 0.532

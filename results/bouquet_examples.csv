@@ -1,60 +1,60 @@
 scenario_id,method,text,bouquet
 1,random,I love you more every day and I want you to know how much you mean to me.,3 Heliotrope; 3 Delphinium; 3 Carnation; 3 Heather
-1,rule_based,I love you more every day and I want you to know how much you mean to me.,3 Daffodil; 3 Peony; 3 Rose; 3 Myrtle
-1,emotion,I love you more every day and I want you to know how much you mean to me.,3 Honeysuckle; 3 Red Rose; 3 Yellow Iris; 3 Purple Lilac
+1,rule_based,I love you more every day and I want you to know how much you mean to me.,3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 Aster
+1,emotion,I love you more every day and I want you to know how much you mean to me.,3 Red Rose; 3 Honeysuckle; 3 Heliotrope; 3 Yellow Iris
 1,semantic,I love you more every day and I want you to know how much you mean to me.,3 Red Rose; 3 Pink Carnation; 3 Red Chrysanthemum; 3 White Carnation
-1,hybrid,I love you more every day and I want you to know how much you mean to me.,3 Red Rose; 3 Honeysuckle; 3 Heliotrope; 3 Myrtle
-1,hybrid_greedy,I love you more every day and I want you to know how much you mean to me.,2 Red Rose; 1 Myrtle; 2 White Carnation; 2 Ivy; 4 Red Carnation; 1 Jonquil
-1,hybrid_cpsat,I love you more every day and I want you to know how much you mean to me.,2 Red Rose; 2 Myrtle; 1 White Carnation; 1 Ivy; 5 Red Carnation; 1 Jonquil
+1,hybrid,I love you more every day and I want you to know how much you mean to me.,3 Red Rose; 3 Heliotrope; 3 Honeysuckle; 3 Red Carnation
+1,hybrid_greedy,I love you more every day and I want you to know how much you mean to me.,2 Red Rose; 1 Heliotrope; 2 Honeysuckle; 5 Red Carnation; 2 White Carnation
+1,hybrid_cpsat,I love you more every day and I want you to know how much you mean to me.,4 Red Rose; 4 Red Carnation; 2 White Carnation; 1 Ivy; 1 Violet
 2,random,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Lisianthus; 3 Sunflower; 3 Yellow Acacia; 3 Rosemary
 2,rule_based,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 Aster
-2,emotion,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Gardenia; 3 Baby's Breath; 3 Stephanotis; 3 Red Carnation
+2,emotion,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Gardenia; 3 Heliotrope; 3 Baby's Breath; 3 Red Rose
 2,semantic,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Red Carnation; 3 White Carnation; 3 Red Rose; 3 Gardenia
-2,hybrid,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Gardenia; 3 Red Carnation; 3 Red Rose; 3 Baby's Breath
-2,hybrid_greedy,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",4 Gardenia; 3 Red Carnation; 2 Baby's Breath; 2 Stephanotis; 1 Carnation
-2,hybrid_cpsat,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Gardenia; 4 Red Carnation; 1 Baby's Breath; 1 Coreopsis; 2 Stephanotis; 1 Carnation
+2,hybrid,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",3 Gardenia; 3 Red Carnation; 3 Red Rose; 3 Honeysuckle
+2,hybrid_greedy,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",4 Gardenia; 3 Red Carnation; 1 Carnation; 1 Baby's Breath; 2 Stephanotis; 1 Ivy
+2,hybrid_cpsat,"Happy Valentine's Day to my wonderful girlfriend, you make my heart race.",4 Gardenia; 2 Red Carnation; 1 Red Rose; 1 Carnation; 1 Baby's Breath; 3 Stephanotis
 3,random,I can't stop thinking about you since our first date.,3 Carnation; 3 Ivy; 3 Hydrangea; 3 Pink Rose
-3,rule_based,I can't stop thinking about you since our first date.,3 Daisy; 3 Yellow Rose; 3 Chrysanthemum; 3 Sweet Pea
-3,emotion,I can't stop thinking about you since our first date.,3 Ivy; 3 Honeysuckle; 3 Carnation; 3 Red Rose
+3,rule_based,I can't stop thinking about you since our first date.,3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 Aster
+3,emotion,I can't stop thinking about you since our first date.,3 Red Rose; 3 Heliotrope; 3 Honeysuckle; 3 Yellow Iris
 3,semantic,I can't stop thinking about you since our first date.,3 Lavender Rose; 3 Blue Salvia; 3 Zinnia; 3 Forget-me-not
-3,hybrid,I can't stop thinking about you since our first date.,3 Ivy; 3 Lavender Rose; 3 Purple Lilac; 3 Red Rose
-3,hybrid_greedy,I can't stop thinking about you since our first date.,1 Ivy; 1 Red Rose; 2 Jonquil; 1 Carnation; 3 White Carnation; 1 Aster; 3 Red Carnation
-3,hybrid_cpsat,I can't stop thinking about you since our first date.,3 Red Rose; 1 Jonquil; 2 White Carnation; 6 Aster
+3,hybrid,I can't stop thinking about you since our first date.,3 Lavender Rose; 3 Purple Lilac; 3 Red Rose; 3 Red Carnation
+3,hybrid_greedy,I can't stop thinking about you since our first date.,1 Red Rose; 4 Red Carnation; 1 Heliotrope; 2 Ivy; 1 White Carnation; 2 Red Tulip; 1 Carnation
+3,hybrid_cpsat,I can't stop thinking about you since our first date.,5 Red Carnation; 2 Heliotrope; 1 Ivy; 2 Red Tulip; 1 Carnation; 1 Myrtle
 4,random,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Amaryllis; 3 Heliotrope; 3 Cosmos; 3 Gerbera
 4,rule_based,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Daisy; 3 Peony; 3 Ivy; 3 Myrtle
-4,emotion,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Heliotrope; 3 Honeysuckle; 3 Red Rose; 3 Yellow Iris
+4,emotion,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Honeysuckle; 3 Red Rose; 3 Heliotrope; 3 Yellow Iris
 4,semantic,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 White Carnation; 3 Myrtle; 3 Camellia; 3 Orange Blossom
-4,hybrid,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Red Rose; 3 Honeysuckle; 3 Myrtle; 3 Heliotrope
-4,hybrid_greedy,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Red Rose; 4 Gardenia; 2 Orange Blossom; 2 Red Carnation; 1 Ivy
-4,hybrid_cpsat,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Red Rose; 4 Gardenia; 2 Orange Blossom; 2 Red Carnation; 1 Ivy
+4,hybrid,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Honeysuckle; 3 Red Rose; 3 Myrtle; 3 White Carnation
+4,hybrid_greedy,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Red Rose; 2 Ivy; 2 Orange Blossom; 4 Gardenia; 1 Red Carnation
+4,hybrid_cpsat,Our anniversary is coming up and I want to remind my husband how deeply I love him.,3 Red Rose; 2 Ivy; 2 Orange Blossom; 4 Gardenia; 1 Red Carnation
 5,random,You have been my best friend for ten years and I am so lucky to have you.,3 Pink Larkspur; 3 Forsythia; 3 Lisianthus; 3 White Camellia
-5,rule_based,You have been my best friend for ten years and I am so lucky to have you.,3 Daisy; 3 Sweet Pea; 3 Gardenia; 3 Daffodil
-5,emotion,You have been my best friend for ten years and I am so lucky to have you.,3 Pink Rose; 3 White Camellia; 3 Variegated Tulip; 3 White Lily
+5,rule_based,You have been my best friend for ten years and I am so lucky to have you.,3 Daisy; 3 Yellow Rose; 3 Chrysanthemum; 3 Lily of the Valley
+5,emotion,You have been my best friend for ten years and I am so lucky to have you.,3 Daisy; 3 Aster; 3 Pink Rose; 3 Red Poppy
 5,semantic,You have been my best friend for ten years and I am so lucky to have you.,3 Stock; 3 White Heather; 3 Goldenrod; 3 Camellia
-5,hybrid,You have been my best friend for ten years and I am so lucky to have you.,3 Pink Rose; 3 Stock; 3 White Camellia; 3 Variegated Tulip
-5,hybrid_greedy,You have been my best friend for ten years and I am so lucky to have you.,4 Pink Rose; 1 White Camellia; 2 Daisy; 1 Orchid; 3 Aster; 1 Blue Hyacinth
-5,hybrid_cpsat,You have been my best friend for ten years and I am so lucky to have you.,5 Pink Rose; 2 White Camellia; 4 Aster; 1 Blue Hyacinth
+5,hybrid,You have been my best friend for ten years and I am so lucky to have you.,3 Daisy; 3 Aster; 3 Pink Rose; 3 Red Poppy
+5,hybrid_greedy,You have been my best friend for ten years and I am so lucky to have you.,3 Daisy; 2 Aster; 3 Pink Rose; 2 Red Poppy; 1 Camellia; 1 Baby's Breath
+5,hybrid_cpsat,You have been my best friend for ten years and I am so lucky to have you.,1 Daisy; 3 Pink Rose; 2 Camellia; 2 Freesia; 2 Yellow Violet; 1 Ivy; 1 Rosemary
 6,random,Just wanted to send something nice to my roommate to brighten her week.,3 Sweet William; 3 Hydrangea; 3 Pink Tulip; 3 White Carnation
-6,rule_based,Just wanted to send something nice to my roommate to brighten her week.,3 Iris; 3 Daisy; 3 Daffodil; 3 Lily of the Valley
-6,emotion,Just wanted to send something nice to my roommate to brighten her week.,3 White Heather; 3 Statice; 3 Iris; 3 White Poppy
+6,rule_based,Just wanted to send something nice to my roommate to brighten her week.,3 Daisy; 3 Yellow Rose; 3 Chrysanthemum; 3 Lily of the Valley
+6,emotion,Just wanted to send something nice to my roommate to brighten her week.,3 White Poppy; 3 Coral Rose; 3 Pink Tulip; 3 White Heather
 6,semantic,Just wanted to send something nice to my roommate to brighten her week.,3 Jasmine; 3 Yellow Jasmine; 3 Pink Rose; 3 Peach Rose
-6,hybrid,Just wanted to send something nice to my roommate to brighten her week.,3 White Heather; 3 Statice; 3 Iris; 3 Star of Bethlehem
-6,hybrid_greedy,Just wanted to send something nice to my roommate to brighten her week.,1 White Heather; 1 Statice; 3 Star of Bethlehem; 3 Coral Rose; 2 Freesia; 2 Alstroemeria
-6,hybrid_cpsat,Just wanted to send something nice to my roommate to brighten her week.,2 Star of Bethlehem; 5 Coral Rose; 1 Goldenrod; 2 Freesia; 2 Alstroemeria
+6,hybrid,Just wanted to send something nice to my roommate to brighten her week.,3 Coral Rose; 3 Freesia; 3 Statice; 3 Mixed Zinnia
+6,hybrid_greedy,Just wanted to send something nice to my roommate to brighten her week.,3 Coral Rose; 4 Freesia; 4 Statice; 1 Red Poppy
+6,hybrid_cpsat,Just wanted to send something nice to my roommate to brighten her week.,3 Coral Rose; 4 Freesia; 4 Statice; 1 Red Poppy
 7,random,"Thanks for always being there, buddy. You're a true friend.",3 White Violet; 3 Pink Orchid; 3 Magnolia; 3 Gardenia
 7,rule_based,"Thanks for always being there, buddy. You're a true friend.",3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
 7,emotion,"Thanks for always being there, buddy. You're a true friend.",3 Pink Rose; 3 Lisianthus; 3 Pink Carnation; 3 Rose
 7,semantic,"Thanks for always being there, buddy. You're a true friend.",3 Blue Violet; 3 Red Poppy; 3 Bells of Ireland; 3 Iris
-7,hybrid,"Thanks for always being there, buddy. You're a true friend.",3 Pink Rose; 3 White Lily; 3 Pink Carnation; 3 White Rose
-7,hybrid_greedy,"Thanks for always being there, buddy. You're a true friend.",6 Pink Rose; 2 Pink Carnation; 4 Rose
+7,hybrid,"Thanks for always being there, buddy. You're a true friend.",3 Pink Rose; 3 Pink Carnation; 3 White Lily; 3 Rose
+7,hybrid_greedy,"Thanks for always being there, buddy. You're a true friend.",6 Pink Rose; 3 Pink Carnation; 1 White Lily; 2 Rose
 7,hybrid_cpsat,"Thanks for always being there, buddy. You're a true friend.",6 Pink Rose; 4 Pink Carnation; 1 Rose; 1 Variegated Daisy
 8,random,I miss my friend who moved away and want her to know I think of her often.,3 Rosemary; 3 Jasmine; 3 White Poppy; 3 White Tulip
-8,rule_based,I miss my friend who moved away and want her to know I think of her often.,3 Daisy; 3 Daffodil; 3 Iris; 3 Yellow Rose
+8,rule_based,I miss my friend who moved away and want her to know I think of her often.,3 Daisy; 3 Yellow Rose; 3 Chrysanthemum; 3 Lily of the Valley
 8,emotion,I miss my friend who moved away and want her to know I think of her often.,3 Pink Tulip; 3 Coral Rose; 3 White Poppy; 3 Freesia
 8,semantic,I miss my friend who moved away and want her to know I think of her often.,3 Mixed Zinnia; 3 Zinnia; 3 Ivy; 3 Rosemary
-8,hybrid,I miss my friend who moved away and want her to know I think of her often.,3 Mixed Zinnia; 3 Pink Tulip; 3 Coral Rose; 3 Zinnia
-8,hybrid_greedy,I miss my friend who moved away and want her to know I think of her often.,2 Mixed Zinnia; 6 Coral Rose; 1 Freesia; 2 White Heather; 1 Cosmos
-8,hybrid_cpsat,I miss my friend who moved away and want her to know I think of her often.,3 Pink Tulip; 2 Coral Rose; 2 Zinnia; 1 Freesia; 2 White Heather; 1 Cosmos; 1 Forget-me-not
+8,hybrid,I miss my friend who moved away and want her to know I think of her often.,3 Mixed Zinnia; 3 Coral Rose; 3 Freesia; 3 Zinnia
+8,hybrid_greedy,I miss my friend who moved away and want her to know I think of her often.,1 Mixed Zinnia; 6 Coral Rose; 3 Freesia; 2 Statice
+8,hybrid_cpsat,I miss my friend who moved away and want her to know I think of her often.,1 Mixed Zinnia; 6 Coral Rose; 3 Freesia; 2 Statice
 9,random,Thank you so much for helping me move last weekend.,3 Delphinium; 3 Bachelor's Button; 3 Orchid; 3 Yellow Poppy
 9,rule_based,Thank you so much for helping me move last weekend.,3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
 9,emotion,Thank you so much for helping me move last weekend.,3 Pink Carnation; 3 Lisianthus; 3 Pink Rose; 3 Sweet Pea
@@ -63,45 +63,45 @@ scenario_id,method,text,bouquet
 9,hybrid_greedy,Thank you so much for helping me move last weekend.,6 Pink Carnation; 5 Pink Rose; 1 Rose
 9,hybrid_cpsat,Thank you so much for helping me move last weekend.,6 Pink Carnation; 5 Pink Rose; 1 Rose
 10,random,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 White Rose; 3 Violet; 3 Bachelor's Button; 3 Hellebore
-10,rule_based,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 Daisy; 3 Lily of the Valley; 3 Iris; 3 Yellow Rose
-10,emotion,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 Pink Carnation; 3 White Heather; 3 Pink Rose; 3 White Poppy
+10,rule_based,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
+10,emotion,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 Pink Carnation; 3 Lisianthus; 3 Pink Rose; 3 Sweet Pea
 10,semantic,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 Pink Rose; 3 Lisianthus; 3 Pink Carnation; 3 White Hyacinth
-10,hybrid,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 Pink Rose; 3 Coral Rose; 3 Statice; 3 Iris
-10,hybrid_greedy,I'm grateful to my neighbor for watching my dog while I was in the hospital.,4 Pink Rose; 2 Coral Rose; 3 Statice; 2 Star of Bethlehem; 1 Freesia
-10,hybrid_cpsat,I'm grateful to my neighbor for watching my dog while I was in the hospital.,4 Pink Rose; 3 Coral Rose; 1 Statice; 3 Star of Bethlehem; 1 Freesia
+10,hybrid,I'm grateful to my neighbor for watching my dog while I was in the hospital.,3 Pink Carnation; 3 Pink Rose; 3 Rose; 3 Sweet Pea
+10,hybrid_greedy,I'm grateful to my neighbor for watching my dog while I was in the hospital.,6 Pink Carnation; 5 Pink Rose; 1 Rose
+10,hybrid_cpsat,I'm grateful to my neighbor for watching my dog while I was in the hospital.,6 Pink Carnation; 5 Pink Rose; 1 Rose
 11,random,I really appreciate everything my mom has done for me over the years.,3 Lavender Heather; 3 Variegated Tulip; 3 Ivy; 3 Tiger Lily
 11,rule_based,I really appreciate everything my mom has done for me over the years.,3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
 11,emotion,I really appreciate everything my mom has done for me over the years.,3 Pink Rose; 3 Lisianthus; 3 Yellow Jasmine; 3 Purple Tulip
 11,semantic,I really appreciate everything my mom has done for me over the years.,3 Pink Rose; 3 Pink Carnation; 3 Lisianthus; 3 Camellia
-11,hybrid,I really appreciate everything my mom has done for me over the years.,3 Pink Rose; 3 Yellow Jasmine; 3 Variegated Daisy; 3 Jasmine
-11,hybrid_greedy,I really appreciate everything my mom has done for me over the years.,6 Pink Rose; 1 Pink Carnation; 5 Rose
-11,hybrid_cpsat,I really appreciate everything my mom has done for me over the years.,6 Pink Rose; 2 Yellow Jasmine; 3 Pink Carnation; 1 Rose
+11,hybrid,I really appreciate everything my mom has done for me over the years.,3 Pink Rose; 3 Yellow Jasmine; 3 Variegated Daisy; 3 Pink Carnation
+11,hybrid_greedy,I really appreciate everything my mom has done for me over the years.,6 Pink Rose; 1 Yellow Jasmine; 1 Pink Carnation; 4 Rose
+11,hybrid_cpsat,I really appreciate everything my mom has done for me over the years.,4 Pink Rose; 3 Yellow Jasmine; 5 Pink Carnation
 12,random,Thank you to the nurses who took care of my father.,3 Ivy; 3 White Camellia; 3 Burgundy Rose; 3 Red Tulip
 12,rule_based,Thank you to the nurses who took care of my father.,3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
 12,emotion,Thank you to the nurses who took care of my father.,3 Lisianthus; 3 Pink Rose; 3 Pink Carnation; 3 Hydrangea
 12,semantic,Thank you to the nurses who took care of my father.,3 Lisianthus; 3 Pink Tulip; 3 Pink Rose; 3 Pink Orchid
 12,hybrid,Thank you to the nurses who took care of my father.,3 Pink Rose; 3 Pink Carnation; 3 Lisianthus; 3 Hydrangea
-12,hybrid_greedy,Thank you to the nurses who took care of my father.,6 Pink Rose; 5 Pink Carnation; 1 Hydrangea
+12,hybrid_greedy,Thank you to the nurses who took care of my father.,5 Pink Rose; 6 Pink Carnation; 1 Rose
 12,hybrid_cpsat,Thank you to the nurses who took care of my father.,5 Pink Rose; 6 Pink Carnation; 1 Rose
 13,random,"I'm so sorry I forgot our dinner, please forgive me.",3 Acacia; 3 Cosmos; 3 Fern; 3 Tulip
 13,rule_based,"I'm so sorry I forgot our dinner, please forgive me.",3 Daisy; 3 Iris; 3 Yellow Rose; 3 Red Carnation
 13,emotion,"I'm so sorry I forgot our dinner, please forgive me.",3 White Tulip; 3 Pink Tulip; 3 Coral Rose; 3 Blue Salvia
 13,semantic,"I'm so sorry I forgot our dinner, please forgive me.",3 White Tulip; 3 Pink Carnation; 3 Forget-me-not; 3 White Carnation
-13,hybrid,"I'm so sorry I forgot our dinner, please forgive me.",3 White Tulip; 3 Coral Rose; 3 Mixed Zinnia; 3 Jonquil
-13,hybrid_greedy,"I'm so sorry I forgot our dinner, please forgive me.",5 White Tulip; 3 Coral Rose; 4 Mixed Zinnia
-13,hybrid_cpsat,"I'm so sorry I forgot our dinner, please forgive me.",5 White Tulip; 5 Coral Rose; 1 Mixed Zinnia; 1 Jonquil
+13,hybrid,"I'm so sorry I forgot our dinner, please forgive me.",3 White Tulip; 3 Coral Rose; 3 Mixed Zinnia; 3 Freesia
+13,hybrid_greedy,"I'm so sorry I forgot our dinner, please forgive me.",6 White Tulip; 3 Coral Rose; 2 Mixed Zinnia; 1 Jonquil
+13,hybrid_cpsat,"I'm so sorry I forgot our dinner, please forgive me.",6 White Tulip; 3 Coral Rose; 2 Mixed Zinnia; 1 Jonquil
 14,random,I said hurtful things to my sister and I regret it deeply.,3 Tulip; 3 Coral Honeysuckle; 3 Daffodil; 3 Yellow Lily
-14,rule_based,I said hurtful things to my sister and I regret it deeply.,3 Iris; 3 Star of Bethlehem; 3 Daisy; 3 Daffodil
+14,rule_based,I said hurtful things to my sister and I regret it deeply.,3 Daisy; 3 Iris; 3 Yellow Rose; 3 Red Carnation
 14,emotion,I said hurtful things to my sister and I regret it deeply.,3 White Tulip; 3 Pink Tulip; 3 Coral Rose; 3 White Poppy
 14,semantic,I said hurtful things to my sister and I regret it deeply.,3 White Tulip; 3 Coral Rose; 3 Black-eyed Susan; 3 Star of Bethlehem
-14,hybrid,I said hurtful things to my sister and I regret it deeply.,3 White Tulip; 3 Coral Rose; 3 White Poppy; 3 Pink Tulip
-14,hybrid_greedy,I said hurtful things to my sister and I regret it deeply.,5 White Tulip; 3 Coral Rose; 2 Pink Tulip; 1 Freesia; 1 White Heather
-14,hybrid_cpsat,I said hurtful things to my sister and I regret it deeply.,5 White Tulip; 2 Coral Rose; 3 Pink Tulip; 2 Statice
+14,hybrid,I said hurtful things to my sister and I regret it deeply.,3 White Tulip; 3 Coral Rose; 3 Freesia; 3 Mixed Zinnia
+14,hybrid_greedy,I said hurtful things to my sister and I regret it deeply.,5 White Tulip; 6 Coral Rose; 1 Mixed Zinnia
+14,hybrid_cpsat,I said hurtful things to my sister and I regret it deeply.,5 White Tulip; 6 Coral Rose; 1 Mixed Zinnia
 15,random,I want to apologize to my coworker for taking credit for her idea.,3 Orange Rose; 3 Sweet Pea; 3 White Chrysanthemum; 3 Red and White Rose
 15,rule_based,I want to apologize to my coworker for taking credit for her idea.,3 Daisy; 3 Iris; 3 Yellow Rose; 3 Red Carnation
 15,emotion,I want to apologize to my coworker for taking credit for her idea.,3 White Tulip; 3 Purple Hyacinth; 3 Pink Tulip; 3 Coral Rose
 15,semantic,I want to apologize to my coworker for taking credit for her idea.,3 White Tulip; 3 Coral Rose; 3 Pink Rose; 3 Lisianthus
-15,hybrid,I want to apologize to my coworker for taking credit for her idea.,3 White Tulip; 3 Coral Rose; 3 Purple Hyacinth; 3 Freesia
+15,hybrid,I want to apologize to my coworker for taking credit for her idea.,3 White Tulip; 3 Coral Rose; 3 Freesia; 3 Purple Hyacinth
 15,hybrid_greedy,I want to apologize to my coworker for taking credit for her idea.,6 White Tulip; 4 Coral Rose; 2 Mixed Zinnia
 15,hybrid_cpsat,I want to apologize to my coworker for taking credit for her idea.,6 White Tulip; 4 Coral Rose; 2 Mixed Zinnia
 16,random,I messed up and broke my friend's trust. I want to make it right.,3 White Tulip; 3 Lavender; 3 Purple Lilac; 3 Red Rose
@@ -109,201 +109,201 @@ scenario_id,method,text,bouquet
 16,emotion,I messed up and broke my friend's trust. I want to make it right.,3 White Tulip; 3 Pink Tulip; 3 White Poppy; 3 Coral Rose
 16,semantic,I messed up and broke my friend's trust. I want to make it right.,3 White Tulip; 3 Iris; 3 Star of Bethlehem; 3 Coral Rose
 16,hybrid,I messed up and broke my friend's trust. I want to make it right.,3 White Tulip; 3 Coral Rose; 3 Freesia; 3 Mixed Zinnia
-16,hybrid_greedy,I messed up and broke my friend's trust. I want to make it right.,4 White Tulip; 5 Coral Rose; 1 Mixed Zinnia; 2 Star of Bethlehem
-16,hybrid_cpsat,I messed up and broke my friend's trust. I want to make it right.,4 White Tulip; 5 Coral Rose; 1 Mixed Zinnia; 2 Star of Bethlehem
+16,hybrid_greedy,I messed up and broke my friend's trust. I want to make it right.,5 White Tulip; 5 Coral Rose; 1 Mixed Zinnia; 1 Star of Bethlehem
+16,hybrid_cpsat,I messed up and broke my friend's trust. I want to make it right.,5 White Tulip; 5 Coral Rose; 1 Mixed Zinnia; 1 Star of Bethlehem
 17,random,I'm sad that she lost someone and I want to comfort her.,3 Burgundy Rose; 3 Yellow Poppy; 3 Poppy; 3 Rosemary
 17,rule_based,I'm sad that she lost someone and I want to comfort her.,3 Lily of the Valley; 3 Violet; 3 Zinnia; 3 Forget-me-not
 17,emotion,I'm sad that she lost someone and I want to comfort her.,3 Pink Tulip; 3 Coral Rose; 3 White Poppy; 3 Blue Salvia
 17,semantic,I'm sad that she lost someone and I want to comfort her.,3 Dark Red Rose; 3 Purple Hyacinth; 3 Jonquil; 3 Pink Camellia
-17,hybrid,I'm sad that she lost someone and I want to comfort her.,3 White Poppy; 3 Coral Rose; 3 Mixed Zinnia; 3 Jonquil
-17,hybrid_greedy,I'm sad that she lost someone and I want to comfort her.,6 Coral Rose; 2 Mixed Zinnia; 1 Jonquil; 3 Statice
-17,hybrid_cpsat,I'm sad that she lost someone and I want to comfort her.,6 Coral Rose; 2 Mixed Zinnia; 1 Jonquil; 3 Statice
+17,hybrid,I'm sad that she lost someone and I want to comfort her.,3 Coral Rose; 3 White Poppy; 3 Mixed Zinnia; 3 Jonquil
+17,hybrid_greedy,I'm sad that she lost someone and I want to comfort her.,6 Coral Rose; 3 Mixed Zinnia; 1 Jonquil; 2 Statice
+17,hybrid_cpsat,I'm sad that she lost someone and I want to comfort her.,6 Coral Rose; 3 Mixed Zinnia; 1 Jonquil; 2 Statice
 18,random,My deepest condolences on the passing of your grandmother.,3 White Rose; 3 Baby's Breath; 3 Red Zinnia; 3 Lily
 18,rule_based,My deepest condolences on the passing of your grandmother.,3 Lily of the Valley; 3 Violet; 3 Zinnia; 3 Forget-me-not
 18,emotion,My deepest condolences on the passing of your grandmother.,3 Pink Tulip; 3 Coral Rose; 3 White Poppy; 3 Freesia
 18,semantic,My deepest condolences on the passing of your grandmother.,3 Dark Red Rose; 3 Purple Hyacinth; 3 Rosemary; 3 Statice
 18,hybrid,My deepest condolences on the passing of your grandmother.,3 Coral Rose; 3 White Poppy; 3 Mixed Zinnia; 3 Poppy
-18,hybrid_greedy,My deepest condolences on the passing of your grandmother.,6 Coral Rose; 4 Mixed Zinnia; 2 Statice
-18,hybrid_cpsat,My deepest condolences on the passing of your grandmother.,6 Coral Rose; 4 Mixed Zinnia; 2 Statice
+18,hybrid_greedy,My deepest condolences on the passing of your grandmother.,6 Coral Rose; 5 Mixed Zinnia; 1 Statice
+18,hybrid_cpsat,My deepest condolences on the passing of your grandmother.,6 Coral Rose; 5 Mixed Zinnia; 1 Statice
 19,random,My colleague's father died last week and I want to show support.,3 Calla Lily; 3 Mixed Zinnia; 3 White Violet; 3 Yellow Tulip
 19,rule_based,My colleague's father died last week and I want to show support.,3 Lily of the Valley; 3 Violet; 3 Zinnia; 3 Forget-me-not
-19,emotion,My colleague's father died last week and I want to show support.,3 Pink Tulip; 3 Coral Rose; 3 White Poppy; 3 Freesia
+19,emotion,My colleague's father died last week and I want to show support.,3 Pink Tulip; 3 Coral Rose; 3 White Poppy; 3 Blue Salvia
 19,semantic,My colleague's father died last week and I want to show support.,3 Rosemary; 3 Dark Red Rose; 3 Statice; 3 Purple Hyacinth
 19,hybrid,My colleague's father died last week and I want to show support.,3 Coral Rose; 3 White Poppy; 3 Mixed Zinnia; 3 Poppy
-19,hybrid_greedy,My colleague's father died last week and I want to show support.,6 Coral Rose; 3 Mixed Zinnia; 3 Statice
-19,hybrid_cpsat,My colleague's father died last week and I want to show support.,6 Coral Rose; 3 Mixed Zinnia; 3 Statice
+19,hybrid_greedy,My colleague's father died last week and I want to show support.,6 Coral Rose; 4 Mixed Zinnia; 2 Statice
+19,hybrid_cpsat,My colleague's father died last week and I want to show support.,6 Coral Rose; 4 Mixed Zinnia; 2 Statice
 20,random,We are mourning our friend and want flowers for the memorial.,3 Violet; 3 Yellow Iris; 3 Chrysanthemum; 3 Yellow Jasmine
 20,rule_based,We are mourning our friend and want flowers for the memorial.,3 Lily of the Valley; 3 Violet; 3 Zinnia; 3 Forget-me-not
-20,emotion,We are mourning our friend and want flowers for the memorial.,3 Pink Tulip; 3 Coral Rose; 3 White Poppy; 3 Freesia
+20,emotion,We are mourning our friend and want flowers for the memorial.,3 Pink Tulip; 3 Coral Rose; 3 White Poppy; 3 Blue Salvia
 20,semantic,We are mourning our friend and want flowers for the memorial.,3 Red and White Rose; 3 Dark Red Rose; 3 Yellow Jasmine; 3 Star of Bethlehem
 20,hybrid,We are mourning our friend and want flowers for the memorial.,3 Coral Rose; 3 White Poppy; 3 Mixed Zinnia; 3 Poppy
-20,hybrid_greedy,We are mourning our friend and want flowers for the memorial.,6 Coral Rose; 4 Mixed Zinnia; 2 Statice
-20,hybrid_cpsat,We are mourning our friend and want flowers for the memorial.,6 Coral Rose; 4 Mixed Zinnia; 2 Statice
+20,hybrid_greedy,We are mourning our friend and want flowers for the memorial.,6 Coral Rose; 5 Mixed Zinnia; 1 Statice
+20,hybrid_cpsat,We are mourning our friend and want flowers for the memorial.,6 Coral Rose; 5 Mixed Zinnia; 1 Statice
 21,random,We finally finished the big project and it's time to celebrate!,3 Coreopsis; 3 Red and White Rose; 3 Lily of the Valley; 3 Purple Larkspur
 21,rule_based,We finally finished the big project and it's time to celebrate!,3 Daisy; 3 Lily of the Valley; 3 Sweet Pea; 3 Aster
-21,emotion,We finally finished the big project and it's time to celebrate!,3 Red Poppy; 3 Yellow Violet; 3 Yellow Lily; 3 Amaryllis
+21,emotion,We finally finished the big project and it's time to celebrate!,3 Red Poppy; 3 Yellow Violet; 3 Yellow Lily; 3 Coreopsis
 21,semantic,We finally finished the big project and it's time to celebrate!,3 Statice; 3 Ginger; 3 White Lily; 3 Red Chrysanthemum
 21,hybrid,We finally finished the big project and it's time to celebrate!,3 Red Poppy; 3 Yellow Violet; 3 Coreopsis; 3 Yellow Lily
-21,hybrid_greedy,We finally finished the big project and it's time to celebrate!,6 Red Poppy; 1 Pink Hyacinth; 3 Pink Rose; 1 Stephanotis; 1 Lily of the Valley
-21,hybrid_cpsat,We finally finished the big project and it's time to celebrate!,6 Red Poppy; 1 Pink Hyacinth; 3 Pink Rose; 1 Stephanotis; 1 Lily of the Valley
+21,hybrid_greedy,We finally finished the big project and it's time to celebrate!,6 Red Poppy; 1 Baby's Breath; 3 Pink Rose; 1 Pink Hyacinth; 1 Stephanotis
+21,hybrid_cpsat,We finally finished the big project and it's time to celebrate!,6 Red Poppy; 3 Pink Rose; 1 Pink Hyacinth; 1 Gardenia; 1 Stephanotis
 22,random,Congratulations on graduating! I'm so proud of you.,3 Forsythia; 3 Red Hyacinth; 3 Lisianthus; 3 Hellebore
 22,rule_based,Congratulations on graduating! I'm so proud of you.,3 Daisy; 3 Daffodil; 3 Lily of the Valley; 3 Sweet Pea
-22,emotion,Congratulations on graduating! I'm so proud of you.,3 Gladiolus; 3 Narcissus; 3 White Lily; 3 Pink Rose
+22,emotion,Congratulations on graduating! I'm so proud of you.,3 Gladiolus; 3 Narcissus; 3 White Lily; 3 Amaryllis
 22,semantic,Congratulations on graduating! I'm so proud of you.,3 Ginger; 3 Goldenrod; 3 Statice; 3 Gardenia
-22,hybrid,Congratulations on graduating! I'm so proud of you.,3 Narcissus; 3 Gladiolus; 3 Pink Rose; 3 White Lily
-22,hybrid_greedy,Congratulations on graduating! I'm so proud of you.,2 Gladiolus; 5 Pink Rose; 3 Amaryllis; 1 Jasmine; 1 Dahlia
-22,hybrid_cpsat,Congratulations on graduating! I'm so proud of you.,2 Gladiolus; 5 Pink Rose; 3 Amaryllis; 1 Rose; 1 Jasmine
+22,hybrid,Congratulations on graduating! I'm so proud of you.,3 Narcissus; 3 Gladiolus; 3 White Lily; 3 Pink Rose
+22,hybrid_greedy,Congratulations on graduating! I'm so proud of you.,2 Narcissus; 1 Gladiolus; 3 White Lily; 3 Pink Rose; 3 Amaryllis
+22,hybrid_cpsat,Congratulations on graduating! I'm so proud of you.,2 Narcissus; 1 Gladiolus; 3 White Lily; 3 Pink Rose; 3 Amaryllis
 23,random,My sister just got engaged and I'm thrilled for her.,3 Lily; 3 Bells of Ireland; 3 Orchid; 3 Daisy
 23,rule_based,My sister just got engaged and I'm thrilled for her.,3 Daisy; 3 Peony; 3 Ivy; 3 Myrtle
 23,emotion,My sister just got engaged and I'm thrilled for her.,3 Red Poppy; 3 Yellow Violet; 3 Delphinium; 3 Yellow Lily
 23,semantic,My sister just got engaged and I'm thrilled for her.,3 Bronze Chrysanthemum; 3 Pink Hyacinth; 3 Goldenrod; 3 Yellow Jasmine
-23,hybrid,My sister just got engaged and I'm thrilled for her.,3 Coreopsis; 3 Daisy; 3 Aster; 3 Baby's Breath
-23,hybrid_greedy,My sister just got engaged and I'm thrilled for her.,1 Coreopsis; 1 Aster; 3 Baby's Breath; 2 Peony; 5 Yellow Tulip
-23,hybrid_cpsat,My sister just got engaged and I'm thrilled for her.,3 Coreopsis; 1 Daisy; 1 Stephanotis; 2 Peony; 1 White Lily; 4 Yellow Tulip
+23,hybrid,My sister just got engaged and I'm thrilled for her.,3 Coreopsis; 3 Daisy; 3 Aster; 3 Stephanotis
+23,hybrid_greedy,My sister just got engaged and I'm thrilled for her.,2 Coreopsis; 2 Aster; 1 Stephanotis; 1 Baby's Breath; 1 Peony; 5 Yellow Tulip
+23,hybrid_cpsat,My sister just got engaged and I'm thrilled for her.,2 Coreopsis; 2 Daisy; 2 Stephanotis; 1 Lily of the Valley; 5 Yellow Tulip
 24,random,Our team won the championship and I want to celebrate with the coach.,3 Dark Red Carnation; 3 Red Rose; 3 Apple Blossom; 3 Yellow Lily
 24,rule_based,Our team won the championship and I want to celebrate with the coach.,3 Daisy; 3 Daffodil; 3 Lily of the Valley; 3 Sweet Pea
 24,emotion,Our team won the championship and I want to celebrate with the coach.,3 Amaryllis; 3 Red Poppy; 3 Yellow Violet; 3 Pink Rose
 24,semantic,Our team won the championship and I want to celebrate with the coach.,3 Statice; 3 Pink Rose; 3 White Lily; 3 Hyacinth
-24,hybrid,Our team won the championship and I want to celebrate with the coach.,3 Amaryllis; 3 Red Poppy; 3 Pink Rose; 3 White Lily
-24,hybrid_greedy,Our team won the championship and I want to celebrate with the coach.,2 Amaryllis; 5 Red Poppy; 1 Pink Rose; 3 White Lily; 1 Gladiolus
-24,hybrid_cpsat,Our team won the championship and I want to celebrate with the coach.,4 Amaryllis; 1 Red Poppy; 1 White Lily; 3 Yellow Violet; 2 Gladiolus; 1 Yellow Jasmine
+24,hybrid,Our team won the championship and I want to celebrate with the coach.,3 Amaryllis; 3 Red Poppy; 3 Pink Rose; 3 Yellow Violet
+24,hybrid_greedy,Our team won the championship and I want to celebrate with the coach.,2 Amaryllis; 5 Red Poppy; 2 Pink Rose; 2 White Lily; 1 Gladiolus
+24,hybrid_cpsat,Our team won the championship and I want to celebrate with the coach.,5 Amaryllis; 1 Red Poppy; 3 Yellow Violet; 1 White Lily; 1 Gladiolus; 1 Yellow Jasmine
 25,random,Happy birthday to my amazing dad!,3 White Camellia; 3 White Poppy; 3 Pink Hyacinth; 3 Blue Salvia
 25,rule_based,Happy birthday to my amazing dad!,3 Daisy; 3 Sweet Pea; 3 Yellow Rose; 3 Red Carnation
-25,emotion,Happy birthday to my amazing dad!,3 Red Poppy; 3 Amaryllis; 3 Larkspur; 3 Yellow Violet
+25,emotion,Happy birthday to my amazing dad!,3 Red Poppy; 3 Pink Rose; 3 Yellow Violet; 3 Delphinium
 25,semantic,Happy birthday to my amazing dad!,3 Red Poppy; 3 White Lily; 3 Pink Rose; 3 Goldenrod
-25,hybrid,Happy birthday to my amazing dad!,3 Red Poppy; 3 Pink Rose; 3 Amaryllis; 3 White Lily
-25,hybrid_greedy,Happy birthday to my amazing dad!,4 Red Poppy; 3 Pink Rose; 2 Amaryllis; 1 White Lily; 2 Baby's Breath
-25,hybrid_cpsat,Happy birthday to my amazing dad!,4 Red Poppy; 3 Pink Rose; 2 Amaryllis; 1 Baby's Breath; 1 Coreopsis; 1 Yellow Jasmine
+25,hybrid,Happy birthday to my amazing dad!,3 Red Poppy; 3 Pink Rose; 3 Amaryllis; 3 Yellow Violet
+25,hybrid_greedy,Happy birthday to my amazing dad!,3 Red Poppy; 4 Pink Rose; 1 Freesia; 1 Lily of the Valley; 1 Baby's Breath; 2 Sweet Pea
+25,hybrid_cpsat,Happy birthday to my amazing dad!,3 Red Poppy; 6 Pink Rose; 1 Amaryllis; 1 Freesia; 1 Coreopsis
 26,random,My best friend is turning 30 and I want to make her day special.,3 Hyacinth; 3 Ginger; 3 Pink Tulip; 3 Aster
 26,rule_based,My best friend is turning 30 and I want to make her day special.,3 Daisy; 3 Sweet Pea; 3 Yellow Rose; 3 Red Carnation
-26,emotion,My best friend is turning 30 and I want to make her day special.,3 Red Poppy; 3 Yellow Violet; 3 Aster; 3 Delphinium
+26,emotion,My best friend is turning 30 and I want to make her day special.,3 Freesia; 3 Red Poppy; 3 Aster; 3 Daisy
 26,semantic,My best friend is turning 30 and I want to make her day special.,3 Pink Hyacinth; 3 Magenta Zinnia; 3 White Lily; 3 White Lilac
-26,hybrid,My best friend is turning 30 and I want to make her day special.,3 Red Poppy; 3 Yellow Violet; 3 Freesia; 3 Pink Hyacinth
-26,hybrid_greedy,My best friend is turning 30 and I want to make her day special.,3 Red Poppy; 1 Freesia; 1 Pink Hyacinth; 1 Baby's Breath; 1 Pink Rose; 3 Stephanotis; 2 Iris
-26,hybrid_cpsat,My best friend is turning 30 and I want to make her day special.,4 Red Poppy; 1 Amaryllis; 2 Baby's Breath; 2 Stephanotis; 3 Iris
+26,hybrid,My best friend is turning 30 and I want to make her day special.,3 Freesia; 3 Red Poppy; 3 Daisy; 3 Aster
+26,hybrid_greedy,My best friend is turning 30 and I want to make her day special.,4 Freesia; 2 Red Poppy; 1 Daisy; 1 Statice; 1 Iris; 1 Pink Rose; 2 Rosemary
+26,hybrid_cpsat,My best friend is turning 30 and I want to make her day special.,2 Freesia; 4 Red Poppy; 1 Statice; 1 Iris; 1 Pink Rose; 3 Rosemary
 27,random,Happy birthday to my coworker who always makes the office brighter.,3 Salvia; 3 Calla Lily; 3 Heather; 3 Pink Tulip
 27,rule_based,Happy birthday to my coworker who always makes the office brighter.,3 Daisy; 3 Sweet Pea; 3 Yellow Rose; 3 Red Carnation
-27,emotion,Happy birthday to my coworker who always makes the office brighter.,3 Red Poppy; 3 Yellow Violet; 3 Delphinium; 3 Yellow Lily
+27,emotion,Happy birthday to my coworker who always makes the office brighter.,3 Red Poppy; 3 Yellow Violet; 3 Yellow Lily; 3 Delphinium
 27,semantic,Happy birthday to my coworker who always makes the office brighter.,3 Pink Rose; 3 White Lily; 3 Lisianthus; 3 Goldenrod
-27,hybrid,Happy birthday to my coworker who always makes the office brighter.,3 Red Poppy; 3 Yellow Violet; 3 Pink Rose; 3 Yellow Lily
-27,hybrid_greedy,Happy birthday to my coworker who always makes the office brighter.,5 Red Poppy; 3 Pink Rose; 1 Amaryllis; 1 Freesia; 2 Baby's Breath
-27,hybrid_cpsat,Happy birthday to my coworker who always makes the office brighter.,5 Red Poppy; 3 Pink Rose; 1 Amaryllis; 1 Freesia; 2 Baby's Breath
+27,hybrid,Happy birthday to my coworker who always makes the office brighter.,3 Red Poppy; 3 Pink Rose; 3 Yellow Violet; 3 Yellow Lily
+27,hybrid_greedy,Happy birthday to my coworker who always makes the office brighter.,4 Red Poppy; 3 Pink Rose; 1 Freesia; 1 Coreopsis; 3 Sweet Pea
+27,hybrid_cpsat,Happy birthday to my coworker who always makes the office brighter.,4 Red Poppy; 5 Pink Rose; 2 Freesia; 1 Coreopsis
 28,random,It's my grandmother's 90th birthday and we love her so much.,3 Baby's Breath; 3 Red Carnation; 3 Yellow Violet; 3 White Rose
 28,rule_based,It's my grandmother's 90th birthday and we love her so much.,3 Daisy; 3 Sweet Pea; 3 Yellow Rose; 3 Red Carnation
-28,emotion,It's my grandmother's 90th birthday and we love her so much.,3 Aster; 3 Baby's Breath; 3 Red Poppy; 3 Coreopsis
+28,emotion,It's my grandmother's 90th birthday and we love her so much.,3 Aster; 3 Red Poppy; 3 Daisy; 3 Freesia
 28,semantic,It's my grandmother's 90th birthday and we love her so much.,3 Pink Carnation; 3 Red Salvia; 3 White Lily; 3 Pink Rose
-28,hybrid,It's my grandmother's 90th birthday and we love her so much.,3 Red Poppy; 3 Aster; 3 Baby's Breath; 3 Daisy
-28,hybrid_greedy,It's my grandmother's 90th birthday and we love her so much.,3 Red Poppy; 3 Aster; 3 Baby's Breath; 1 Pink Rose; 1 Freesia; 1 Stephanotis
-28,hybrid_cpsat,It's my grandmother's 90th birthday and we love her so much.,2 Red Poppy; 1 Daisy; 3 Coreopsis; 1 Pink Rose; 1 Freesia; 2 Camellia; 1 Stephanotis; 1 Peony
+28,hybrid,It's my grandmother's 90th birthday and we love her so much.,3 Aster; 3 Daisy; 3 Red Poppy; 3 Freesia
+28,hybrid_greedy,It's my grandmother's 90th birthday and we love her so much.,3 Aster; 2 Red Poppy; 2 Freesia; 4 Baby's Breath; 1 Pink Rose
+28,hybrid_cpsat,It's my grandmother's 90th birthday and we love her so much.,2 Red Poppy; 3 Freesia; 3 Coreopsis; 1 Pink Rose; 2 Camellia; 1 Rosemary
 29,random,I admire how hard my mentor works and how much she has taught me.,3 Yellow Poppy; 3 Freesia; 3 Larkspur; 3 Purple Tulip
-29,rule_based,I admire how hard my mentor works and how much she has taught me.,3 Sweet Pea; 3 Pink Rose; 3 Daisy; 3 Rose
+29,rule_based,I admire how hard my mentor works and how much she has taught me.,3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 White Rose
 29,emotion,I admire how hard my mentor works and how much she has taught me.,3 Calla Lily; 3 Variegated Daisy; 3 Yellow Jasmine; 3 Queen Anne's Lace
 29,semantic,I admire how hard my mentor works and how much she has taught me.,3 Pink Rose; 3 Iris; 3 Gladiolus; 3 Black-eyed Susan
 29,hybrid,I admire how hard my mentor works and how much she has taught me.,3 Yellow Jasmine; 3 Variegated Daisy; 3 Jasmine; 3 Burgundy Rose
-29,hybrid_greedy,I admire how hard my mentor works and how much she has taught me.,2 Yellow Jasmine; 1 Variegated Daisy; 2 Jasmine; 1 White Lilac; 2 White Lily; 1 Orchid; 3 Narcissus
-29,hybrid_cpsat,I admire how hard my mentor works and how much she has taught me.,2 Yellow Jasmine; 2 Variegated Daisy; 2 Jasmine; 2 White Lily; 1 Orchid; 3 Narcissus
+29,hybrid_greedy,I admire how hard my mentor works and how much she has taught me.,3 Yellow Jasmine; 1 Jasmine; 3 White Lily; 1 Orchid; 4 Pink Rose
+29,hybrid_cpsat,I admire how hard my mentor works and how much she has taught me.,4 Yellow Jasmine; 1 Calla Lily; 1 White Lily; 1 Narcissus; 1 Lily; 4 Pink Rose
 30,random,You handled that difficult situation with so much grace. I respect you.,3 Magenta Zinnia; 3 Purple Lilac; 3 Red Camellia; 3 Yellow Chrysanthemum
-30,rule_based,You handled that difficult situation with so much grace. I respect you.,3 Sweet Pea; 3 Pink Rose; 3 Daisy; 3 Rose
-30,emotion,You handled that difficult situation with so much grace. I respect you.,3 White Zinnia; 3 Purple Rose; 3 Queen Anne's Lace; 3 Calla Lily
+30,rule_based,You handled that difficult situation with so much grace. I respect you.,3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 White Rose
+30,emotion,You handled that difficult situation with so much grace. I respect you.,3 Calla Lily; 3 Purple Rose; 3 Yellow Jasmine; 3 Variegated Daisy
 30,semantic,You handled that difficult situation with so much grace. I respect you.,3 Yellow Jasmine; 3 White Tulip; 3 Pink Carnation; 3 Red Poppy
 30,hybrid,You handled that difficult situation with so much grace. I respect you.,3 Yellow Jasmine; 3 Jasmine; 3 Variegated Daisy; 3 White Lily
-30,hybrid_greedy,You handled that difficult situation with so much grace. I respect you.,1 Yellow Jasmine; 2 Jasmine; 4 White Lily; 3 Narcissus; 2 Orchid
-30,hybrid_cpsat,You handled that difficult situation with so much grace. I respect you.,2 Yellow Jasmine; 2 Jasmine; 1 Variegated Daisy; 2 White Lily; 3 Narcissus; 2 White Rose
+30,hybrid_greedy,You handled that difficult situation with so much grace. I respect you.,2 Yellow Jasmine; 1 Jasmine; 2 White Lily; 1 Magnolia; 1 Orchid; 1 Lily; 4 Pink Rose
+30,hybrid_cpsat,You handled that difficult situation with so much grace. I respect you.,4 Yellow Jasmine; 1 Variegated Daisy; 1 Lily; 5 Pink Rose; 1 Rose
 31,random,My teacher is an inspiration and I want to honor her.,3 White Heather; 3 Pink Hyacinth; 3 Sunflower; 3 Forsythia
-31,rule_based,My teacher is an inspiration and I want to honor her.,3 Sweet Pea; 3 Pink Rose; 3 Daisy; 3 Rose
-31,emotion,My teacher is an inspiration and I want to honor her.,3 White Lily; 3 White Rose; 3 White Lilac; 3 Pink Rose
+31,rule_based,My teacher is an inspiration and I want to honor her.,3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 White Rose
+31,emotion,My teacher is an inspiration and I want to honor her.,3 White Lilac; 3 Calla Lily; 3 Yellow Jasmine; 3 Purple Tulip
 31,semantic,My teacher is an inspiration and I want to honor her.,3 Yellow Jasmine; 3 Gladiolus; 3 Jasmine; 3 Magnolia
-31,hybrid,My teacher is an inspiration and I want to honor her.,3 Yellow Jasmine; 3 Jasmine; 3 Gladiolus; 3 Pink Rose
-31,hybrid_greedy,My teacher is an inspiration and I want to honor her.,4 Gladiolus; 5 Pink Rose; 2 White Rose; 1 Orchid
-31,hybrid_cpsat,My teacher is an inspiration and I want to honor her.,5 Gladiolus; 5 Pink Rose; 1 Orchid; 1 Lily
+31,hybrid,My teacher is an inspiration and I want to honor her.,3 Yellow Jasmine; 3 Jasmine; 3 Burgundy Rose; 3 Variegated Daisy
+31,hybrid_greedy,My teacher is an inspiration and I want to honor her.,2 Jasmine; 1 White Lily; 1 Lily; 1 White Rose; 2 Orchid; 5 Pink Rose
+31,hybrid_cpsat,My teacher is an inspiration and I want to honor her.,2 Jasmine; 2 Lily; 1 White Rose; 2 Orchid; 5 Pink Rose
 32,random,Your courage during treatment has amazed everyone who knows you.,3 Yellow Lily; 3 Orchid; 3 Purple Lilac; 3 Dahlia
-32,rule_based,Your courage during treatment has amazed everyone who knows you.,3 Daisy; 3 Sweet Pea; 3 Pink Rose; 3 Gardenia
-32,emotion,Your courage during treatment has amazed everyone who knows you.,3 White Lily; 3 Calla Lily; 3 Variegated Daisy; 3 White Zinnia
+32,rule_based,Your courage during treatment has amazed everyone who knows you.,3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 White Rose
+32,emotion,Your courage during treatment has amazed everyone who knows you.,3 White Lily; 3 Calla Lily; 3 White Zinnia; 3 Queen Anne's Lace
 32,semantic,Your courage during treatment has amazed everyone who knows you.,3 White Poppy; 3 Stock; 3 Ginger; 3 Blue Violet
-32,hybrid,Your courage during treatment has amazed everyone who knows you.,3 Burgundy Rose; 3 White Lily; 3 Yellow Jasmine; 3 Pink Rose
-32,hybrid_greedy,Your courage during treatment has amazed everyone who knows you.,3 White Lily; 6 Pink Rose; 2 Chamomile; 1 Magnolia
-32,hybrid_cpsat,Your courage during treatment has amazed everyone who knows you.,3 White Lily; 6 Pink Rose; 2 Chamomile; 1 Dahlia
+32,hybrid,Your courage during treatment has amazed everyone who knows you.,3 Burgundy Rose; 3 Yellow Jasmine; 3 White Lily; 3 Variegated Daisy
+32,hybrid_greedy,Your courage during treatment has amazed everyone who knows you.,6 White Lily; 2 Jasmine; 1 Dahlia; 1 Pink Rose; 2 Rose
+32,hybrid_cpsat,Your courage during treatment has amazed everyone who knows you.,1 Burgundy Rose; 5 White Lily; 2 Jasmine; 1 Narcissus; 1 Pink Rose; 2 Rose
 33,random,"After our fight, I want to make up with my partner and start fresh.",3 Queen Anne's Lace; 3 Bronze Chrysanthemum; 3 Pink Lily; 3 Fern
 33,rule_based,"After our fight, I want to make up with my partner and start fresh.",3 Daisy; 3 Iris; 3 Yellow Rose; 3 Red Carnation
-33,emotion,"After our fight, I want to make up with my partner and start fresh.",3 Pink Camellia; 3 White Heather; 3 Statice; 3 Stephanotis
+33,emotion,"After our fight, I want to make up with my partner and start fresh.",3 White Heather; 3 Statice; 3 Jonquil; 3 White Poppy
 33,semantic,"After our fight, I want to make up with my partner and start fresh.",3 Ivy; 3 Narcissus; 3 Myrtle; 3 Magenta Zinnia
-33,hybrid,"After our fight, I want to make up with my partner and start fresh.",3 Jonquil; 3 Star of Bethlehem; 3 Iris; 3 Rosemary
-33,hybrid_greedy,"After our fight, I want to make up with my partner and start fresh.",4 Jonquil; 2 Star of Bethlehem; 2 Iris; 1 Rosemary; 1 Coral Rose; 1 Red Carnation; 1 Daisy
-33,hybrid_cpsat,"After our fight, I want to make up with my partner and start fresh.",2 Jonquil; 4 Star of Bethlehem; 1 Coral Rose; 3 Red Carnation; 2 Daisy
+33,hybrid,"After our fight, I want to make up with my partner and start fresh.",3 Jonquil; 3 Magenta Zinnia; 3 Ivy; 3 Acacia
+33,hybrid_greedy,"After our fight, I want to make up with my partner and start fresh.",6 Jonquil; 1 Coral Rose; 4 Iris; 1 Star of Bethlehem
+33,hybrid_cpsat,"After our fight, I want to make up with my partner and start fresh.",6 Jonquil; 1 Coral Rose; 4 Star of Bethlehem; 1 Red Carnation
 34,random,My brother and I haven't spoken in months and I want to reconnect.,3 Red Hyacinth; 3 White Lilac; 3 Baby's Breath; 3 White Poppy
 34,rule_based,My brother and I haven't spoken in months and I want to reconnect.,3 Iris; 3 Daisy; 3 Daffodil; 3 Lily of the Valley
-34,emotion,My brother and I haven't spoken in months and I want to reconnect.,3 White Heather; 3 White Poppy; 3 Coral Rose; 3 Pink Tulip
+34,emotion,My brother and I haven't spoken in months and I want to reconnect.,3 Pink Tulip; 3 White Poppy; 3 Coral Rose; 3 White Heather
 34,semantic,My brother and I haven't spoken in months and I want to reconnect.,3 Mixed Zinnia; 3 Rosemary; 3 Zinnia; 3 Bells of Ireland
-34,hybrid,My brother and I haven't spoken in months and I want to reconnect.,3 White Poppy; 3 Coral Rose; 3 White Heather; 3 Pink Tulip
-34,hybrid_greedy,My brother and I haven't spoken in months and I want to reconnect.,3 Coral Rose; 1 White Heather; 2 Statice; 3 Freesia; 1 Cosmos; 2 Iris
-34,hybrid_cpsat,My brother and I haven't spoken in months and I want to reconnect.,3 Coral Rose; 2 White Heather; 2 Statice; 3 Freesia; 2 Iris
+34,hybrid,My brother and I haven't spoken in months and I want to reconnect.,3 White Poppy; 3 Pink Tulip; 3 Coral Rose; 3 Mixed Zinnia
+34,hybrid_greedy,My brother and I haven't spoken in months and I want to reconnect.,6 Coral Rose; 1 Mixed Zinnia; 1 Freesia; 4 White Heather
+34,hybrid_cpsat,My brother and I haven't spoken in months and I want to reconnect.,6 Coral Rose; 1 Mixed Zinnia; 1 Freesia; 4 White Heather
 35,random,Let's put our argument behind us. Our friendship matters more.,3 Pink Tulip; 3 Heather; 3 Stephanotis; 3 Yellow Violet
-35,rule_based,Let's put our argument behind us. Our friendship matters more.,3 Iris; 3 Daisy; 3 Daffodil; 3 Lily of the Valley
+35,rule_based,Let's put our argument behind us. Our friendship matters more.,3 Daisy; 3 Iris; 3 Yellow Rose; 3 Red Carnation
 35,emotion,Let's put our argument behind us. Our friendship matters more.,3 Red and White Rose; 3 Coral Rose; 3 Pink Tulip; 3 White Poppy
 35,semantic,Let's put our argument behind us. Our friendship matters more.,3 Ivy; 3 Coral Rose; 3 Freesia; 3 Iris
-35,hybrid,Let's put our argument behind us. Our friendship matters more.,3 Coral Rose; 3 Red and White Rose; 3 Daisy; 3 Pink Tulip
-35,hybrid_greedy,Let's put our argument behind us. Our friendship matters more.,3 Coral Rose; 1 Pink Tulip; 1 Freesia; 4 White Chrysanthemum; 2 White Heather; 1 Cosmos
-35,hybrid_cpsat,Let's put our argument behind us. Our friendship matters more.,2 Coral Rose; 2 Pink Tulip; 1 Freesia; 5 White Chrysanthemum; 1 White Heather; 1 Cosmos
+35,hybrid,Let's put our argument behind us. Our friendship matters more.,3 Coral Rose; 3 Freesia; 3 Daisy; 3 Mixed Zinnia
+35,hybrid_greedy,Let's put our argument behind us. Our friendship matters more.,6 Coral Rose; 3 Daisy; 1 Jonquil; 2 Star of Bethlehem
+35,hybrid_cpsat,Let's put our argument behind us. Our friendship matters more.,6 Coral Rose; 3 Daisy; 1 Jonquil; 2 Star of Bethlehem
 36,random,I want to patch things up with my mother after our disagreement.,3 Salvia; 3 Coral Honeysuckle; 3 Rosemary; 3 Yellow Carnation
 36,rule_based,I want to patch things up with my mother after our disagreement.,3 Daisy; 3 Iris; 3 Yellow Rose; 3 Red Carnation
-36,emotion,I want to patch things up with my mother after our disagreement.,3 White Heather; 3 White Poppy; 3 Statice; 3 Coral Rose
+36,emotion,I want to patch things up with my mother after our disagreement.,3 White Poppy; 3 Pink Tulip; 3 White Heather; 3 Coral Rose
 36,semantic,I want to patch things up with my mother after our disagreement.,3 White Tulip; 3 Star of Bethlehem; 3 Bells of Ireland; 3 White Poppy
-36,hybrid,I want to patch things up with my mother after our disagreement.,3 Coral Rose; 3 Iris; 3 Star of Bethlehem; 3 Freesia
-36,hybrid_greedy,I want to patch things up with my mother after our disagreement.,5 Coral Rose; 4 Star of Bethlehem; 1 Mixed Zinnia; 2 White Tulip
-36,hybrid_cpsat,I want to patch things up with my mother after our disagreement.,5 Coral Rose; 4 Star of Bethlehem; 1 Magenta Zinnia; 2 White Tulip
+36,hybrid,I want to patch things up with my mother after our disagreement.,3 Coral Rose; 3 Freesia; 3 Mixed Zinnia; 3 Magenta Zinnia
+36,hybrid_greedy,I want to patch things up with my mother after our disagreement.,6 Coral Rose; 1 Freesia; 1 Mixed Zinnia; 4 Star of Bethlehem
+36,hybrid_cpsat,I want to patch things up with my mother after our disagreement.,6 Coral Rose; 2 Mixed Zinnia; 4 Star of Bethlehem
 37,random,"I'm happy you got the new job, but I'll really miss working with you.",3 Tuberose; 3 Red Carnation; 3 White Lilac; 3 White Jasmine
 37,rule_based,"I'm happy you got the new job, but I'll really miss working with you.",3 Daisy; 3 Daffodil; 3 Lily of the Valley; 3 Sweet Pea
-37,emotion,"I'm happy you got the new job, but I'll really miss working with you.",3 Aster; 3 Daisy; 3 Red Poppy; 3 Freesia
+37,emotion,"I'm happy you got the new job, but I'll really miss working with you.",3 Red Poppy; 3 Daisy; 3 Aster; 3 Freesia
 37,semantic,"I'm happy you got the new job, but I'll really miss working with you.",3 Bells of Ireland; 3 Stephanotis; 3 Goldenrod; 3 Ginger
 37,hybrid,"I'm happy you got the new job, but I'll really miss working with you.",3 Red Poppy; 3 Daisy; 3 Aster; 3 Coreopsis
-37,hybrid_greedy,"I'm happy you got the new job, but I'll really miss working with you.",3 Red Poppy; 6 Daisy; 1 Aster; 1 Pink Rose; 1 Stock
-37,hybrid_cpsat,"I'm happy you got the new job, but I'll really miss working with you.",3 Red Poppy; 5 Daisy; 1 Pink Rose; 2 Peony; 1 White Lily
+37,hybrid_greedy,"I'm happy you got the new job, but I'll really miss working with you.",3 Red Poppy; 5 Daisy; 2 Pink Rose; 2 Peony
+37,hybrid_cpsat,"I'm happy you got the new job, but I'll really miss working with you.",4 Red Poppy; 5 Daisy; 2 Pink Rose; 1 Peony
 38,random,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 White Heather; 3 Marigold; 3 White Rose; 3 White Carnation
-38,rule_based,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Daisy; 3 Lily of the Valley; 3 Iris; 3 Yellow Rose
-38,emotion,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Freesia; 3 Pink Tulip; 3 Coral Rose; 3 White Poppy
+38,rule_based,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Daisy; 3 Yellow Rose; 3 Chrysanthemum; 3 Lily of the Valley
+38,emotion,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Pink Tulip; 3 Coral Rose; 3 Freesia; 3 White Poppy
 38,semantic,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Stephanotis; 3 Zinnia; 3 Pink Rose; 3 Yellow Violet
-38,hybrid,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Freesia; 3 Coral Rose; 3 White Poppy; 3 Pink Tulip
-38,hybrid_greedy,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",6 Freesia; 2 Coral Rose; 1 White Poppy; 2 White Heather; 1 Cosmos
-38,hybrid_cpsat,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",6 Freesia; 2 Coral Rose; 1 White Poppy; 2 White Heather; 1 Cosmos
+38,hybrid,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Coral Rose; 3 Freesia; 3 Pink Tulip; 3 White Poppy
+38,hybrid_greedy,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",3 Coral Rose; 5 Freesia; 1 Pink Tulip; 2 White Heather; 1 Cosmos
+38,hybrid_cpsat,"It's a bittersweet goodbye as my friend moves abroad, I'm excited for her but sad.",5 Freesia; 2 Pink Tulip; 1 Blue Violet; 2 White Heather; 1 Cosmos; 1 Daisy
 39,random,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 Tiger Lily; 3 Sweet Pea; 3 Black-eyed Susan; 3 Freesia
-39,rule_based,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 Daisy; 3 Lily of the Valley; 3 Iris; 3 Yellow Rose
-39,emotion,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 White Heather; 3 White Poppy; 3 Pink Tulip; 3 Statice
+39,rule_based,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
+39,emotion,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 Pink Carnation; 3 Coral Rose; 3 Pink Tulip; 3 White Poppy
 39,semantic,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 Bells of Ireland; 3 Dark Red Carnation; 3 Goldenrod; 3 Red Poppy
-39,hybrid,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 Statice; 3 Coral Rose; 3 Freesia; 3 Iris
-39,hybrid_greedy,"I'm nervous about the surgery tomorrow, but grateful for your support.",4 Statice; 4 Coral Rose; 2 Freesia; 2 Star of Bethlehem
-39,hybrid_cpsat,"I'm nervous about the surgery tomorrow, but grateful for your support.",6 Coral Rose; 2 Freesia; 1 Bells of Ireland; 3 Star of Bethlehem
+39,hybrid,"I'm nervous about the surgery tomorrow, but grateful for your support.",3 Pink Carnation; 3 Coral Rose; 3 Pink Rose; 3 Freesia
+39,hybrid_greedy,"I'm nervous about the surgery tomorrow, but grateful for your support.",6 Pink Carnation; 4 Coral Rose; 1 Pink Rose; 1 Iris
+39,hybrid_cpsat,"I'm nervous about the surgery tomorrow, but grateful for your support.",6 Pink Carnation; 3 Coral Rose; 1 Freesia; 1 Iris; 1 Jasmine
 40,random,"I'm proud of my son for leaving home, even though I'll miss him.",3 Yellow Iris; 3 White Lilac; 3 White Heather; 3 Ginger
-40,rule_based,"I'm proud of my son for leaving home, even though I'll miss him.",3 Daisy; 3 Sweet Pea; 3 Yellow Rose; 3 Red Carnation
-40,emotion,"I'm proud of my son for leaving home, even though I'll miss him.",3 Gladiolus; 3 Narcissus; 3 Jasmine; 3 Chamomile
+40,rule_based,"I'm proud of my son for leaving home, even though I'll miss him.",3 Daisy; 3 Daffodil; 3 Sweet Pea; 3 White Rose
+40,emotion,"I'm proud of my son for leaving home, even though I'll miss him.",3 Gladiolus; 3 Narcissus; 3 Variegated Daisy; 3 Yellow Jasmine
 40,semantic,"I'm proud of my son for leaving home, even though I'll miss him.",3 Ginger; 3 Statice; 3 Blue Violet; 3 Pink Rose
-40,hybrid,"I'm proud of my son for leaving home, even though I'll miss him.",3 Gladiolus; 3 Narcissus; 3 White Lily; 3 Ginger
-40,hybrid_greedy,"I'm proud of my son for leaving home, even though I'll miss him.",1 Gladiolus; 3 Ginger; 3 Pink Rose; 1 Jasmine; 1 Camellia; 3 Chamomile
-40,hybrid_cpsat,"I'm proud of my son for leaving home, even though I'll miss him.",1 White Lily; 3 Ginger; 3 Pink Rose; 1 Camellia; 4 Chamomile
+40,hybrid,"I'm proud of my son for leaving home, even though I'll miss him.",3 Narcissus; 3 White Lily; 3 Variegated Daisy; 3 Yellow Jasmine
+40,hybrid_greedy,"I'm proud of my son for leaving home, even though I'll miss him.",4 Narcissus; 2 White Lily; 3 Jasmine; 1 Pink Rose; 1 Orchid; 1 Amaryllis
+40,hybrid_cpsat,"I'm proud of my son for leaving home, even though I'll miss him.",4 Narcissus; 1 White Lily; 3 Jasmine; 2 White Rose; 1 Pink Rose; 1 Amaryllis
 41,random,Thank you to our client for ten years of partnership.,3 Cosmos; 3 Red and White Rose; 3 Camellia; 3 Rosemary
 41,rule_based,Thank you to our client for ten years of partnership.,3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
 41,emotion,Thank you to our client for ten years of partnership.,3 Lisianthus; 3 Pink Rose; 3 Pink Carnation; 3 Hydrangea
 41,semantic,Thank you to our client for ten years of partnership.,3 Camellia; 3 Red Poppy; 3 Rosemary; 3 Pink Rose
 41,hybrid,Thank you to our client for ten years of partnership.,3 Pink Rose; 3 Pink Carnation; 3 Lisianthus; 3 Rose
-41,hybrid_greedy,Thank you to our client for ten years of partnership.,6 Pink Rose; 5 Pink Carnation; 1 Hydrangea
-41,hybrid_cpsat,Thank you to our client for ten years of partnership.,5 Pink Rose; 6 Pink Carnation; 1 Rose
+41,hybrid_greedy,Thank you to our client for ten years of partnership.,6 Pink Rose; 5 Pink Carnation; 1 Rose
+41,hybrid_cpsat,Thank you to our client for ten years of partnership.,6 Pink Rose; 5 Pink Carnation; 1 Rose
 42,random,Congratulations to my manager on her promotion.,3 Mixed Zinnia; 3 Purple Lilac; 3 Poppy; 3 Baby's Breath
 42,rule_based,Congratulations to my manager on her promotion.,3 Daisy; 3 Daffodil; 3 Lily of the Valley; 3 Sweet Pea
 42,emotion,Congratulations to my manager on her promotion.,3 Pink Rose; 3 Amaryllis; 3 White Lily; 3 Purple Carnation
 42,semantic,Congratulations to my manager on her promotion.,3 Goldenrod; 3 Ginger; 3 Red Poppy; 3 Pink Rose
-42,hybrid,Congratulations to my manager on her promotion.,3 Pink Rose; 3 Amaryllis; 3 White Lily; 3 Calla Lily
-42,hybrid_greedy,Congratulations to my manager on her promotion.,6 Pink Rose; 4 Amaryllis; 1 Gladiolus; 1 Narcissus
-42,hybrid_cpsat,Congratulations to my manager on her promotion.,6 Pink Rose; 3 Amaryllis; 1 White Lily; 1 Gladiolus; 1 Red Poppy
+42,hybrid,Congratulations to my manager on her promotion.,3 Pink Rose; 3 White Lily; 3 Amaryllis; 3 Calla Lily
+42,hybrid_greedy,Congratulations to my manager on her promotion.,6 Pink Rose; 4 Amaryllis; 1 Variegated Daisy; 1 Gladiolus
+42,hybrid_cpsat,Congratulations to my manager on her promotion.,6 Pink Rose; 4 Amaryllis; 1 Variegated Daisy; 1 Red Poppy
 43,random,Welcome to the team! We're glad to have you.,3 Orange Rose; 3 Carnation; 3 Honeysuckle; 3 Peach Rose
-43,rule_based,Welcome to the team! We're glad to have you.,3 Sweet Pea; 3 Pink Rose; 3 Daisy; 3 Lily of the Valley
-43,emotion,Welcome to the team! We're glad to have you.,3 Pink Rose; 3 Red Poppy; 3 Yellow Violet; 3 Sweet Pea
+43,rule_based,Welcome to the team! We're glad to have you.,3 Daisy; 3 Sweet Pea; 3 Yellow Rose; 3 Pink Rose
+43,emotion,Welcome to the team! We're glad to have you.,3 Pink Rose; 3 Red Poppy; 3 Sweet Pea; 3 Yellow Violet
 43,semantic,Welcome to the team! We're glad to have you.,3 Red Poppy; 3 Bells of Ireland; 3 Goldenrod; 3 Ginger
-43,hybrid,Welcome to the team! We're glad to have you.,3 Pink Rose; 3 Red Poppy; 3 Lisianthus; 3 Yellow Violet
-43,hybrid_greedy,Welcome to the team! We're glad to have you.,3 Pink Rose; 4 Red Poppy; 3 Lisianthus; 1 Sweet Pea; 1 Delphinium
-43,hybrid_cpsat,Welcome to the team! We're glad to have you.,3 Pink Rose; 1 Red Poppy; 3 Lisianthus; 2 Yellow Violet; 2 Delphinium; 1 Pink Carnation
+43,hybrid,Welcome to the team! We're glad to have you.,3 Pink Rose; 3 Red Poppy; 3 Lisianthus; 3 Sweet Pea
+43,hybrid_greedy,Welcome to the team! We're glad to have you.,2 Pink Rose; 4 Red Poppy; 4 Lisianthus; 1 Freesia; 1 Delphinium
+43,hybrid_cpsat,Welcome to the team! We're glad to have you.,1 Pink Rose; 5 Red Poppy; 4 Lisianthus; 1 Delphinium; 1 Pink Carnation
 44,random,I want to thank my colleague for covering my shifts while I was sick.,3 White Violet; 3 Yellow Lily; 3 White Heather; 3 Red Hyacinth
-44,rule_based,I want to thank my colleague for covering my shifts while I was sick.,3 Daisy; 3 Lily of the Valley; 3 Iris; 3 Yellow Rose
-44,emotion,I want to thank my colleague for covering my shifts while I was sick.,3 Pink Carnation; 3 Pink Rose; 3 Lisianthus; 3 Sweet Pea
+44,rule_based,I want to thank my colleague for covering my shifts while I was sick.,3 Daisy; 3 Sweet Pea; 3 Rose; 3 Red Carnation
+44,emotion,I want to thank my colleague for covering my shifts while I was sick.,3 Lisianthus; 3 Pink Rose; 3 Pink Carnation; 3 Hydrangea
 44,semantic,I want to thank my colleague for covering my shifts while I was sick.,3 Lisianthus; 3 Pink Orchid; 3 Pink Rose; 3 Red Poppy
-44,hybrid,I want to thank my colleague for covering my shifts while I was sick.,3 Pink Rose; 3 Coral Rose; 3 Statice; 3 Iris
-44,hybrid_greedy,I want to thank my colleague for covering my shifts while I was sick.,6 Pink Rose; 1 Coral Rose; 3 Statice; 1 Freesia; 1 Star of Bethlehem
-44,hybrid_cpsat,I want to thank my colleague for covering my shifts while I was sick.,6 Pink Rose; 1 Coral Rose; 3 Statice; 1 Freesia; 1 Star of Bethlehem
+44,hybrid,I want to thank my colleague for covering my shifts while I was sick.,3 Pink Rose; 3 Pink Carnation; 3 Lisianthus; 3 Hydrangea
+44,hybrid_greedy,I want to thank my colleague for covering my shifts while I was sick.,5 Pink Rose; 6 Pink Carnation; 1 Rose
+44,hybrid_cpsat,I want to thank my colleague for covering my shifts while I was sick.,5 Pink Rose; 6 Pink Carnation; 1 Rose
