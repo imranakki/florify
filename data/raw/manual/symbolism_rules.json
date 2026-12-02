@@ -2,7 +2,7 @@
   "_about": "Hand-written rules by the project author. Each rule maps a regex over a flower meaning phrase to GoEmotions weights. Rules run in order and a matched span is removed before later rules run, so specific phrases win over single words. Not florist-validated.",
   "emotion_rules": [
     [
-      "hopeless(ly)? (in )?love|decrease of love|slighted love|hopeless love|forsaken love|deserted love|rejected love|try to care",
+      "hopeless(ly)? (in )?love|decrease of love|slighted love|hopeless love|forsaken love|deserted love|rejected love|try to care|slighted affections",
       {
         "sadness": 0.7,
         "disappointment": 0.7
@@ -180,13 +180,13 @@
       }
     ],
     [
-      "new beginnings?|fresh start|rebirth|self-regeneration|good luck|good fortune|luck|prosperity|success|wealth|riches|hope|anticipation|encouragement|optimism|faith|wishes will come true|good wishes|expectation",
+      "new beginnings?|fresh start|rebirth|self-regeneration|good luck|good fortune|luck|prosperity|success|wealth|riches|hope|anticipation|encouragement|optimism|faith|wishes will come true|good wishes|expectation|fortune|good news|longevity|long life|the light of our path",
       {
         "optimism": 1.0
       }
     ],
     [
-      "victory|glory|triumph|fame|conquest|ambition|pride|haughtiness|i climb to greatness|proud|ambition",
+      "victory|glory|triumph|fame|conquest|ambition|pride|haughtiness|i climb to greatness|proud|ambition|honou?r",
       {
         "pride": 1.0
       }
@@ -305,7 +305,7 @@
       }
     ],
     [
-      "forsaken|solitude|melancholy|fragile",
+      "forsaken|solitude|melancholy|fragile|sickness|absence",
       {
         "sadness": 0.7
       }
@@ -368,6 +368,66 @@
       {
         "disapproval": 0.6,
         "annoyance": 0.4
+      }
+    ],
+    [
+      "forever thine|the key to my heart|tenderness",
+      {
+        "love": 0.8,
+        "caring": 0.4
+      }
+    ],
+    [
+      "thoughtfulness|thinking of you|mercy|bounty|sensitiveness|sensitivity",
+      {
+        "caring": 0.7
+      }
+    ],
+    [
+      "dedication",
+      {
+        "love": 0.5,
+        "admiration": 0.5
+      }
+    ],
+    [
+      "genteel|pretty",
+      {
+        "admiration": 0.6
+      }
+    ],
+    [
+      "participation",
+      {
+        "approval": 0.5,
+        "caring": 0.3
+      }
+    ],
+    [
+      "vanity|craftiness|stratagem",
+      {
+        "disapproval": 0.6,
+        "annoyance": 0.3
+      }
+    ],
+    [
+      "voluptuousness",
+      {
+        "desire": 0.8
+      }
+    ],
+    [
+      "bridal festivities",
+      {
+        "joy": 0.8,
+        "love": 0.5
+      }
+    ],
+    [
+      "energy in adversity|energy",
+      {
+        "excitement": 0.4,
+        "admiration": 0.4
       }
     ],
     [

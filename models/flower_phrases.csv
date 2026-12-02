@@ -1,7 +1,15 @@
 flower_id,phrase,source,weight,rule_labels
 1,friendship,greenaway_1884,0.5,caring|joy|love
+1,chaste love,hooper_1845,1.0,love
+1,sensitiveness,hooper_1845,1.0,caring
+1,sensitivity,rhs,1.0,caring
+1,secret love,rhs,1.0,love|nervousness
 2,secret love,greenaway_1884,0.5,love|nervousness
 3,aspiring,saf,1.0,optimism|pride
+3,prosperity,missouri,1.0,optimism
+3,devotion,bfa,1.0,admiration|love
+3,wealth,bfa,1.0,optimism
+3,fortune,bfa,1.0,optimism
 4,pride,greenaway_1884,0.5,pride
 4,timidity,greenaway_1884,0.5,nervousness
 4,splendid beauty,greenaway_1884,0.5,admiration
@@ -9,6 +17,8 @@ flower_id,phrase,source,weight,rule_labels
 4,dramatic,saf,1.0,excitement|joy
 5,forsaken,greenaway_1884,0.5,sadness
 5,fragile,saf,1.0,sadness
+5,sickness,hooper_1845,1.0,sadness
+5,anticipation,turner_1884,1.0,optimism
 6,preference,greenaway_1884,0.5,
 6,fame speaks him great and good,greenaway_1884,0.5,pride
 6,promis,saf,1.0,
@@ -22,8 +32,12 @@ flower_id,phrase,source,weight,rule_labels
 7,contentment,saf,1.0,joy
 7,love,illinois,1.0,love
 7,patience,illinois,1.0,admiration|optimism
+7,cheerfulness in old age,turner_1884,1.0,joy
+7,bounty,turner_1884,1.0,caring
+7,trust,missouri,1.0,approval|caring
 8,everlasting love,almanac,1.0,love
 8,festivity,saf,1.0,joy
+8,innocence,missouri,1.0,admiration|approval
 9,celibacy,greenaway_1884,0.5,
 9,delicacy,greenaway_1884,0.5,admiration
 9,single blessedness,iastate,1.0,
@@ -33,6 +47,7 @@ flower_id,phrase,source,weight,rule_labels
 11,encouragement,saf,1.0,optimism
 12,beauty,iastate,1.0,admiration
 12,regal,saf,1.0,admiration
+12,feminine beauty,turner_1884,1.0,admiration
 13,deep affection,clemson,1.0,caring|love
 13,graciousness,saf,1.0,admiration
 14,longing for you,almanac,1.0,desire|excitement|love
@@ -44,6 +59,7 @@ flower_id,phrase,source,weight,rule_labels
 17,mother's love,almanac,1.0,caring|love
 17,love,clemson,1.0,love
 17,devotion,clemson,1.0,admiration|love
+17,contempt,turner_1884,1.0,disapproval|disgust
 18,alas! for my poor heart,greenaway_1884,0.5,desire|love|sadness
 19,woman's love,greenaway_1884,0.5,love
 19,i'll never forget you,iastate,1.0,caring|love|sadness
@@ -78,7 +94,14 @@ flower_id,phrase,source,weight,rule_labels
 24,rejection,almanac,1.0,disapproval|sadness
 24,cheerful,saf,1.0,joy
 25,patience in adversity,almanac,1.0,admiration|optimism
+25,energy in adversity,hooper_1845,1.0,admiration|excitement
+25,mercy,turner_1884,1.0,caring
 26,truth,illinois,1.0,admiration|approval
+26,slighted affections,turner_1884,1.0,disappointment|sadness
+26,slighted love,missouri,1.0,disappointment|sadness
+26,joy,bfa,1.0,joy
+26,happiness,bfa,1.0,joy
+26,long life,bfa,1.0,optimism
 27,excitement,saf,1.0,admiration|excitement
 28,i love,greenaway_1884,0.5,love
 28,i love you,iastate,1.0,love
@@ -87,6 +110,8 @@ flower_id,phrase,source,weight,rule_labels
 30,slighted love,greenaway_1884,0.5,disappointment|sadness
 30,secret admirer,saf,1.0,love|nervousness
 31,always cheerful,greenaway_1884,0.5,joy
+31,love at first sight,hooper_1845,1.0,love
+31,happy at all times,turner_1884,1.0,joy
 32,peaceful,saf,1.0,caring|optimism|relief
 33,regard,greenaway_1884,0.5,admiration
 33,self-love,dumont_1852,0.5,annoyance|disapproval
@@ -95,8 +120,11 @@ flower_id,phrase,source,weight,rule_labels
 33,the sun is always shining when i'm with you,iastate,1.0,joy
 33,chivalry,saf,1.0,admiration
 33,unequaled love,illinois,1.0,love
+33,deceitful hope,hooper_1845,1.0,optimism
 34,instability,greenaway_1884,0.5,nervousness
 34,good taste,almanac,1.0,admiration
+34,dignity,turner_1884,1.0,admiration
+34,forever thine,missouri,1.0,caring|love
 35,innocence,greenaway_1884,0.5,admiration|approval
 35,i share your sentiments,greenaway_1884,0.5,caring|love|sadness
 35,i will think of it,greenaway_1884,0.5,caring|love|sadness
@@ -105,8 +133,14 @@ flower_id,phrase,source,weight,rule_labels
 35,i'll never tell,iastate,1.0,caring|love|sadness
 35,purity,iastate,1.0,admiration|approval
 35,true friendship,clemson,1.0,caring|joy|love
+35,participation,hooper_1845,1.0,approval|caring
+35,innocence and beauty,turner_1884,1.0,admiration|approval
+35,happiness,missouri,1.0,joy
+35,joy,missouri,1.0,joy
 36,beauty,greenaway_1884,0.5,admiration
 37,boldness,saf,1.0,excitement|joy
+37,levity,missouri,1.0,excitement|joy
+37,fun,missouri,1.0,amusement
 38,fascination,greenaway_1884,0.5,admiration|excitement
 38,magic,iastate,1.0,
 38,confidence and shelter,iastate,1.0,caring
@@ -117,323 +151,380 @@ flower_id,phrase,source,weight,rule_labels
 39,true love memories,almanac,1.0,caring|love|sadness
 39,do not forget me,almanac,1.0,caring|love|sadness
 39,remember me forever,saf,1.0,caring|love|sadness
+39,the key to my heart,rhs,1.0,caring|love
 40,anticipation,iastate,1.0,optimism
 41,spirited,saf,1.0,excitement|joy
+41,thoughtfulness,missouri,1.0,caring
+41,friendship,rhs,1.0,caring|joy|love
 42,you're lovely,iastate,1.0,admiration|love
 42,secret love,iastate,1.0,love|nervousness
 42,joy,saf,1.0,joy
-43,proud,saf,1.0,pride
-44,give me a break,iastate,1.0,
-44,i'm really sincere,iastate,1.0,admiration|approval
-44,flower of the gladiators,iastate,1.0,
-44,integrity,almanac,1.0,admiration|optimism
-44,strength,almanac,1.0,admiration|optimism
-44,victory,almanac,1.0,pride
-44,strength of character,saf,1.0,admiration|optimism
-45,encouragement,almanac,1.0,optimism
-45,good fortune,almanac,1.0,optimism
-46,solitude,saf,1.0,sadness
-47,admiration,iastate,1.0,admiration
-47,solitude,iastate,1.0,sadness
-48,protection,iastate,1.0,caring
-48,wishes will come true,iastate,1.0,optimism
-49,devotion,greenaway_1884,0.5,admiration|love
-49,faithfulness,greenaway_1884,0.5,admiration|love
-49,eternal love,almanac,1.0,love
-50,scandal,greenaway_1884,0.5,annoyance|disapproval
-50,calumny,greenaway_1884,0.5,annoyance|disapproval
-50,tranquilize my anxiety,iastate,1.0,nervousness
-50,anxiety,iastate,1.0,nervousness
-51,generous and devoted affection,greenaway_1884,0.5,admiration|caring|love
-51,bonds of love,almanac,1.0,love
-52,the colour of my fate,greenaway_1884,0.5,
-53,sport,greenaway_1884,0.5,amusement
-53,game,greenaway_1884,0.5,amusement
-53,play,greenaway_1884,0.5,amusement
-53,games and sports,iastate,1.0,amusement
-53,rashness,iastate,1.0,nervousness
-53,sincerity,clemson,1.0,admiration|approval
-53,joy,clemson,1.0,joy
-54,constancy,iastate,1.0,admiration|love
-54,consistency and sincerity,clemson,1.0,admiration|approval|love
-55,playful joy,clemson,1.0,amusement|joy
-56,i am sorry,iastate,1.0,remorse
-56,please forgive me,iastate,1.0,remorse
-56,sorrow,iastate,1.0,sadness
-56,deep sorrow or forgiveness,clemson,1.0,remorse|sadness
-57,play,iastate,1.0,amusement
-58,unobtrusive loveliness,greenaway_1884,0.5,admiration
-58,loveliness,iastate,1.0,admiration
-58,i'll pray for you,iastate,1.0,caring
-58,prayers for someone,almanac,1.0,caring
-58,purity and loveliness,clemson,1.0,admiration|approval
-59,jealousy,iastate,1.0,anger|annoyance
-60,a boaster,greenaway_1884,0.5,annoyance|disapproval
-60,heartlessness,greenaway_1884,0.5,disapproval|disgust
-60,thank you for understanding,iastate,1.0,caring|gratitude
-60,frigidity,iastate,1.0,disapproval|disgust
-60,gratitude for being understood,almanac,1.0,caring|gratitude
-60,frigidity and heartlessness,almanac,1.0,disapproval|disgust
-60,perseverance,saf,1.0,admiration|optimism
-61,message,greenaway_1884,0.5,
-61,your friendship means so much to me,iastate,1.0,caring|joy|love
-61,faith,iastate,1.0,optimism
-61,hope,iastate,1.0,optimism
-61,trust,almanac,1.0,approval|caring
-61,wisdom,almanac,1.0,admiration|curiosity
-61,valor,almanac,1.0,admiration|optimism
-61,inspiration,saf,1.0,admiration|curiosity
-62,fidelity,greenaway_1884,0.5,admiration|love
-62,marriage,greenaway_1884,0.5,love
-62,friendship,dumont_1852,0.5,caring|joy|love
-62,wedded love,iastate,1.0,love
-62,affection,iastate,1.0,caring|love
-63,amiability,greenaway_1884,0.5,admiration|caring
-63,amiableness,dumont_1852,0.5,admiration|caring
-63,grace and elegance,saf,1.0,admiration
-64,amiableness,greenaway_1884,0.5,admiration|caring
-64,sweet love,almanac,1.0,love
-64,amiability,almanac,1.0,admiration|caring
-65,grace and elegance,greenaway_1884,0.5,admiration
-65,grace,almanac,1.0,admiration
-65,elegance,almanac,1.0,admiration
-66,i desire a return of affection,greenaway_1884,0.5,caring|desire|excitement|love
-66,desire,dumont_1852,0.5,desire|excitement|love
-66,love me,iastate,1.0,love
-66,affection returned,iastate,1.0,caring|love
-66,sympathy,iastate,1.0,caring
-66,desire for affection returned,iastate,1.0,caring|love
-67,lightness,greenaway_1884,0.5,excitement|joy
-67,levity,greenaway_1884,0.5,excitement|joy
-67,open heart,almanac,1.0,excitement|joy
-67,fickleness (pink or simple varieties),almanac,1.0,annoyance|disapproval
-67,beautiful spirit,saf,1.0,admiration
-68,fickleness,greenaway_1884,0.5,annoyance|disapproval
-69,haughtiness,greenaway_1884,0.5,pride
-70,distrust,greenaway_1884,0.5,annoyance|disapproval
-70,mistrust,dumont_1852,0.5,annoyance|disapproval
-71,first emotions of love,dumont_1852,0.5,love
-71,old love,iastate,1.0,love
-71,joy of youth,almanac,1.0,admiration|joy
-71,first love,saf,1.0,love
-72,first emotions of love,greenaway_1884,0.5,love
-73,youthful innocence,greenaway_1884,0.5,admiration|approval
-73,youth,dumont_1852,0.5,admiration
-74,majesty,dumont_1852,0.5,admiration
-75,hatred,iastate,1.0,anger
-76,ambition,saf,1.0,pride
-77,purity,greenaway_1884,0.5,admiration|approval
-77,sweetness,greenaway_1884,0.5,admiration|approval
-77,purity and modesty,greenaway_1884,0.5,admiration|approval
-77,virginity,iastate,1.0,admiration|approval
-77,majesty,iastate,1.0,admiration
-77,it's heavenly to be with you,iastate,1.0,admiration
-77,heavenly,almanac,1.0,admiration
-77,celebration,saf,1.0,joy
-78,falsehood,greenaway_1884,0.5,annoyance|disapproval
-78,gaiety,greenaway_1884,0.5,joy
-78,i'm walking on air,iastate,1.0,joy
-78,false and gay,iastate,1.0,annoyance|disapproval|joy
-78,happy,almanac,1.0,joy
-78,gay,almanac,1.0,joy
-78,walking on air,almanac,1.0,joy
-79,return of happiness,greenaway_1884,0.5,joy
-79,sweetness,iastate,1.0,admiration|approval
-79,tears of the virgin mary,iastate,1.0,grief|sadness
-79,return to happiness,iastate,1.0,joy
-79,humility,iastate,1.0,admiration|approval
-79,you've made my life complete,iastate,1.0,love
-79,happiness,clemson,1.0,joy
-79,purity,clemson,1.0,admiration|approval
-79,tears of virgin mary,illinois,1.0,sadness
-80,calming,saf,1.0,relief
-81,love of nature,greenaway_1884,0.5,love
-81,nobility,iastate,1.0,admiration
-81,dignity,saf,1.0,admiration
-82,uneasiness,greenaway_1884,0.5,nervousness
-82,grief,greenaway_1884,0.5,grief|sadness
-82,cruelty,iastate,1.0,anger
-82,jealousy,iastate,1.0,anger|annoyance
-82,desire for riches,saf,1.0,desire|excitement|love|optimism
-83,love,greenaway_1884,0.5,love
-83,hebrew emblem of marriage,iastate,1.0,love
-83,good luck,almanac,1.0,optimism
-83,love in a marriage,almanac,1.0,love
-84,egotism,greenaway_1884,0.5,annoyance|disapproval
-84,self-love,dumont_1852,0.5,annoyance|disapproval
-84,formality,iastate,1.0,
-84,stay as sweet as you are,iastate,1.0,admiration|love
-84,stay sweet,illinois,1.0,
-85,your purity equals your loveliness,greenaway_1884,0.5,admiration|approval
-85,innocence,iastate,1.0,admiration|approval
-85,eternal love,iastate,1.0,love
-85,marriage,iastate,1.0,love
-85,fruitfulness,iastate,1.0,optimism
-85,fertility,saf,1.0,optimism
-86,love,iastate,1.0,love
-86,beauty,iastate,1.0,admiration
-86,refinement,iastate,1.0,admiration
-86,beautiful lady,iastate,1.0,admiration|love
-86,chinese symbol for many children,iastate,1.0,optimism
-86,luxury,clemson,1.0,admiration
-86,strength,clemson,1.0,admiration|optimism
-86,delicate beauty,saf,1.0,admiration
-87,shame,greenaway_1884,0.5,embarrassment
-87,bashfulness,greenaway_1884,0.5,embarrassment
-87,happy life,iastate,1.0,joy
-87,happy marriage,iastate,1.0,joy|love
-87,bashful,almanac,1.0,embarrassment
-87,love,clemson,1.0,love
-87,romance,clemson,1.0,love
-87,prosperity,clemson,1.0,optimism
-87,new beginnings,clemson,1.0,optimism
-87,healing,saf,1.0,caring
-88,consolation,dumont_1852,0.5,caring
-88,sleep,dumont_1852,0.5,
-88,eternal sleep,iastate,1.0,grief|sadness
-88,oblivion,iastate,1.0,
-88,imagination,iastate,1.0,admiration|curiosity
-89,consolation,greenaway_1884,0.5,caring
-89,fantastic extravagance,greenaway_1884,0.5,excitement|joy
-89,pleasure,iastate,1.0,joy
-90,sleep,greenaway_1884,0.5,
-90,my bane,greenaway_1884,0.5,annoyance|disapproval
-90,my antidote,greenaway_1884,0.5,optimism
-90,consolation,iastate,1.0,caring
-91,wealth,iastate,1.0,optimism
-91,success,iastate,1.0,optimism
-92,delicate femininity,saf,1.0,admiration
-93,you are rich in attractions,greenaway_1884,0.5,admiration
-93,you are radiant with charms,greenaway_1884,0.5,admiration|love
-93,ingratitude,greenaway_1884,0.5,annoyance|disapproval
-93,radiant,saf,1.0,admiration
-94,beauty always new,greenaway_1884,0.5,admiration
-94,love,greenaway_1884,0.5,love
-94,simplicity,greenaway_1884,0.5,admiration|approval
-94,gratitude,iastate,1.0,gratitude
-94,beauty,clemson,1.0,admiration
-94,passion,clemson,1.0,desire|excitement|love
-94,emblem of love!,illinois,1.0,love
-95,unconscious beauty,greenaway_1884,0.5,admiration
-96,friendship,almanac,1.0,caring|joy|love
-96,modesty,almanac,1.0,admiration|approval
-96,sympathy,almanac,1.0,caring
-97,bashful shame,greenaway_1884,0.5,embarrassment
-97,mourning,iastate,1.0,grief|sadness
-98,love at first sight,almanac,1.0,love
-99,desire and enthusiasm,almanac,1.0,admiration|desire|excitement|love
-99,fascination,illinois,1.0,admiration|excitement
-100,modesty,illinois,1.0,admiration|approval
-101,perfect happiness,iastate,1.0,joy
-101,please believe me,iastate,1.0,admiration|approval
-101,happiness,almanac,1.0,joy
-101,grace,almanac,1.0,admiration
-101,gentleness,almanac,1.0,admiration|caring
-101,admiration,clemson,1.0,admiration
-101,gratitude,clemson,1.0,gratitude
-101,appreciation,saf,1.0,gratitude
-102,enchantment,illinois,1.0,admiration
-103,love,iastate,1.0,love
-103,i love you,iastate,1.0,love
-103,love and passion,clemson,1.0,desire|excitement|love
-103,passionate love,saf,1.0,love
-104,unity,greenaway_1884,0.5,approval|caring
-104,flower emblem of england,iastate,1.0,
-105,i am worthy of you,greenaway_1884,0.5,admiration|approval
-105,silence,dumont_1852,0.5,
-105,innocence and purity,iastate,1.0,admiration|approval
-105,you're heavenly,iastate,1.0,admiration|love
-105,secrecy and silence,iastate,1.0,
-105,innocence,almanac,1.0,admiration|approval
-105,heavenly,almanac,1.0,admiration
-105,i'm worthy of you,almanac,1.0,admiration|approval
-105,purity,almanac,1.0,admiration|approval
-105,reverence,almanac,1.0,admiration
-105,a new beginning,almanac,1.0,optimism
-105,a fresh start,almanac,1.0,optimism
-105,secrecy,illinois,1.0,
-106,decrease of love,greenaway_1884,0.5,disappointment|sadness
-106,jealously,greenaway_1884,0.5,anger|annoyance
-106,infidelity,dumont_1852,0.5,annoyance|disapproval
-106,jealousy,iastate,1.0,anger|annoyance
-106,try to care,iastate,1.0,disappointment|sadness
-106,friendship,clemson,1.0,caring|joy|love
-106,gladness,clemson,1.0,joy
-106,joy,clemson,1.0,joy
-107,remembrance,greenaway_1884,0.5,caring|love|sadness
-107,your presence revives me,dumont_1852,0.5,optimism
-108,i think of you,almanac,1.0,caring|love|sadness
-109,forever mine,almanac,1.0,love
-110,presumption,greenaway_1884,0.5,annoyance|disapproval
-110,deception,iastate,1.0,annoyance|disapproval
-110,gracious lady,iastate,1.0,admiration
-110,graciousness,almanac,1.0,admiration
-110,presumptuous,saf,1.0,annoyance|disapproval
-111,purity,greenaway_1884,0.5,admiration|approval
-111,hope,saf,1.0,optimism
-112,success,saf,1.0,optimism
-113,happiness in marriage,iastate,1.0,joy|love
-113,desire to travel,iastate,1.0,desire|excitement|love
-113,good luck,saf,1.0,optimism
-114,lasting beauty,greenaway_1884,0.5,admiration
-114,bonds of affection,iastate,1.0,caring|love
-114,promptness,iastate,1.0,
-114,you'll always be beautiful to me,iastate,1.0,admiration|love
-115,adoration,greenaway_1884,0.5,admiration
-115,haughtiness,greenaway_1884,0.5,pride
-115,false riches,dumont_1852,0.5,annoyance|disapproval|optimism
-116,departure,greenaway_1884,0.5,caring|sadness
-116,delicate pleasures,greenaway_1884,0.5,joy
-116,good-bye,iastate,1.0,caring|sadness
-116,blissful pleasure,iastate,1.0,joy
-116,thank you for a lovely time,iastate,1.0,gratitude
-116,blissful pleasures,almanac,1.0,joy
-116,goodbye,almanac,1.0,caring|sadness
-116,shyness,saf,1.0,embarrassment
-116,thank you for lovely time,illinois,1.0,admiration|gratitude
-117,gallantry,greenaway_1884,0.5,admiration
-117,finesse,dumont_1852,0.5,admiration
-118,wealth,iastate,1.0,optimism
-118,pride,iastate,1.0,pride
-119,dangerous pleasures,greenaway_1884,0.5,joy
-119,pleasure,saf,1.0,joy
-120,fame,greenaway_1884,0.5,pride
-120,declaration of love,dumont_1852,0.5,love
-120,perfect lover,iastate,1.0,love
-120,flower emblem of holland,iastate,1.0,
-120,deep and enduring love,clemson,1.0,love
-120,rebirth,clemson,1.0,optimism
-120,good fortune,clemson,1.0,optimism
-121,caring,saf,1.0,caring
-122,royalty,saf,1.0,admiration
-123,declaration of love,greenaway_1884,0.5,love
-123,believe me,iastate,1.0,admiration|approval
-123,passion,almanac,1.0,desire|excitement|love
-124,beautiful eyes,greenaway_1884,0.5,admiration|love
-125,forgiveness,saf,1.0,remorse
-126,hopeless love,greenaway_1884,0.5,disappointment|sadness
-126,there's sunshine in your smile,iastate,1.0,joy
-126,sunshine in your smile,almanac,1.0,joy
-126,hopelessly in love,saf,1.0,disappointment|sadness
-127,modesty,dumont_1852,0.5,admiration|approval
-127,watchfulness,almanac,1.0,admiration|love
-127,faithfulness,almanac,1.0,admiration|love
-127,remembrance,clemson,1.0,caring|love|sadness
-127,everlasting love,clemson,1.0,love
-127,modesty & humility,illinois,1.0,admiration|approval
-128,faithfulness,greenaway_1884,0.5,admiration|love
-128,watchfulness,iastate,1.0,admiration|love
-128,i'll always be there,iastate,1.0,caring
-129,innocence,dumont_1852,0.5,admiration|approval
-129,candour,dumont_1852,0.5,admiration
-130,rural happiness,greenaway_1884,0.5,joy
-131,war,greenaway_1884,0.5,anger
-131,everlasting love,almanac,1.0,love
-131,good health,saf,1.0,optimism
-132,thoughts of absent friends,greenaway_1884,0.5,caring|love|sadness
-132,lasting affection,almanac,1.0,caring|love
-132,thoughts of friends,saf,1.0,admiration|caring|curiosity|joy|love
-133,lasting affection provider,iastate,1.0,caring|love
-134,thinking (or in memory) or an absent friend,iastate,1.0,caring|love|sadness
-135,constancy,iastate,1.0,admiration|love
-136,goodness,iastate,1.0,admiration
+43,innocence,bfa,1.0,admiration|approval
+44,proud,saf,1.0,pride
+45,give me a break,iastate,1.0,
+45,i'm really sincere,iastate,1.0,admiration|approval
+45,flower of the gladiators,iastate,1.0,
+45,integrity,almanac,1.0,admiration|optimism
+45,strength,almanac,1.0,admiration|optimism
+45,victory,almanac,1.0,pride
+45,strength of character,saf,1.0,admiration|optimism
+45,ready armed,turner_1884,1.0,
+45,honor,missouri,1.0,pride
+46,encouragement,almanac,1.0,optimism
+46,good fortune,almanac,1.0,optimism
+47,solitude,saf,1.0,sadness
+48,admiration,iastate,1.0,admiration
+48,solitude,iastate,1.0,sadness
+49,protection,iastate,1.0,caring
+49,wishes will come true,iastate,1.0,optimism
+50,devotion,greenaway_1884,0.5,admiration|love
+50,faithfulness,greenaway_1884,0.5,admiration|love
+50,eternal love,almanac,1.0,love
+51,scandal,greenaway_1884,0.5,annoyance|disapproval
+51,calumny,greenaway_1884,0.5,annoyance|disapproval
+51,tranquilize my anxiety,iastate,1.0,nervousness
+51,anxiety,iastate,1.0,nervousness
+52,generous and devoted affection,greenaway_1884,0.5,admiration|caring|love
+52,bonds of love,almanac,1.0,love
+52,bond of love,hooper_1845,1.0,love
+53,the colour of my fate,greenaway_1884,0.5,
+54,sport,greenaway_1884,0.5,amusement
+54,game,greenaway_1884,0.5,amusement
+54,play,greenaway_1884,0.5,amusement
+54,games and sports,iastate,1.0,amusement
+54,rashness,iastate,1.0,nervousness
+54,sincerity,clemson,1.0,admiration|approval
+54,joy,clemson,1.0,joy
+54,play or games,hooper_1845,1.0,amusement
+55,constancy,iastate,1.0,admiration|love
+55,consistency and sincerity,clemson,1.0,admiration|approval|love
+55,consistency,rhs,1.0,admiration|love
+56,playful joy,clemson,1.0,amusement|joy
+57,i am sorry,iastate,1.0,remorse
+57,please forgive me,iastate,1.0,remorse
+57,sorrow,iastate,1.0,sadness
+57,deep sorrow or forgiveness,clemson,1.0,remorse|sadness
+58,play,iastate,1.0,amusement
+59,unobtrusive loveliness,greenaway_1884,0.5,admiration
+59,loveliness,iastate,1.0,admiration
+59,i'll pray for you,iastate,1.0,caring
+59,prayers for someone,almanac,1.0,caring
+59,purity and loveliness,clemson,1.0,admiration|approval
+60,jealousy,iastate,1.0,anger|annoyance
+61,a boaster,greenaway_1884,0.5,annoyance|disapproval
+61,heartlessness,greenaway_1884,0.5,disapproval|disgust
+61,thank you for understanding,iastate,1.0,caring|gratitude
+61,frigidity,iastate,1.0,disapproval|disgust
+61,gratitude for being understood,almanac,1.0,caring|gratitude
+61,frigidity and heartlessness,almanac,1.0,disapproval|disgust
+61,perseverance,saf,1.0,admiration|optimism
+61,vanity,missouri,1.0,annoyance|disapproval
+62,message,greenaway_1884,0.5,
+62,your friendship means so much to me,iastate,1.0,caring|joy|love
+62,faith,iastate,1.0,optimism
+62,hope,iastate,1.0,optimism
+62,trust,almanac,1.0,approval|caring
+62,wisdom,almanac,1.0,admiration|curiosity
+62,valor,almanac,1.0,admiration|optimism
+62,inspiration,saf,1.0,admiration|curiosity
+62,a messenger,turner_1884,1.0,
+62,good news,missouri,1.0,optimism
+63,flame of love,hooper_1845,1.0,love
+64,fidelity,greenaway_1884,0.5,admiration|love
+64,marriage,greenaway_1884,0.5,love
+64,friendship,dumont_1852,0.5,caring|joy|love
+64,wedded love,iastate,1.0,love
+64,affection,iastate,1.0,caring|love
+64,lasting friendship,turner_1884,1.0,caring|joy|love
+65,amiability,greenaway_1884,0.5,admiration|caring
+65,amiableness,dumont_1852,0.5,admiration|caring
+65,grace and elegance,saf,1.0,admiration
+66,amiableness,greenaway_1884,0.5,admiration|caring
+66,sweet love,almanac,1.0,love
+66,amiability,almanac,1.0,admiration|caring
+67,grace and elegance,greenaway_1884,0.5,admiration
+67,grace,almanac,1.0,admiration
+67,elegance,almanac,1.0,admiration
+68,i desire a return of affection,greenaway_1884,0.5,caring|desire|excitement|love
+68,desire,dumont_1852,0.5,desire|excitement|love
+68,love me,iastate,1.0,love
+68,affection returned,iastate,1.0,caring|love
+68,sympathy,iastate,1.0,caring
+68,desire for affection returned,iastate,1.0,caring|love
+69,lightness,greenaway_1884,0.5,excitement|joy
+69,levity,greenaway_1884,0.5,excitement|joy
+69,open heart,almanac,1.0,excitement|joy
+69,fickleness (pink or simple varieties),almanac,1.0,annoyance|disapproval
+69,beautiful spirit,saf,1.0,admiration
+70,fickleness,greenaway_1884,0.5,annoyance|disapproval
+71,haughtiness,greenaway_1884,0.5,pride
+72,distrust,greenaway_1884,0.5,annoyance|disapproval
+72,mistrust,dumont_1852,0.5,annoyance|disapproval
+72,assiduity,hooper_1845,1.0,
+72,confession,turner_1884,1.0,
+72,devotion,rhs,1.0,admiration|love
+73,first emotions of love,dumont_1852,0.5,love
+73,old love,iastate,1.0,love
+73,joy of youth,almanac,1.0,admiration|joy
+73,first love,saf,1.0,love
+73,forsaken,hooper_1845,1.0,sadness
+73,awakening love,turner_1884,1.0,love
+74,first emotions of love,greenaway_1884,0.5,love
+75,youthful innocence,greenaway_1884,0.5,admiration|approval
+75,youth,dumont_1852,0.5,admiration
+76,majesty,dumont_1852,0.5,admiration
+76,purity,turner_1884,1.0,admiration|approval
+76,pure and modest,rhs,1.0,admiration|approval
+77,hatred,iastate,1.0,anger
+78,ambition,saf,1.0,pride
+79,purity,greenaway_1884,0.5,admiration|approval
+79,sweetness,greenaway_1884,0.5,admiration|approval
+79,purity and modesty,greenaway_1884,0.5,admiration|approval
+79,virginity,iastate,1.0,admiration|approval
+79,majesty,iastate,1.0,admiration
+79,it's heavenly to be with you,iastate,1.0,admiration
+79,heavenly,almanac,1.0,admiration
+79,celebration,saf,1.0,joy
+80,falsehood,greenaway_1884,0.5,annoyance|disapproval
+80,gaiety,greenaway_1884,0.5,joy
+80,i'm walking on air,iastate,1.0,joy
+80,false and gay,iastate,1.0,annoyance|disapproval|joy
+80,happy,almanac,1.0,joy
+80,gay,almanac,1.0,joy
+80,walking on air,almanac,1.0,joy
+81,return of happiness,greenaway_1884,0.5,joy
+81,sweetness,iastate,1.0,admiration|approval
+81,tears of the virgin mary,iastate,1.0,grief|sadness
+81,return to happiness,iastate,1.0,joy
+81,humility,iastate,1.0,admiration|approval
+81,you've made my life complete,iastate,1.0,love
+81,happiness,clemson,1.0,joy
+81,purity,clemson,1.0,admiration|approval
+81,tears of virgin mary,illinois,1.0,sadness
+82,calming,saf,1.0,relief
+82,appreciation,missouri,1.0,gratitude
+83,love of nature,greenaway_1884,0.5,love
+83,nobility,iastate,1.0,admiration
+83,dignity,saf,1.0,admiration
+84,uneasiness,greenaway_1884,0.5,nervousness
+84,grief,greenaway_1884,0.5,grief|sadness
+84,cruelty,iastate,1.0,anger
+84,jealousy,iastate,1.0,anger|annoyance
+84,desire for riches,saf,1.0,desire|excitement|love|optimism
+85,love,greenaway_1884,0.5,love
+85,hebrew emblem of marriage,iastate,1.0,love
+85,good luck,almanac,1.0,optimism
+85,love in a marriage,almanac,1.0,love
+86,egotism,greenaway_1884,0.5,annoyance|disapproval
+86,self-love,dumont_1852,0.5,annoyance|disapproval
+86,formality,iastate,1.0,
+86,stay as sweet as you are,iastate,1.0,admiration|love
+86,stay sweet,illinois,1.0,
+86,self-esteem,rhs,1.0,admiration
+86,female ambition,rhs,1.0,pride
+87,your purity equals your loveliness,greenaway_1884,0.5,admiration|approval
+87,innocence,iastate,1.0,admiration|approval
+87,eternal love,iastate,1.0,love
+87,marriage,iastate,1.0,love
+87,fruitfulness,iastate,1.0,optimism
+87,fertility,saf,1.0,optimism
+87,bridal festivities,rhs,1.0,joy|love
+88,love,iastate,1.0,love
+88,beauty,iastate,1.0,admiration
+88,refinement,iastate,1.0,admiration
+88,beautiful lady,iastate,1.0,admiration|love
+88,chinese symbol for many children,iastate,1.0,optimism
+88,luxury,clemson,1.0,admiration
+88,strength,clemson,1.0,admiration|optimism
+88,delicate beauty,saf,1.0,admiration
+88,longevity,rhs,1.0,optimism
+88,elegance,rhs,1.0,admiration
+89,gentleness,missouri,1.0,admiration|caring
+90,shame,greenaway_1884,0.5,embarrassment
+90,bashfulness,greenaway_1884,0.5,embarrassment
+90,happy life,iastate,1.0,joy
+90,happy marriage,iastate,1.0,joy|love
+90,bashful,almanac,1.0,embarrassment
+90,love,clemson,1.0,love
+90,romance,clemson,1.0,love
+90,prosperity,clemson,1.0,optimism
+90,new beginnings,clemson,1.0,optimism
+90,healing,saf,1.0,caring
+90,bashful shame,hooper_1845,1.0,embarrassment
+90,honor,missouri,1.0,pride
+91,consolation,dumont_1852,0.5,caring
+91,sleep,dumont_1852,0.5,
+91,eternal sleep,iastate,1.0,grief|sadness
+91,oblivion,iastate,1.0,
+91,imagination,iastate,1.0,admiration|curiosity
+91,consolation to the sick,hooper_1845,1.0,caring
+92,consolation,greenaway_1884,0.5,caring
+92,fantastic extravagance,greenaway_1884,0.5,excitement|joy
+92,pleasure,iastate,1.0,joy
+93,sleep,greenaway_1884,0.5,
+93,my bane,greenaway_1884,0.5,annoyance|disapproval
+93,my antidote,greenaway_1884,0.5,optimism
+93,consolation,iastate,1.0,caring
+93,sleep of the heart,hooper_1845,1.0,
+94,wealth,iastate,1.0,optimism
+94,success,iastate,1.0,optimism
+95,delicate femininity,saf,1.0,admiration
+96,you are rich in attractions,greenaway_1884,0.5,admiration
+96,you are radiant with charms,greenaway_1884,0.5,admiration|love
+96,ingratitude,greenaway_1884,0.5,annoyance|disapproval
+96,radiant,saf,1.0,admiration
+96,radiant with charms,ward_lock_1877,1.0,admiration
+97,beauty always new,greenaway_1884,0.5,admiration
+97,love,greenaway_1884,0.5,love
+97,simplicity,greenaway_1884,0.5,admiration|approval
+97,gratitude,iastate,1.0,gratitude
+97,beauty,clemson,1.0,admiration
+97,passion,clemson,1.0,desire|excitement|love
+97,emblem of love!,illinois,1.0,love
+97,genteel,hooper_1845,1.0,admiration
+97,pretty,hooper_1845,1.0,admiration
+97,good fortune,bfa,1.0,optimism
+98,unconscious beauty,greenaway_1884,0.5,admiration
+99,friendship,almanac,1.0,caring|joy|love
+99,modesty,almanac,1.0,admiration|approval
+99,sympathy,almanac,1.0,caring
+100,bashful shame,greenaway_1884,0.5,embarrassment
+100,mourning,iastate,1.0,grief|sadness
+101,love at first sight,almanac,1.0,love
+102,desire and enthusiasm,almanac,1.0,admiration|desire|excitement|love
+102,fascination,illinois,1.0,admiration|excitement
+103,modesty,illinois,1.0,admiration|approval
+104,perfect happiness,iastate,1.0,joy
+104,please believe me,iastate,1.0,admiration|approval
+104,happiness,almanac,1.0,joy
+104,grace,almanac,1.0,admiration
+104,gentleness,almanac,1.0,admiration|caring
+104,admiration,clemson,1.0,admiration
+104,gratitude,clemson,1.0,gratitude
+104,appreciation,saf,1.0,gratitude
+105,enchantment,illinois,1.0,admiration
+106,love,iastate,1.0,love
+106,i love you,iastate,1.0,love
+106,love and passion,clemson,1.0,desire|excitement|love
+106,passionate love,saf,1.0,love
+106,romantic love,missouri,1.0,love
+106,eternal love,bfa,1.0,love
+107,unity,greenaway_1884,0.5,approval|caring
+107,flower emblem of england,iastate,1.0,
+108,i am worthy of you,greenaway_1884,0.5,admiration|approval
+108,silence,dumont_1852,0.5,
+108,innocence and purity,iastate,1.0,admiration|approval
+108,you're heavenly,iastate,1.0,admiration|love
+108,secrecy and silence,iastate,1.0,
+108,innocence,almanac,1.0,admiration|approval
+108,heavenly,almanac,1.0,admiration
+108,i'm worthy of you,almanac,1.0,admiration|approval
+108,purity,almanac,1.0,admiration|approval
+108,reverence,almanac,1.0,admiration
+108,a new beginning,almanac,1.0,optimism
+108,a fresh start,almanac,1.0,optimism
+108,secrecy,illinois,1.0,
+108,truth,bfa,1.0,admiration|approval
+109,decrease of love,greenaway_1884,0.5,disappointment|sadness
+109,jealously,greenaway_1884,0.5,anger|annoyance
+109,infidelity,dumont_1852,0.5,annoyance|disapproval
+109,jealousy,iastate,1.0,anger|annoyance
+109,try to care,iastate,1.0,disappointment|sadness
+109,friendship,clemson,1.0,caring|joy|love
+109,gladness,clemson,1.0,joy
+109,joy,clemson,1.0,joy
+110,remembrance,greenaway_1884,0.5,caring|love|sadness
+110,your presence revives me,dumont_1852,0.5,optimism
+110,fidelity,hooper_1845,1.0,admiration|love
+111,energy,turner_1884,1.0,admiration|excitement
+112,i think of you,almanac,1.0,caring|love|sadness
+113,forever mine,almanac,1.0,love
+114,presumption,greenaway_1884,0.5,annoyance|disapproval
+114,deception,iastate,1.0,annoyance|disapproval
+114,gracious lady,iastate,1.0,admiration
+114,graciousness,almanac,1.0,admiration
+114,presumptuous,saf,1.0,annoyance|disapproval
+115,purity,greenaway_1884,0.5,admiration|approval
+115,hope,saf,1.0,optimism
+115,the light of our path,hooper_1845,1.0,optimism
+115,reconciliation,turner_1884,1.0,caring|optimism|relief
+116,success,saf,1.0,optimism
+116,remembrance,missouri,1.0,caring|love|sadness
+117,happiness in marriage,iastate,1.0,joy|love
+117,desire to travel,iastate,1.0,desire|excitement|love
+117,good luck,saf,1.0,optimism
+118,lasting beauty,greenaway_1884,0.5,admiration
+118,bonds of affection,iastate,1.0,caring|love
+118,promptness,iastate,1.0,
+118,you'll always be beautiful to me,iastate,1.0,admiration|love
+119,adoration,greenaway_1884,0.5,admiration
+119,haughtiness,greenaway_1884,0.5,pride
+119,false riches,dumont_1852,0.5,annoyance|disapproval|optimism
+119,lofty thoughts,turner_1884,1.0,admiration|curiosity
+119,pure thoughts,rhs,1.0,admiration|approval|curiosity
+119,dedication,rhs,1.0,admiration|love
+120,departure,greenaway_1884,0.5,caring|sadness
+120,delicate pleasures,greenaway_1884,0.5,joy
+120,good-bye,iastate,1.0,caring|sadness
+120,blissful pleasure,iastate,1.0,joy
+120,thank you for a lovely time,iastate,1.0,gratitude
+120,blissful pleasures,almanac,1.0,joy
+120,goodbye,almanac,1.0,caring|sadness
+120,shyness,saf,1.0,embarrassment
+120,thank you for lovely time,illinois,1.0,admiration|gratitude
+120,tenderness,missouri,1.0,caring|love
+121,gallantry,greenaway_1884,0.5,admiration
+121,finesse,dumont_1852,0.5,admiration
+121,craftiness,hooper_1845,1.0,annoyance|disapproval
+121,stratagem,turner_1884,1.0,annoyance|disapproval
+122,wealth,iastate,1.0,optimism
+122,pride,iastate,1.0,pride
+123,dangerous pleasures,greenaway_1884,0.5,joy
+123,pleasure,saf,1.0,joy
+123,voluptuousness,turner_1884,1.0,desire
+124,fame,greenaway_1884,0.5,pride
+124,declaration of love,dumont_1852,0.5,love
+124,perfect lover,iastate,1.0,love
+124,flower emblem of holland,iastate,1.0,
+124,deep and enduring love,clemson,1.0,love
+124,rebirth,clemson,1.0,optimism
+124,good fortune,clemson,1.0,optimism
+125,caring,saf,1.0,caring
+126,royalty,saf,1.0,admiration
+127,declaration of love,greenaway_1884,0.5,love
+127,believe me,iastate,1.0,admiration|approval
+127,passion,almanac,1.0,desire|excitement|love
+128,beautiful eyes,greenaway_1884,0.5,admiration|love
+129,forgiveness,saf,1.0,remorse
+130,hopeless love,greenaway_1884,0.5,disappointment|sadness
+130,there's sunshine in your smile,iastate,1.0,joy
+130,sunshine in your smile,almanac,1.0,joy
+130,hopelessly in love,saf,1.0,disappointment|sadness
+130,sunshine,missouri,1.0,joy
+130,hope,missouri,1.0,optimism
+131,modesty,dumont_1852,0.5,admiration|approval
+131,watchfulness,almanac,1.0,admiration|love
+131,faithfulness,almanac,1.0,admiration|love
+131,remembrance,clemson,1.0,caring|love|sadness
+131,everlasting love,clemson,1.0,love
+131,modesty & humility,illinois,1.0,admiration|approval
+132,faithfulness,greenaway_1884,0.5,admiration|love
+132,watchfulness,iastate,1.0,admiration|love
+132,i'll always be there,iastate,1.0,caring
+133,innocence,dumont_1852,0.5,admiration|approval
+133,candour,dumont_1852,0.5,admiration
+133,purity of sentiment,hooper_1845,1.0,admiration|approval
+134,rural happiness,greenaway_1884,0.5,joy
+135,war,greenaway_1884,0.5,anger
+135,everlasting love,almanac,1.0,love
+135,good health,saf,1.0,optimism
+136,thoughts of absent friends,greenaway_1884,0.5,caring|love|sadness
+136,lasting affection,almanac,1.0,caring|love
+136,thoughts of friends,saf,1.0,admiration|caring|curiosity|joy|love
+136,absence,hooper_1845,1.0,sadness
+136,thoughts in absence,turner_1884,1.0,admiration|curiosity|sadness
+136,thinking of you,missouri,1.0,caring
+137,lasting affection provider,iastate,1.0,caring|love
+138,thinking (or in memory) or an absent friend,iastate,1.0,caring|love|sadness
+139,constancy,iastate,1.0,admiration|love
+140,goodness,iastate,1.0,admiration

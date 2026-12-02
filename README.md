@@ -21,7 +21,7 @@ Intent: Express gratitude and admiration for thank you
   1 x Coral Rose: documented as 'friendship', 'modesty', 'sympathy' (Old Farmer's Almanac).
 Why this bouquet: The bouquet aims to express gratitude (27%), admiration (21%), caring (19%), joy (12%).
   The chosen stems deliver gratitude (27%), admiration (22%), caring (19%), love (14%).
-  Also ranked high but left out: Camellia, Stock, White Lily.
+  Also ranked high but left out: Camellia, Stock, Daisy.
 Emotional alignment: 0.89 | demonstration price: CAD 33.50
 ```
 
@@ -52,12 +52,13 @@ Bouquets on 44 author-written scenarios (automatic proxy metrics, no human ratin
 
 | Method | Alignment (NLP vectors) | Occasion fit | Inappropriate stems | All constraints met |
 |---|---|---|---|---|
-| Random | 0.183 | 0.239 | 15.3% | 48% |
-| Rule-based (occasion tags) | 0.243 | 0.909 | 8.5% | 89% |
-| Hybrid ranking, even split | 0.292 | 0.858 | 1.1% | 59% |
-| Hybrid + CP-SAT (deployed) | 0.284 | 0.820 | 1.5% | 100% |
+| Random | 0.182 | 0.256 | 10.8% | 48% |
+| Rule-based (occasion tags) | 0.224 | 0.909 | 1.1% | 64% |
+| Emotion-only ranking, even split | 0.300 | 0.653 | 0.0% | 64% |
+| Hybrid ranking, even split | 0.289 | 0.841 | 0.6% | 61% |
+| Hybrid + CP-SAT (deployed) | 0.268 | 0.845 | 0.2% | 100% |
 
-Hybrid + CP-SAT beats random (p < 0.001) and rule-based (p = 0.002) alignment. The optimizer includes an occasion term tuned on 22 separate development scenarios; the term raised occasion fit from 0.72 to 0.82 (bereavement from 0.58 to 1.00) for 0.02 less alignment. See notebook 09.
+Hybrid + CP-SAT beats random and rule-based alignment (p < 0.001) and is the only method meeting every constraint. Emotion-only ranking matches emotions more closely (p = 0.011) but ignores occasion and constraints. The optimizer's occasion term, tuned on 22 separate development scenarios, raises bereavement occasion fit from 0.58 to 1.00 at a small cost in emotional match. See notebook 09.
 
 API latency (44 requests per endpoint, `POST /v1/bouquets/generate`): mean 44 ms and P95 76 ms on GPU, mean 60 ms and P95 89 ms on CPU. Startup 4 s. Process memory 1.2 GB.
 
@@ -97,14 +98,18 @@ Full write-up with equations, design choices, alternatives and limitations: [`do
 | Dumont, *The Language of Flowers* (1852), [Gutenberg #71779](https://www.gutenberg.org/ebooks/71779) | Victorian meanings | public domain |
 | [Iowa State Extension](https://yardandgarden.extension.iastate.edu/how-to/flowers-and-their-meanings-language-flowers), [Illinois Extension](https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers), [Clemson HGIC](https://hgic.clemson.edu/the-secret-language-of-flowers-for-valentines-day/) | modern meanings with colors | copyrighted pages, short facts cited, HTML not redistributed |
 | [Society of American Florists](https://safnow.org/aboutflowers/meanings-of-flowers/), [Old Farmer's Almanac](https://www.almanac.com/flower-meanings-language-flowers) | modern meanings with colors | same as above |
+| Hooper (1845), Ward, Lock and Tyler (1877), Turner (1884) on the Internet Archive ([`ladysbookflower00hoop`](https://archive.org/details/ladysbookflower00hoop), [`languageflowers00f`](https://archive.org/details/languageflowers00f), [`cu31924000576425`](https://archive.org/details/cu31924000576425)) | Victorian meanings, more colors | public domain, OCR repaired via `ocr_corrections.csv` |
+| [University of Missouri IPM](https://ipm.missouri.edu/meg/2023/2/floriography-DT), [Royal Horticultural Society](https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers) | modern florist flowers (alstroemeria, lisianthus, freesia, statice) | copyrighted pages, short facts cited |
+| [British Florist Association](https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/) | 9 entries, the only source for gerbera | copyrighted, cites no sources, flagged as lower reliability |
 | [Bouquet caption sample](https://huggingface.co/datasets/username13579/flower-bouquet-caption-dataset-sample) | bouquet size sanity check | Hugging Face dataset |
 
 Every web source allowed scraping in its `robots.txt` at collection time. The script stores raw HTML under `data/raw/web/` (ignored by git) and parsed records in `data/raw/flower_meanings_raw.csv`.
 
 Hand-written project files, all labeled as such:
 
-- `data/raw/manual/bouquet_catalog.csv`: 72 bouquet flowers with aliases, scientific names, roles and **demonstration prices** (no real price data was available).
+- `data/raw/manual/bouquet_catalog.csv`: 73 bouquet flowers with aliases, scientific names, roles and **demonstration prices** (no real price data was available).
 - `data/raw/manual/symbolism_rules.json`: meaning-to-emotion and meaning-to-occasion rules.
+- `data/raw/manual/ocr_corrections.csv`: 15 OCR or typo repairs in the scanned books and web pages, each with its evidence.
 - `data/raw/manual/evaluation_scenarios.csv`: 44 synthetic test messages.
 - `data/raw/manual/dev_scenarios.csv`: 22 separate synthetic messages, used only to tune the optimizer's occasion weight.
 - `data/raw/manual/flower_validation.csv`, `difficult_cases.csv`, `emotion_descriptions.json`.
@@ -221,7 +226,7 @@ Privacy: the API does not log or store request text. Uvicorn access logs contain
 
 ## Limitations
 
-- 136 flower and color combinations, below the target of 200: no further reliable structured source was found, and no rows were invented.
+- 140 flower and color combinations from 13 sources, below the target of 200 after two rounds of source search. No rows were invented. Gerbera rests on one uncited trade-association page; waxflower, eucalyptus and protea have no reliable source.
 - Flower meanings come from Victorian English and modern North American sources. Other cultures read flowers differently (white flowers signal mourning in parts of East Asia).
 - Flower emotion vectors come from hand-written rules, checked on 32 flowers by the same author who wrote the rules. No florist validated them.
 - Prices and stock are demonstration values.

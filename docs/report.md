@@ -45,26 +45,34 @@ Duplicates: 184 repeated texts inside train, and 32 exact texts shared between t
 
 ### 3.2 Flower symbolism
 
-No structured public dataset of flower symbolism was found. We parsed seven sources:
+No structured public dataset of flower symbolism with an independent source was found (a Hugging Face and a Kaggle dataset both copy the Old Farmer's Almanac). We parsed thirteen sources in two rounds:
 
-| Source | Era | Records |
-|---|---|---|
-| Greenaway, Language of Flowers (1884) | Victorian | 713 |
-| Dumont, The Language of Flowers (1852) | Victorian | 241 |
-| Old Farmer's Almanac chart | Modern (mostly Victorian meanings) | 141 |
-| Iowa State University Extension | Modern | 118 |
-| Society of American Florists | Modern | 80 |
-| University of Illinois Extension (2014) | Modern | 46 |
-| Clemson University HGIC | Modern | 44 |
+| Source | Era | Records | Matched to bouquet flowers |
+|---|---|---|---|
+| Greenaway, Language of Flowers (1884), Gutenberg | Victorian | 713 | 92 |
+| Ward, Lock and Tyler, The Language of Flowers (1877), Internet Archive | Victorian | 519 | 66 |
+| Hooper, The Lady's Book of Flowers and Poetry (1845), Internet Archive | Victorian | 423 | 41 |
+| Turner, Cyclopedia of Practical Floriculture (1884), Internet Archive | Victorian (American) | 324 | 44 |
+| Dumont, The Language of Flowers (1852), Gutenberg | Victorian | 241 | 46 |
+| Old Farmer's Almanac chart | Modern (mostly Victorian meanings) | 141 | 81 |
+| Iowa State University Extension | Modern | 118 | 75 |
+| Society of American Florists | Modern | 80 | 68 |
+| University of Illinois Extension (2014) | Modern | 46 | 45 |
+| Clemson University HGIC | Modern | 44 | 44 |
+| Royal Horticultural Society | Modern | 41 | 33 |
+| University of Missouri IPM (2023) | Modern | 39 | 30 |
+| British Florist Association (no sources cited) | Modern | 9 | 9 |
+
+The three Internet Archive books are OCR scans. `data/raw/manual/ocr_corrections.csv` lists 15 repaired or dropped entries, each with evidence (usually the same entry spelled correctly in Greenaway). A check for words absent from every other source found no further damage among matched entries. Wikipedia's "List of plants with symbolism" was not used: its well-sourced rows cite the same 19th century books, and its CC BY-SA license would extend to derived data.
 
 Processing:
 
 1. Normalize names (case, plurals, curly quotes, non-breaking spaces).
 2. Extract and standardize colors (for example "deep, dark crimson" becomes Dark Red, "striped" becomes Variegated).
-3. Match each name to a hand-curated catalog of 72 bouquet flowers (`data/raw/manual/bouquet_catalog.csv`). Trees, herbs, potted plants, toxic plants and rare varieties stay in the raw table but are excluded from recommendation.
+3. Match each name to a hand-curated catalog of 73 bouquet flowers (`data/raw/manual/bouquet_catalog.csv`). Trees, herbs, potted plants, toxic plants and rare varieties stay in the raw table but are excluded from recommendation.
 4. Group by flower and color, keep every meaning phrase with its source, and flag conflicts where positive and negative readings coexist.
 
-Result: 136 flower and color combinations (65 with a specific color, 71 with a general species meaning). The target was 200. We did not invent rows to reach the target.
+Result: 140 flower and color combinations (67 with a specific color, 73 with a general species meaning). The target was 200. The second round of sources mostly deepened existing combinations: old books repeat the same flowers, and modern references give few colors. We did not invent rows to reach the target. Waxflower, eucalyptus and protea have no reliable source, so the catalog leaves them out.
 
 Occasion tags are derived from the meanings by keyword rules. The sources do not list occasions, so the tags are a convenience, not a sourced fact.
 
@@ -148,29 +156,29 @@ Observations:
 
 ### 9.2 Flower representations
 
-Manual validation on 32 combinations (top-1 hit / recall@3): rules 0.938 / 0.911, average of rules and Codex 0.906 / 0.896, embeddings 0.844 / 0.729, Codex 0.781 / 0.760, classifier on phrases 0.688 / 0.656.
+Manual validation on 32 combinations (top-1 hit / recall@3): rules 0.969 / 0.891, average of rules and Codex 0.938 / 0.885, Codex 0.812 / 0.760, embeddings 0.812 / 0.719, classifier on phrases 0.719 / 0.656.
 
-Rules and Codex agree on the top label of 62.5% of phrases (Cohen's kappa 0.588, moderate agreement). Codex labels 24.9% of phrases neutral, the rules 6.7%. Most disagreements are judgment calls ("friendship": caring for the rules, love for Codex). The classifier labels about half the meaning phrases `neutral` because bare nouns ("innocence", "wealth") rarely carry emotion in Reddit comments. Rules are deployed. The author wrote both the rules and the annotations, which favors the rules; the rule and Codex average scores close behind and depends less on one person's judgment.
+Rules and Codex agree on the top label of 60.2% of the 417 unique phrases (Cohen's kappa 0.563, moderate agreement). Codex labels 27.6% of phrases neutral, the rules 7.0%. Most disagreements are judgment calls ("friendship": caring for the rules, love for Codex). The classifier labels about half the meaning phrases `neutral` because bare nouns ("innocence", "wealth") rarely carry emotion in Reddit comments. Rules are deployed. The author wrote both the rules and the annotations, which favors the rules; the rule and Codex average scores close behind and depends less on one person's judgment.
 
 ### 9.3 Optimization
 
-On the 44 scenarios (12 stems, CAD 50 demonstration budget), CP-SAT reaches an objective lower or equal to greedy in 98% of scenarios (strictly lower in 75%), with mean alignment 0.774 against 0.755. Both always satisfy every constraint. CP-SAT takes a median 14 ms, greedy 1.4 ms. On synthetic problems with 40 candidates and up to 48 stems, CP-SAT stays below 150 ms median.
+On the 44 scenarios (12 stems, CAD 50 demonstration budget), CP-SAT reaches an objective lower or equal to greedy in 100% of scenarios (strictly lower in 73%), with mean alignment 0.776 against 0.764. Both always satisfy every constraint. CP-SAT takes a median 15 ms, greedy 1.4 ms. On synthetic problems with 40 candidates and up to 48 stems, CP-SAT stays below 150 ms median.
 
 ### 9.4 Bouquets
 
 | Method | Align. (rule) | Align. (NLP) | Occasion fit | Inappropriate | Constraints met | Distinct flowers |
 |---|---|---|---|---|---|---|
-| random | 0.266 | 0.183 | 0.239 | 0.153 | 0.477 | 4.0 |
-| rule_based | 0.333 | 0.243 | 0.909 | 0.085 | 0.886 | 4.0 |
-| emotion | 0.482 | 0.298 | 0.636 | 0.000 | 0.614 | 4.0 |
-| semantic | 0.419 | 0.252 | 0.574 | 0.034 | 0.477 | 4.0 |
-| hybrid | 0.471 | 0.292 | 0.858 | 0.011 | 0.591 | 4.0 |
-| hybrid_greedy | 0.513 | 0.275 | 0.860 | 0.008 | 1.000 | 4.6 |
-| hybrid_cpsat | 0.525 | 0.284 | 0.820 | 0.015 | 1.000 | 4.5 |
+| random | 0.271 | 0.182 | 0.256 | 0.108 | 0.477 | 4.0 |
+| rule_based | 0.324 | 0.224 | 0.909 | 0.011 | 0.636 | 4.0 |
+| emotion | 0.485 | 0.300 | 0.653 | 0.000 | 0.636 | 4.0 |
+| semantic | 0.403 | 0.256 | 0.551 | 0.028 | 0.545 | 4.0 |
+| hybrid | 0.490 | 0.289 | 0.841 | 0.006 | 0.614 | 4.0 |
+| hybrid_greedy | 0.517 | 0.258 | 0.860 | 0.002 | 1.000 | 4.7 |
+| hybrid_cpsat | 0.519 | 0.268 | 0.845 | 0.002 | 1.000 | 4.7 |
 
-Before the occasion term ($\mu = 0$), `hybrid_cpsat` scored 0.530 / 0.306 alignment, 0.722 occasion fit (bereavement 0.58) and 0.9% inappropriate stems. With $\mu = 1.2$, bereavement occasion fit reaches 1.00.
+Ablation of the occasion term on the test scenarios (reporting only, $\mu$ was chosen on the development set): from $\mu = 0$ to $\mu = 1.2$, occasion fit rises from 0.735 to 0.845 (bereavement 0.58 to 1.00), inappropriate stems fall from 0.6% to 0.2%, and NLP alignment falls from 0.295 to 0.269.
 
-Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (37 of 44, p < 0.001), rule_based (32 of 44, p = 0.002) and semantic (29 of 44, p = 0.03). Differences against emotion-only ranking (p = 0.43) and hybrid with even split (p = 0.52) are small, slightly negative and not significant.
+Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (34 of 44, p < 0.001) and rule_based (33 of 44, p < 0.001). Emotion-only ranking beats hybrid_cpsat (27 of 44, p = 0.011). Differences against the hybrid with even split (p = 0.10) and semantic ranking (p = 0.40) are not significant.
 
 ### 9.5 Serving
 
@@ -187,14 +195,14 @@ Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (37 of 44, p <
 
 ## 10. Discussion
 
-- The ranking does most of the emotional work. Optimization adds guarantees (size, budget, color, diversity, focal and filler rules) and a small, non-significant alignment gain.
-- Without an occasion term, the optimizer lowered occasion fit (0.858 to 0.722, bereavement 1.00 to 0.58), because its objective rewarded emotion match only. Adding $\mu\,o_i$, tuned on a separate development set, raised occasion fit to 0.820 and bereavement to 1.00, at a cost of 0.022 in NLP alignment.
+- The ranking does most of the emotional work. Optimization adds guarantees (size, budget, color, diversity, focal and filler rules), occasion fit and fewer inappropriate stems, and pays for them with some emotional match: emotion-only ranking aligns better on NLP vectors (0.300 against 0.268).
+- Without an occasion term, the optimizer sent bereavement bouquets to flowers matching the caring emotion without any sympathy meaning (occasion fit 0.58). Adding $\mu\,o_i$, tuned on a separate development set, raised bereavement occasion fit to 1.00, at a cost of 0.026 in NLP alignment. Whether people prefer the occasion-true or the emotion-true bouquet is a question for the human ratings.
 - Intent translation matters more than raw classifier accuracy for bouquets. "I'm sad she lost someone" has 0.86 sadness, yet the target becomes 58% caring, and the bouquet follows.
 - Class weighting was the single largest classifier improvement. Rare emotions such as grief matter far more for flowers than for Reddit comments.
 
 ## 11. Limitations
 
-- 136 flower and color combinations, below the target of 200. No further reliable structured source was found, and no rows were invented. Popular florist flowers such as gerbera appear in no source used.
+- 140 flower and color combinations, below the target of 200, after two rounds of source search. No rows were invented. Gerbera rests on one trade-association source with no citations, and waxflower, eucalyptus and protea have no reliable source at all.
 - Meanings come from Victorian English and modern North American sources. White flowers signal mourning in parts of East Asia; the system does not model this.
 - Flower vectors and the evaluation scenarios were written by one person, who also wrote the rules. Codex labels give a second, automatic annotator, but no florist or human panel validated the vectors.
 - Proxy metrics are not human judgments. The human rating protocol in `docs/human_evaluation.md` is ready, and no ratings were collected.

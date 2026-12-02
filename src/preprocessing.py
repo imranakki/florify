@@ -137,7 +137,7 @@ def find_alias(words, catalog):
 def split_phrases(meaning):
     """'Love, I love you' -> ['love', 'i love you']."""
     meaning = meaning.lower().replace("’", "'").replace("\u2014", ",")
-    phrases = [re.sub(r"^(and|or|also) ", "", p.strip(" .;:'\"")) for p in re.split(r"[,;.]", meaning)]
+    phrases = [re.sub(r"^(and|or|also) ", "", p.strip(" .;:'\"\u2018\u2019")) for p in re.split(r"[,;.]", meaning)]
     return [p for p in phrases if p]
 
 
@@ -156,8 +156,20 @@ def occasions_for(text, rules):
     return sorted(name for name, pattern in rules["compiled_occasions"].items() if pattern.search(text))
 
 
+def apply_corrections(raw):
+    """Fix OCR and typo damage listed in ocr_corrections.csv. An empty correction drops the record."""
+    fixes = pd.read_csv(MANUAL_DIR / "ocr_corrections.csv", keep_default_na=False)
+    records = raw.copy()
+    for fix in fixes.itertuples():
+        mask = ((records["source"] == fix.source) & (records["raw_name"] == fix.raw_name)
+                & (records["meaning"] == fix.damaged_meaning))
+        records.loc[mask, "meaning"] = fix.corrected_meaning
+    return records[records["meaning"].astype(str).str.len() > 0]
+
+
 def normalize_flower_records(raw, catalog):
     """Attach the canonical flower and color to every raw record."""
+    raw = apply_corrections(raw)
     matches = raw["raw_name"].apply(lambda name: match_flower(name, catalog))
     records = raw.copy()
     records["flower"] = [flower for flower, _ in matches]

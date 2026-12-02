@@ -1382,3 +1382,1359 @@ record_id,raw_name,meaning,source,source_url,source_type,era,reliability
 1381,"Chrysanthemum, Yellow",Slighted love,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
 1382,Narcissus,Egotism,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
 1383,Narcissus,Stay sweet,illinois,https://extension.illinois.edu/blogs/ilriverhort/2014-01-10-meaning-flowers,web_page,Modern,university_extension
+1384,Acacia,Chaste Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1385,Acalea,Temperance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1386,Acanthus,The Arts,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1387,Achilla Millefolia,War,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1388,African Marygold,Vulgar Minds,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1389,Almond,Heedlessness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1390,Aloe,Acute Sorrow or Affliction,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1391,Althcea Frutex,Persuasion,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1392,"Alyssum, Sweet",Worth beyond Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1393,Amaranth,Immortality,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1394,Amaryllis,Pride,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1395,Ambrosia,Love returned,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1396,American Cowslip,You are my Divinity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1397,American Elm,Patriotism,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1398,American Linden,Matrimony,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1399,American Star- Wort,Welcome to a Stranger,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1400,Anemone,Sickness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1401,Angelica,Inspiration,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1402,Angrec,Royalty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1403,Apocynum,Falsehood,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1404,Apple-Tree Blossom,Fame speaks him great and good,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1405,Asclepias,Cure for the Heart- Ache,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1406,Ash,Grandeur,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1407,Ash-Leaved Trumpet-Flower,Separation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1408,Aspen-Tree,Lamentation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1409,Asphodel,My regrets will follow you to the grave,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1410,Auricula,Painting,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1411,Bachelor’s Button,I with the morning’s love have oft,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1412,Balm,A cure,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1413,Balsam,Impatience,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1414,Barberry,Sourness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1415,Basil,Hatred,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1416,Bay -Berry,Instruction,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1417,Bay-Leaf,I change but in dying,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1418,Bay- Wreath,The Reward of Merit,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1419,Bears’-Breech,Art,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1420,Beech-Tree,Grandeur,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1421,Bell-Flower,Constancy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1422,Belvidere,I declare against you,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1423,Bee-Orchis,Industry,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1424,Betony,Surprise,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1425,Birch,Gracefulness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1426,Bird-Cherry,Hope,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1427,Bird’s-Foot Trefoil,Revenge,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1428,Bearded Crepis,Protection,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1429,Black Poplar,Courage,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1430,Black-Thorn,Difficulty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1431,Bladder Senna,Frivolous Amusements,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1432,Blue Bottle Centaury,Delicacy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1433,Blue Flowered Greek Valerian,Rupture,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1434,Blue Pyramidal Bell-Flower,Constancy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1435,Bonus Henricus,Goodness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1436,Borage,Bluntness or roughness of manners,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1437,Box,Stoicism,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1438,Bramble,Remorse,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1439,Branch of Currants,You please all,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1440,Branch of Thorns,Severity or Rigour,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1441,Bryony,Prosperity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1442,Buck-bean,Calm Repose,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1443,Bud of a White Rose,A Heart ignorant of Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1444,Burgloss,Falsehood,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1445,Bundle of Reeds with their Panicles,Music,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1446,Butter-Cup,Childishness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1447,Butterfly-Orchis,Gaiety,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1448,Cabbage,Profit,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1449,"Calla, ^Ethiopica",Feminine modesty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1450,Calycanthus,Benevolence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1451,Canary Glass,Perseverance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1452,Candy -Tuft,Architecture,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1453,Canterbury Bell,Gratitude,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1454,Cardamine,Paternal Error,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1455,Catesby’s Star-Wort,Afterthought,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1456,Cardinal’s Flower,Distinction,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1457,Catalpa Tree,Beware of the Coquette,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1458,Catch-Fly,Youthful Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1459,Cedar of Lebanon,Incorruptible,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1460,Cedar Tree,Strength,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1461,Chamomile,Energy in adversity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1462,Chequered Fritillary,Persecution,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1463,Cherry Tree Blossom,Spiritual Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1464,Chestnut Tree,Render me Justice,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1465,China Aster or Chinese Starwort,Variety,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1466,China or Indian Pink,Aversion,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1467,China Rose,Beauty always new,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1468,Chinese Chrysanthemum,Cheerfulness under adversity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1469,"Cistus, or Rock Rose",Popular Favour,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1470,Coboea,Gossip,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1471,Cock’s Comb or Crested Amaranth,Singularity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1472,Colchicum or Meadow Saffron,My best days are past,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1473,Coltsfoot,Maternal Care,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1474,Columbine,Folly,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1475,Common Bramble,Envy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1476,Common Cactus or Indian Fig,I burn,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1477,Common Fumitory,Spleen,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1478,Common Laurel in Flower,Perfidy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1479,Common Milfoil,War,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1480,Common Reed,Complaisance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1481,Common Thistle,Importunity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1482,Convolvulus Major,Extinguished Hopes,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1483,Convolvulus Minor,Night,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1484,Corchorus,Impatience of Absence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1485,Coreopsis,Love at first Sight,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1486,Coriander,Concealed Merit,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1487,Coronilla,Success crown your wishes,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1488,Cowslip,Pensiveness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1489,Cranberry,Hardiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1490,Creeping Cereus,Horror,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1491,Crocus,Cheerfulness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1492,Cross of Jerusalem,Devotion,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1493,Crown Imperial,Majesty and Power,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1494,Crown of Roses,Reward of Merit,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1495,Cuckoo-pink,Ardour,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1496,Cyclamen,Diffidence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1497,Cypress,Despair,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1498,Cypress Tree,Death and Eternal Sorrow,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1499,Daffodil,Deceitful Hope,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1500,Dahlia,Instability,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1501,Daisy,Innocence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1502,Damask Rose,Freshness of complexion,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1503,Dandelion,Oracle,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1504,Daphne Odora,Sweets to the Sweet,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1505,"Darnel, or Ray Grass",Vice,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1506,Dew Plant,A Serenade,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1507,Dittany,Birth,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1508,"Dogwood, or Cornel-Tree",Durability,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1509,Double Daisy,Participation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1510,Dragon Plant,Snare,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1511,Dried Flax,Utility,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1512,Ebony,Blackness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1513,Elder,Zealousness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1514,Elm,Dignity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1515,Enchanter’s Night Shade,Witchcraft,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1516,Endive,Frugality,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1517,Eupatorium,Delay,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1518,Ever-Flowering Candy-Tuft,Indifference,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1519,Evergreen,Poverty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1520,Evergreen Thorn,Solace in Adversity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1521,Everlasting,Never-ceasing Remembrance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1522,Everlasting Pea,Lasting Pleasure,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1523,Fennel,Worthy all praise,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1524,Fern,Fascination,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1525,Fig,Argument,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1526,Fig-Tree,Prolific,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1527,Filbert,Reconciliation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1528,Fir,Time,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1529,Flax,Fate,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1530,Flax-Leaved Goldy-Locks,Tardiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1531,Flower of an Hour,Delicate Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1532,Flowering Reed,Confidence in Heaven,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1533,Fly Orchis,Error,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1534,Forget-me-not,True Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1535,Fox-Glove,South,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1536,Frankincense,The incense of a Faithful Heart,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1537,French Honeysuckle,Rustic^Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1538,French Marygold,Jealousy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1539,Frog Ophrys,Disgust,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1540,Full Blown Eglantine,Simplicity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1541,Full Blown Rose,Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1542,Fuller’s Teasel,Austerity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1543,Garden Chervil,Sincerity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1544,Garden Marygold,Uneasiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1545,Garden Ranunculus,You are rich in attractions,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1546,Garden Sage,Esteem,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1547,Genista,Neatness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1548,Gilly-Flower,Bonds of affection,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1549,Glory -Flower,Glorious Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1550,Goats’ Rue,Reason,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1551,Golden Rod,Precaution,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1552,Gorse,Cheerfulness in Adversity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1553,"Grape, Wild",Charity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1554,Grass,Submission,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1555,Great Bindweed,Dangerous Insinuation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1556,Great Flowered Evening Primrose,Inconstancy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1557,Guelder Rose,Winter or Age,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1558,Hare-Bell,Delicate and Lonely as this Flower,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1559,Hawk-Weed,Quick-Sightedness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1560,Hawthorn,Hope,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1561,Hazel,Reconciliation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1562,Heath,Solitude,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1563,Helenium,Tears,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1564,Hellebore,Calumny,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1565,Hemlock,You will cause my Death,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1566,Henbane,Imperfection,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1567,Hepatica,Confidence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1568,Hibiscus,Delicate Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1569,Hickory,Glory,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1570,Hoarhound,Frozen Kindness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1571,Holly,Foresight,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1572,Hollyhock,Fecundity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1573,Honesty,Honesty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1574,Honeysuckle,Bond of Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1575,Hop,Injustice,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1576,Hornbeam Tree,Ornament,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1577,Horse Chestnut,Luxuriancy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1578,Houstonia,Content,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1579,Hoya,Sculpture,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1580,Hundred -Leaved Rose,Grace,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1581,Hyacinth,Play or Games,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1582,Hydranger,Boaster,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1583,Iceland Moss,Health,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1584,Ice Plant,You freeze me,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1585,Indian Cress,Resignation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1586,Iris,Message,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1587,Ivy,Fidelity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1588,Japan Rose,Beauty is your only attraction,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1589,Jonquil,Desire,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1590,Judas Tree,Unbelief,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1591,Juniper,Asylum,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1592,Kennedia,Mental Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1593,King-Cup,I wish I was rich,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1594,Laburnum,Pensive Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1595,Lady’s Slipper,Capricious Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1596,Larkspur,Levity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1597,Laurel,Glory,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1598,Laurel-Leaved Magnolia,Dignity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1599,Laurestine,I die if I’m neglected,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1600,Lavender,Assiduity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1601,Lemon,Zest,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1602,Lettuce,Cold-Hearted,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1603,Lilac,Forsaken,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1604,Lily of the Valley,Return of Happiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1605,Lime or Linden Tree,Conjugal Fidelity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1606,Live Oak,Liberty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1607,Lobelia,Arrogance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1608,Locust,Vicissitude,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1609,London-Pride,Frivolity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1610,Lotus-Flower,Silence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1611,Love in a Mist,Perplexity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1612,Love in a Puzzle,Embarrassment,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1613,Love lies a-BIeeding,Hopeless not Hearties*,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1614,Lucerne,Life,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1615,Lupine,Voraciousness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1616,Lychnis,Religious Enthusiasm,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1617,Lythrum,Pretension,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1618,Madder,Calumny,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1619,"Madwort, Rock",Tranquillity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1620,Maize,Plenty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1621,Mallow,Sweet Disposition,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1622,Mandrake,Rarity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1623,Maple,Reserve,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1624,Marjoram,Blushes,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1625,Marsh Mallow,Humanity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1626,Marvel of Peru,Timidity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1627,Marygold,Despair,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1628,May Rose,Precocity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1629,Meadow Saffron,My best days are past,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1630,Meadow Sweet,Uselessness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1631,Mercury,Goodness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1632,Mesembryanthemum,Idleness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1633,Mezereon,Desire to Please,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1634,Michaelmas Daisy,Cheerfulness in Old Age,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1635,Mignonette,Your qualities surpass your charms,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1636,Milk Vetch,Your presence softens my pain,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1637,Mimosa,Sensitiveness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1638,Mint,Virtue,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1639,Misletoe,Obstacles to be overcome or surmounted,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1640,Mock Orange,Counterfeit,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1641,Monk’s Hood,Knight Errantry,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1642,Moschatell,Weakness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1643,Moss,Recluse,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1644,Moss Rose,Voluptuous Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1645,Mossy Saxifrage,Maternal Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1646,Motherwort,Concealed Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1647,Mountain Ash,Prudence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1648,Mouse Ear,Forget me not,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1649,Mouse Ear Chickweed,Ingenuous Simplicity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1650,Mouse Ear Scorpion Grass,Forget me Not,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1651,Moving Plant,Agitation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1652,Mulberry Tree,Wisdom,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1653,Mushroom,Suspicion,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1654,Musk Rose,Capricious Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1655,Myrtle,Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1656,Narcissus,Egotism,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1657,Nasturtium,Patriotism,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1658,Nettle,Slander,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1659,Night-Blooming Cereus,Transient Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1660,Oak,Hospitality,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1661,Oats,"The witching soul of music, hers",hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1662,Oleander,Beware,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1663,Olive,Peace,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1664,Orchis,— A Belle,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1665,Orange Flowers,Chastity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1666,Orange Tree,Generosity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1667,Osier,Frankness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1668,Ox-Eye,Obstacle,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1669,Palm,Victory,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1670,Pansee or Heart’s Ease,You occupy my thoughts,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1671,Parsley,Feast or Banquet,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1672,Passion Flower,Religious Superstition,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1673,Patience Dock,Patience,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1674,Pea,An appointed meeting,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1675,Peach Blossom,I am your captive,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1676,Penny Royal,Flee away,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1677,Peony,Bashful Shame,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1678,Pepper Plant,Satire,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1679,Periwinkle,Pleasures of Memory,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1680,Persimon,Bury me amid Nature’s Beauties,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1681,Persicaria,Restoration,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1682,Peruvian Heliotrope,Intoxicated with Pleasure,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1683,Phlox,Unanimity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1684,Pimpernel,Assignation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1685,Pine,Pity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1686,Pine-Apple,You are perfect,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1687,Plane Tree,Genius,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1688,Plum Tree,Independence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1689,Polyanthus,Confidence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1690,Pomegranate,Foolishness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1691,Poppy,Consolation to the sick,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1692,Prickly Pear,Satire,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1693,Pride of China,Dissension,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1694,Primrose,Early Youth,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1695,Privet,Defence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1696,Purple Clover,Provident,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1697,Pyrus Japonica,Fairies’ Fire,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1698,Quamoclet,Busybody,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1699,Queen’s Rocket,You are the Queen of Coquettes,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1700,Ragged Robin,Wit,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1701,Red Bay,Love’s Memory,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1702,Red Mulberry,Wisdom,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1703,Red Pink,Lively and pure Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1704,Rhododendron,Danger,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1705,Rocket,Rivalry,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1706,Rose,"Genteel, pretty",hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1707,"Rose, Acacia",Elegance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1708,Rosebay Willow Herb,Celibacy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1709,Rose Campion,You are without pretension,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1710,Rosemary,Fidelity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1711,Rudbeckia,Justice,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1712,Rue,Grace* or Purification,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1713,Rush,Docility,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1714,Saffron Flower,Do not abuse,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1715,Saffron Crocus,Mirth,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1716,Scabius,Unfortunate attachment,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1717,Scarlet Flowered Ipomoea,Attachment,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1718,Scarlet Fuchsia,Taste,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1719,Scarlet Geranium,Preference,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1720,Scarlet Ipomoea,I attach myself to you,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1721,Scarlet Nasturtium,Splendour,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1722,Scotch Fir,Elevation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1723,Sensitive Plant,Bashful Modesty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1724,Siberian Crab Tree Blossom,Deeply Interesting,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1725,Silver Fir,Elevation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1726,Small Bindweed,Obstinacy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1727,Small White Violet,Candour and Innocence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1728,Small White Bell Flower,Gratitude,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1729,Snap Dragon,Presumption,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1730,Snow Ball,Thoughts of Heaven,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1731,Snow Drop,Consolation,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1732,Sorrel,Wit ill-timed,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1733,Southern Wood,Jest or Bantering,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1734,Spanish Jasmine,Sensuality,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1735,Spider Ophrys,Adroitness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1736,Spider Wort,Transient Happiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1737,Spiked Speedwell,Resemblance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1738,Spirse Hypericum Frutex,Uselessness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1739,Squirting Cucumber,Critic,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1740,Star of Bethlehem,The light of our path,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1741,Stinging Nettle,Cruelty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1742,Stock or Gilly-Flower,Lasting Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1743,Strawberry,Perfect Goodness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1744,Striped Pink,Refusal,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1745,Sumach,Splendour,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1746,Sun Flower,False Riches,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1747,Swallow Wort,Medicine,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1748,Sweet Briar,Poetry,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1749,Sweet Flag,Fitness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1750,Sweet P6a,Delicate Pleasure,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1751,Sweet Sultan,Felicity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1752,Sweet-scented Tussilage,You shall have Justice,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1753,Sweet Violet,Modesty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1754,Sweet William,Craftiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1755,Sycamore,Woodland Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1756,Syringa,Memory,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1757,Tamarisk,Crime,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1758,Tansy,Resistance,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1759,Teasel,Misanthropy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1760,Ten Weeks’ Stock,Promptitude,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1761,Thorn Apple,Deceitful Charms,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1762,Throat-Wort,Neglected Beauty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1763,Thyme,Activity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1764,Tiger-Flower,For once may Pride befriend me,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1765,Tree of Life,Old Age,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1766,Tulip,Declaration of Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1767,Turnip,Charity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1768,Valerian,Accommodating Disposition,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1769,Various Coloured Lantana,Rigour,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1770,Verbena,Sensibility,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1771,Vernal Grass,Poor but Happy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1772,Vervain,Superstition,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1773,Venus’s Fly Trap,Deceit,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1774,Venus’s Looking Glass,Flattery,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1775,Vine,Drunkenness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1776,Virgin’s Bovver,Artifice,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1777,Virginian Spider Wort,Momentary Happiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1778,Volkamenica Japonica,May you be happy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1779,Wall Flower,Fidelity in Misfortune,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1780,Wall Speedwell,Fidelity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1781,Walnut,Intellect,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1782,Water Melon,Bulkiness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1783,Wax Plant,Susceptibility,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1784,Weeping Willow,Melancholy,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1785,Wheat,Riches,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1786,White Jasmine,Amiableness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1787,White Lily,Purity and Modesty,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1788,White Mullein,Good Nature,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1789,White Oak,r- Independence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1790,White Pink,Talent,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1791,White Poplar,Time,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1792,White Poppy,Sleep of the Heart,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1793,"White Rose, Dried",Death preferable to loss of inno¬,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1794,White Violet,Purity of Sentiment,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1795,Willow,Forsaken,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1796,Willow Herb,Pretension,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1797,Winter Cherry,Deception,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1798,Witch Hazel,A Spell,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1799,Wood Sorrel,Maternal Tenderness,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1800,Wormwood,Absence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1801,Yellow Carnation,Disdain,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1802,Yellow Day Lily,Coquetry,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1803,Yellow Gentian,Ingratitude,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1804,Yellow Iris,Flame of Love,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1805,Yellow Rose,Infidelity,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1806,Yew,Sorrow,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1807,Zinnia,Absence,hooper_1845,https://archive.org/details/ladysbookflower00hoop,public_domain_book,Victorian,historical_primary
+1808,Acacia,Friendship,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1809,"Acacia, Pink or White",Elegance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1810,"Acacia, Yellow",Secret love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1811,Acalia,Temperance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1812,Aconite (Wolfsbane),Misanthropy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1813,"Aconite, Crowfoot",Lustre,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1814,"Adonis, Flos",Painful Remembrance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1815,African Marigold,Vulgarminds,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1816,Almond (Flowering),Hope,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1817,"Almond, Laurel",Perfidy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1818,Allspice,Compassion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1819,Aloe,Grief Religious superstition,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1820,Althaea Frutex (Syrian Mallow),Persuasio7i,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1821,Alyssum (Sweet),Worth beyond beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1822,Ambrosia,Love returned,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1823,American Cowslip,Divine beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1824,American Elm,Patriotism,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1825,American Linden,Matrimony,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1826,Amethyst,Admiration,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1827,Anemone (Garden),Forsaken,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1828,Angelica,Inspiration,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1829,Angrec,Royalty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1830,Apple,Tonptatioji,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1831,"Apple, Thorn",Deceitful charms,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1832,Apricot,Doubt,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1833,Arum (Wake Robin),Ardour,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1834,Ash Tree,Grandeur,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1835,"Are shadows, not substantial things",Shirley,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1836,Aspen Tree,Lamentation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1837,I have nothing to do but to weep,Shenstonc,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1838,God is a worker,He hath thickly strewn,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1839,Asphodel,ALy regrets follow you to the gi ane,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1840,Auricula,Painting,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1841,"To gild refined gold, to paint the lily",Shakespeare,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1842,"Balm, Gentle",Pleasantry,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1843,"Balsam, Yellow",Impatience,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1844,Barberry,Sourness of temper,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1845,Barberry Tree,Sharpness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1846,Bay Tree,Glory,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1847,Bay Wreath,Reward of merit,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1848,Bearded Crepis,Protection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1849,Beech Tree,Prosperity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1850,Bee Orchis,Industry,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1851,Bee Ophrys,Error,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1852,Belladonna,Silence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1853,"Bell Flower, Pyramidal",Constancy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1854,Bell Flower (small white),Gratitude,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1855,Belvedere,I declare against yoti,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1856,Betony,Surprise,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1857,Bilberry,Treachery,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1858,"Bindweed, Great",Insinuation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1859,"Bindweed, Small",Ipuniility,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1860,Birch,Meekness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1861,Birdsfoot Trefoil,Revenge,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1862,Black Poplar,Courage,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1863,Blackthorn,Difficulty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1864,Bluebottle (Centaury),Delicacy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1865,Bluebell,Constancy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1866,Blue-flowered Greek Valerian,Rupture,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1867,Bonus Henricus,Goodness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1868,Borage,Bluntness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1869,Box Tree,Stoicism,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1870,Branch of Currants,You please all,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1871,Branch of Thorns,"Sevej'ity, Rigour",ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1872,Bridal Rose,Happy love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1873,Buckbean,Calm repose,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1874,Bud of White Rose,Heart igtiorant of love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1875,Bugloss,Falsehood,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1876,"Bundle of Reeds, with their Panicles",Music,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1877,Butterfly Orchis,Gaiety,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1878,Butterfly Weed,Let me go,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1879,Cacalia,Adulation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1880,Cactus,Warmth,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1881,Caly can thus,Benevolence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1882,"Camellia Japonica, White",Perfected loveliness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1883,Camomile,Energy in adversity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1884,Canary Grass,Perseverance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1885,Candytuft,Indifference,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1886,Canterbury Bell,Acknowledgment,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1887,Cape Jasmine,Fin too happy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1888,Cardamine,Paternal e7'ror,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1889,"Carnation, Deep Red",Alas I for my poor heaji,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1890,"Carnation, Striped",Refusal,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1891,"Carnation, Yellow",Disdain,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1892,Cardinal Flower,Distmetion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1893,Catchfly,Snare,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1894,"Catchfly, Red",Youthfid love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1895,"Catchfly, White",Betrayed,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1896,"Cherry Tree, White",Deception,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1897,Chickweed,Rendezvous,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1898,Chicory,Frugality,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1899,China Aster,Variety,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1900,China or Indian Pink,Aversion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1901,China Rose,Beauty always new,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1902,Christmas Rose,Relieve my anxiety,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1903,"Chrysanthemum, Red",I love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1904,"Chrysanthemum, White",Truth,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1905,"Chrysanthemum, Yellow",Slighted love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1906,Cinquefoil,Maternal affection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1907,Circaea,Spell,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1908,"Cistus, or Rock Rose",Popular favour,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1909,"Cistus, Gum",I shall die to-morrow,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1910,Citron,Ill-natured Beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1911,Clematis,Mental beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1912,"Clematis, Evergreen",Poverty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1913,Cloves,Dignity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1914,"Clover, Four-leaved",Be mine,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1915,"Clover, Red",Industry,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1916,"Clover, White",ThuiJz of me,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1917,Columbine,Folly,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1918,"Columbine, Purple",Resolved to win,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1919,"Columbine, Red",Anxious and trembling,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1920,Convolvulus,Botids,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1921,"Convolvulus, Blue (Minor)","Repose, Night",ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1922,Convolvulus (Major),Extinguished hopes,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1923,"Convolvulus, Pink",Worth sustained by affectioti,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1924,Corchorus,Impatient of absence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1925,Coreopsis,Always cheerful,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1926,Coreopsis Arkansa,Love at first sight,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1927,Coriander,Hidden worth,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1928,Corn (Broken),Quarrel,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1929,Corn Straw,Agreement,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1930,Corn Bottle,Delicacy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1931,Cornel Tree,Dm'ation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1932,Coronella,Success crown your wishes,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1933,Cranberry,Cure for heartache,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1934,Creeping Cereus,Horror,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1935,Crocus,Abuse ?iot,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1936,"Crocus, Spring",Youthful gladness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1937,Crowfoot,Ingraiitude,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1938,Crowfoot (Aconite-leaved),Lustre,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1939,Cuckoo Plant,Ardour,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1940,Cudweed (American),Unceasing rememhrance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1941,Currant,Thy frown will kill me,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1942,Cuscuta,Meanness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1943,Cyclamen,Diffidence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1944,Daffodil,Regard,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1945,I lalilia,Instability,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1946,Daisy,Innocence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1947,"Daisy, Garden",I share your sentiments,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1948,"Daisy, Michaelmas",Farewell,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1949,"Daisy, Parti-coloured",Beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1950,Damask Rose,Brilliant comflexio7i,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1951,Dandelion,Rustic oracle,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1952,Darnel (Ray grass),Vice,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1953,Dew Plant,A Serenade,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1954,Dittany of Crete,Birth,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1955,"Dittany of Crete, White",Passion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1956,Dock,Patience,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1957,Dogwood,Dnrahihty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1958,Dragon Plant,Sna/'c,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1959,Dragonwort,Horror,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1960,Dried Flax,Utility,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1961,Ebony Tree,Blackness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1962,Eglantine (Sweetbrier) Poetry,I wound to heal,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1963,Elder,Zealousness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1964,I am not mine but thine,I vow thy hosts T will obey,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1965,Endive,Frugality,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1966,Eupatorium,Delay,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1967,Everflowering Candytuft,Indifference,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1968,Evergreen Clematis,Poverty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1969,Evergreen Thorn,Solace in adversity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1970,Everlasting,Never-ceasing remembrance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1971,Everlasting Pea,Lasting fleastire,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1972,Fern,Fascination,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1973,"Ficoides, Ice Plant",Your looks freeze me,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1974,Fig,Argument,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1975,Fig Marigold,Idleness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1976,Fig Tree,Prolific,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1977,Fir Tree,Elevation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1978,Flax-leaved Goldy-locks,Tardiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1979,Fleur-de-Luce,Fire,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1980,Flowering Fern,Reverie,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1981,Flowering Reed,Confidence in Heaven,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1982,Flower-of-an-Hour,Delicate Beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1983,Fly Orchis,Error,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1984,Flytrap,Deceit,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1985,Foxglove,Insincerity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1986,French Honeysuckle,Rustic beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1987,Frog Ophrys,Disgust,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1988,Fumitory,Spleen,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1989,"Fuchsia, Scarlet",Taste,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1990,Garden Daisy,I partake your sentiments,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1991,Garden Marigold,Uneasiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1992,Garden Ranunculus,You are rich in attractions,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1993,Garden Sage,Esteem,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1994,Garland of Roses,Reward of Virtue,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1995,Germander Speedwell,Eacility,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1996,"Geranium, Dark",Melancholy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1997,"Geranium, Ivy",Bridal favour,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1998,"Geranium, Lemon",Unexpected meeting,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+1999,"Geranium, Nutmeg",Expected meeting,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2000,"Geranium, Oak-leaved",True Friendship,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2001,Sir P,Sidney,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2002,"Geranium, Pencilled",Ingenuity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2003,"Geranium, Rose-scented",Preference,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2004,"Geranium, Silver-leaved",Recall,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2005,"Geranium, Wild",Steadfast piety,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2006,Gillyflower,Bonds of ajfection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2007,Glory Flower,Glorious beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2008,Golden Rod,Precaution,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2009,Gooseberry,Anticipation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2010,"Grape, Wild",Charity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2011,Hawkweed,Quicksightedness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2012,Hazel,Reconciliation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2013,Heath,Solitude,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2014,Helenium,Tears,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2015,Helmet Flower (Monkshood),Knight-errantry,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2016,Hemlock,You will be my death,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2017,Hemp,Fate,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2018,Henbane,Imperfection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2019,Hepatica,Confidence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2020,Hibiscus,Delicate beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2021,Holly,Foresight,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2022,Holly Herb,Enchantment,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2023,Honey Flower,Love sweet and secret,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2024,Honeysuckle,Generous and devoted affcctmi,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2025,"Honeysuckle, Coral",The colour of my fate,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2026,"Honeysuckle, French",Rustic beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2027,Hornbeam,Ornament,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2028,Horse Chestnut,Ltixury,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2029,Hortensia,You are cold,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2030,Houstonia,Content,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2031,Hova,Sculpture,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2032,Humble Plant,Despondency,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2033,Hundred-leaved Rose,Dignity of mind,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2034,"Hyacinth, White",Unobtrusive Lovelitiess,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2035,Hydrangea,A boaster,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2036,Imperial Montague,Power,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2037,Indian Cress,Warlike trophy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2038,Indian Jasmine (Ipomoea),Aitaclinieiit,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2039,"Indian Pink, Double",Always lovely,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2040,Indian Plum,Privation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2041,Iris,Message,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2042,"Iris, German",Flame,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2043,"Ivy, Sprig of, with tendrils",Assiduous to please,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2044,Japan Rose,Beauty is your only attraction,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2045,Jasmine,Amiability,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2046,"Jasmine, Carolina",Separation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2047,"Jasmine, Indian",I attach myself to you,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2048,"Jasmine, Spanish",Sensttality,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2049,"Jasmine, Yellow",Grace and elegance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2050,Jonquil,I desire a return of affection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2051,Judas Tree,Unbelief,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2052,J uniper,Succour,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2053,Kennedia,Mental beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2054,King-cups,Desire of riches,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2055,Lantana,Rigour,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2056,"Larkspur, Pink",Fickleness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2057,"Larkspur, Purple",LLaughtiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2058,Laurel,Glory,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2059,"Laurel, Common (in flower)",Perfidity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2060,"Laurel, Ground",Perseverance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2061,"Laurel, Mountain",Ambition,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2062,Laurel-leaved Magnolia,Dignity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2063,Lavender,Distrust,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2064,Lemon,Zest,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2065,Lettuce,Cold-hcartcdness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2066,"Lilac, Purple",First emotions of love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2067,"Lilac, White",Youthful innocence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2068,"Lily, Day",Coquetry,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2069,"Lily, Imperial",Majesty^,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2070,Lily of the Valley,Return of happiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2071,Linden or Lime Trees,Conjugal love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2072,Lint,IM obligations,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2073,Live Oak,Liberty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2074,Locust Tree (Green),Affection beyond the grave,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2075,Love in a Mist,Perplexity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2076,Love lies Bleeding,"Hopeless, not heartless",ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2077,Madder,Calumny,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2078,Magnolia,Love of Nature,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2079,"Magnolia, Swamp",Perseverance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2080,"Mallow, Marsh",Beneficence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2081,"Mallow, Syrian",Consumed by love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2082,"Mallow, Venetian",Delicate beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2083,Manchineal Tree,Falsehood,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2084,Maple,Reserve,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2085,"Marigold, African",Vulgar minds,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2086,"Marigold, Prophetic",Prediction,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2087,Marigold and Cypress,Despair,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2088,Marjoram,Blushes,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2089,Marvel of Peru,Timidity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2090,Meadow Lychnis,Wit,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2091,Meadow Saffron,My best days are past,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2092,Meadowsweet,Uselessness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2093,Mercury,Goodness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2094,Mesembryanthemum,Idleness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2095,Mezereon,"Desire, to please",ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2096,Sh' P,Sidney,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2097,Michaelmas Daisy,Afterthought,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2098,Milkvetch,Your presence softens my pains,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2099,Milkwort,Hermitage,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2100,Mimosa (Sensitive Plant),Sensitiveness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2101,Mint,Virtue,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2102,Mock Orange,Counterfeit,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2103,Moon wort,Forgetfulness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2104,Morning Glory,Affectation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2105,Moschatel,Weakness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2106,Moss,Alaiernal love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2107,Mosses,Ennui,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2108,Mossy Saxifrage,Affection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2109,Motherwort,Concealed love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2110,Mountain Ash,Prudence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2111,Mouse-eared Chickweed,Ingenuous simplicity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2112,Mouse-eared Scorpion Grass,Forget me not,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2113,Moving Plant,Agitation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2114,Mudwort,Tranquillity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2115,Mugwort,Happiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2116,Mulberry Tree (Black),I shall not survive you,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2117,Mulberry Tree (White),Wisdom,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2118,Musk Plant,Weakness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2119,Mustard Seed,Indifference,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2120,Myrrh,Gladness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2121,Myrtle,Love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2122,Narcissus,Egotism,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2123,Nasturtium,Patriotism,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2124,"Nettle, Burning",Slander,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2125,Nettle Tree,Concert,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2126,Night-blooming Cereus,Transient beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2127,Night Convolvulus,Night,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2128,Nightshade,Truth,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2129,Oak Leaves,Bravery,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2130,Oak Tree,Hospitality,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2131,Oak (White),Itidependence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2132,Oats,The witching soul of music,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2133,Oleander,Beware,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2134,Olive,Peace,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2135,Orange Blossoms,Your purity equals your loveliness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2136,Orange Tree,Generosity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2137,Osier,Franhiess,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2138,Osmunda,Dreams,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2139,Ox-Eye,Patieuce,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2140,Parsley,Festivity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2141,Pasque Flower,You have ho claims,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2142,Passion Flower,Religious superstition,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2143,Patience Dock,Fatiefice,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2144,"Pea, Sweet",Departure,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2145,Peach,"Your qualities, like your charms, are",ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2146,Pear,Affection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2147,Peppermint,Warmth of feeling,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2148,"Periwinkle, Blue",Early friendship,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2149,"Periwinkle, White",Pleasures of memory,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2150,Persicaria,Restoration,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2151,Persimon,Bury me amid Naturds beauties,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2152,Peruvian Heliotrope,Devotion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2153,Plilox,Unanimity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2154,Pigeon Berry,Indifference,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2155,Pine-apple,Yon arc perfect,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2156,"Pine, Pitch",Philosophy^,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2157,"Pine, Spruce",Hope in adversity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2158,"Pink, Carnation",Womans love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2159,"Pink, Indian, Double",Always lovely,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2160,"Pink, Indian, Single",Aversion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2161,"Pink, Mountain",Aspiring,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2162,"Pink, Red, Double",Pure and ardent love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2163,"Pink, Single",Pure love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2164,"Pink, Variegated",Refusal,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2165,Plane Tree,Genius,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2166,"Plum, Indian",Privation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2167,Plum Tree,Fidelity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2168,Polyanthus,Pride of riches,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2169,"Polyanthus, Crimson",The heart's mystery,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2170,"Polyanthus, Lilac",Confidence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2171,Pomegranate,Foolishness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2172,Pomegranate Flower,Mature elegance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2173,"Poplar, Black",Courage,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2174,"Poplar, White",Tune,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2175,"Poppy, Red",Consolation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2176,"Poppy, Scarlet",Fantastic extravagance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2177,Potato,Benevolence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2178,"Primrose, Evening",Inconstancy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2179,"Primrose, Red",Unpatronised merit,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2180,Purple Clover,Provident,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2181,Pyrus Japonica,Fairies fire,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2182,Quaking-Grass,Agitation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2183,Ranunculus,Radiant with charms,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2184,"Ranunculus, Garden",You are rich in attractions,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2185,"Ranunculus, Wild",Ingratitude,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2186,Raspberry,Remorse,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2187,"Reed, Split",Indiscretion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2188,Rhubarb,Advice,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2189,Rocket,Rivalry,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2190,"Rose, Austrian",Thou art all that is lovely,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2191,"Rose, Bridal",Happy love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2192,"Rose, Burgundy",Unconscious beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2193,"Rose, Cabbage",Ambassador of love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2194,"Rose, Campion",Only deserve my love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2195,"Rose, Carolina",Love is dangerous,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2196,"Rose, China",Beauty always new,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2197,"Rose, Christmas",Tranqiiillise my anxiety,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2198,"Rose, Daily",Thy smile I aspire to,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2199,"Rose, Damask",Brilliant complexion,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2200,"Rose, Deep Red",Bashful shafne,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2201,"Rose, Dog",Pleasure and pain,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2202,"Rose, Hundred-leaved",Pride,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2203,"Rose, Japan",Beauty is your only attraction,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2204,"Rose, Multiflora",Grace,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2205,"Rose, Mundi",Variety,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2206,"Rose, Musk",Capricious beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2207,"Rose Musk, Cluster",Charming,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2208,"Rose, Single",Simplicity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2209,"Rose, Thornless",Early attachment,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2210,"Rose, Unique",Call me not beautiful,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2211,"Rose, White (withered)",Transient impressions,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2212,"Rose, York and Lancaster",War,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2213,"Rose, Full-blown, placed over two buds",Secrecy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2214,"Rose, White and Red together",Unity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2215,"Roses, Crown of",Reward of virtue,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2216,"Rosebud, Red",Pure and lovely,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2217,"Rosebud, White",Girlhood,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2218,"Rosebud, Moss",Confession of love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2219,Rosemary,Remembrance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2220,Rudbeckia,Justice,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2221,Rush,Docility,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2222,Rye Grass,Changeable disposition,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2223,Saffron,Beware of excess,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2224,Saffron Crocus,Mirth,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2225,"Saffron, Meadow",Aly happiest days are fast,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2226,Sage,Domestic virtue,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2227,Sir W,Jones,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2228,"Sage, Garden",Esteem,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2229,Sainfoin,Agitation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2230,Sardony,Irony,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2231,"Saxifrage, Mossy",Ajfection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2232,Scabious,Unfortunate love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2233,"Scabious, Sweet",Widowhood,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2234,Scarlet Lychnis,Sunheaming eyes,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2235,Schinus,Religious enthusiasm,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2236,Scotch Fir,Elevation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2237,Senvy,Indifference,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2238,Shamrock,Lightheartedness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2239,Snakesfoot,Horror,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2240,Snapdragon,Presumptmi,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2241,Snowball,Bound,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2242,Snowdrop,Hope,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2243,Sorrel,Affection,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2244,"Sorrel, Wild",Wit ill-tinicd,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2245,Southernwood,Bantering,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2246,Spearmint,Warmth of sentiment,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2247,Speedwell,Female fidelity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2248,"Speedwell, Germander",Facility,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2249,"Speedwell, Spiked",Semblance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2250,Spider Ophrys,Adroitness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2251,Spiderwort,Esteem not love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2252,Spiked Willow Herb,Pretension,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2253,Star of Bethlehem,Purity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2254,"Starwort, American",Cheerfulness in old age,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2255,Stock,Zasting beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2256,"Stock, Ten Week",Promptness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2257,Stonecrop,Tranquillity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2258,"Straw, Broken",Rupture of a contract,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2259,"Straw, Whole",Union,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2260,Strawberry Tree,Psteem and love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2261,"Sumach, Venice Splendour",Intellectual excellence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2262,"Sunflower, Dwarf",Adoration,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2263,"Sunflower, Tall",Haughtiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2264,Swallow-wort,Cure for heartache,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2265,Sweet Basil,Good wishes,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2266,"Sweetbrier, American",Simplicity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2267,"Sweetbrier, European",I wound to heal,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2268,"Sweetbrier, Yellow",Decrease of love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2269,Sweet Pea,Delicate pleasures,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2270,Sweet William,Gallantry,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2271,Sycamore,Curiosity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2272,Syringa,Afanory,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2273,"Syringa, Carolina",Disappointment,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2274,Tamarisk,Crime,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2275,Teasel,Misanthropy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2276,"Thistle, Common",Austerity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2277,"Thistle, Scotch",Retaliation,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2278,Thorn Apple,Deceitful charms,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2279,"Thorn, Branch of",Severity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2280,Thrift,Sympathy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2281,Throatwort,Neglected beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2282,Thyme,Activity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2283,Tiger Flower,For once may Pride befriend me,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2284,Tree of Life,Old Age,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2285,Trefoil,Revenge,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2286,Tremella Nestoc,Resistance,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2287,Trillium Pictum,Modest beauty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2288,Trumpet Flower,Fame,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2289,Tuberose,Dangerous pleasures,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2290,"Tulip, Red",Declaration of love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2291,"Tulip, Variegated",Bemitiful eyes,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2292,"Tulip, Yellow",Hopeless love,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2293,Valerian,An accommodating disposition,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2294,"Valerian, Greek",Rtipture,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2295,Veronica,Fidelity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2296,Vervain,Encha7itment,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2297,Vine,Intoxication,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2298,"Violet, Blue",Faithfulness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2299,"Violet, Dame",Watchfulness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2300,"Violet, Sweet",Modesty,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2301,"Violet, Yellow",Rural hafpiiiess,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2302,Virginian Spiderwort,Adomentary happiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2303,Volkamenia,Afay you he happy,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2304,Wall-flower,Fidelity in adversity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2305,Water Lily,Purity of heart,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2306,Water Melon,Bulkiness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2307,Wax Plant,Susceptibility,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2308,Wheat Stalk,FicJies,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2309,White Jas mine,A miahleness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2310,White Lily,"Purity and modesty, j",ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2311,White Mullein,Goodnature,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2312,White Oak,Indediendence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2313,White Pink,Talent,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2314,White Poplar,Tt^ne,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2315,Whortleberry,Treason,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2316,"Willow, Creeping",Love forsaken,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2317,"Willow, Weeping",Mourning,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2318,Sir G,Elliott,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2319,Willow-Herb,Pretension,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2320,"Willow, French",Bravery and humanity,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2321,Winter Cherry,Deception,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2322,Witch Hazel,A spell,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2323,Wood Sorrel,Maternal tenderness,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2324,Wormwood,Absence,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2325,Xerantliemum,Cheerfulness under adversily,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2326,Zinnia,Thoughts of absent friends,ward_lock_1877,https://archive.org/details/languageflowers00f,public_domain_book,Victorian,historical_primary
+2327,Acacia (Rose),Friendship,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2328,Adder's Tongue,Deceit,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2329,Adonis,Sorrowful remembrances,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2330,Ageratum,Politeness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2331,Agrimony,Thankfulness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2332,Ailantus,Lofty aspirations,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2333,Almond,Despair,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2334,Aloe,Grief,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2335,Aloysia,Forgiveness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2336,Alyssum,Merit before beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2337,Amaranth,Immortality,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2338,Amaranth (Globe),I change not,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2339,Amaryllis,Pride,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2340,American Elm,Patriotism,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2341,American Linden,Matrimony,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2342,Andromeda (Marsh),Bound by fate,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2343,Anemone,Anticipation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2344,Angelica,Inspiration,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2345,Apocynum,Falsehood,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2346,Apple Blossom,Preference,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2347,Apricot,Temptation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2348,Arbutus,Simplicity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2349,Arethusa,Fear,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2350,Aristolochia,ProdiL;:ility,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2351,Arnica,Let me heal th3' grief,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2352,Asclepias,Conquer 3'our love,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2353,Ash,Grandeur,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2354,Asparagus,Emulation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2355,Aspen,Excessive sensibility,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2356,Asphodel,Remembered beyond the tomb,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2357,Aster,Cheerfulness in old age,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2358,Auricula,Painting,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2359,Azalea,Temperance,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2360,Baccharis,Intoxication,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2361,Bachelor's Button,Single blessedness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2362,Balm (Molucca),You excite my curiosity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2363,Balm (Sweet),Charms,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2364,Balm (Wild),I value your sympathy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2365,Balm of Gilead,Sympathetic feeling,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2366,Balsamine,Impatience,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2367,Bartonia (Golden),Does he possess riches,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2368,Basil (Sweet),Good wishes,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2369,Bayberry,I respect thy tears,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2370,Beech,Lovers' trysl,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2371,Begonia,Deformity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2372,Bellflower,A constant heart,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2373,Berberry,A sour disposition,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2374,Birch,Elegance,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2375,Black Hoarhound,I reject you,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2376,Bladdernut,A trifling character,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2377,Borage,Abruptness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2378,Bouncing Bess,Intrusion,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2379,Box,Stoicism,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2380,Broom,Humility,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2381,Broom Corn,Labor,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2382,Browallia,Can you burn- poverty?,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2383,BuGLOss,Hypocrisy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2384,Bulrush,Indecision,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2385,Burdock,Proximity undesirable,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2386,Buttercup,Distrust,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2387,Butterfly Orchis,Gaiety,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2388,Cacalia,Adulation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2389,Cactus (Night-blooming),Transient beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2390,Cactus (Snake),You terrify me,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2391,Calceolaria,Novelty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2392,Calla Lily,Feminine beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2393,Calycanthus,Benevolence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2394,Canary Grass,Perseverance,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2395,Candytuft,Architecture,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2396,Canterbury Bells,Gratitude,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2397,Cardamine,Infatuation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2398,Cardinal Flower,Preferment,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2399,Carnation,Contempt,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2400,Catchfly,I am thy prisoner,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2401,Cedar (Red),I live for thee,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2402,Celandine,Future happiness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2403,Chamomile,Mercy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2404,Chestnut,Deceptive appearances,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2405,Chickweed,Star of my existence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2406,Chicory,Prudent economy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2407,China Aster (Double),Bounty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2408,China Aster (Single),I will think of it,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2409,Chrysanthemum,Slighted affections,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2410,Cineraria,Alv^ays delightful,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2411,Citron,Marriage,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2412,Clianthus,Glorious beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2413,Clotbur,Detraction,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2414,Clover,Industry,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2415,Cobjea,Gossip,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2416,Cockscomb,Foppery,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2417,Columbine,Folly,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2418,Coreopsis,Happy at all times,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2419,Coriander,Merit,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2420,Corn Cockle,Worth above beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2421,CoRONlLLA,Success crown your wishes,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2422,Cotton Plant,Greatness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2423,Cranberry,Hardihood,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2424,Crape Myrtle,Eloquence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2425,Crocus (Spring),Cheerfulness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2426,Crown Imperial,Imperial power,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2427,C UPHE A,I mpatience,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2428,Currant,You please all,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2429,Cyclamen,Diffidence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2430,Cypress,Sorrow,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2431,Daffodil,Chivalry,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2432,Dahlia,Dignity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2433,Daisy,Innocence and beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2434,Dandelion,Youthful recollections,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2435,Daphne,Sweets to the sweet,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2436,Darnel,Vice,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2437,Day Lily,Coquetry,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2438,Deadly Nightshade,Death,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2439,Dodder,Baseness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2440,Dogwood,Honesty true nobility,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2441,Dragon's Claw,Danger,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2442,Dwarf Pink,Innocence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2443,Dyer's Weed,Design,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2444,Ebenaster,Night,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2445,Eglantine,Home,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2446,Elder,Zeal,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2447,Enchanter's Nightshade,Sorcery,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2448,Endive,Medicine,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2449,English Moss,Fortitude,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2450,Escallonia,Opinion,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2451,Eternal Flower,Eternity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2452,Eupatorium,Delay,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2453,Euphorbia,Reproof,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2454,Eutoca,A Gift,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2455,Eyebright,Your eyes are bewitching,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2456,Fennel,Worthy all praise,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2457,Fennel Flower,Artifice,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2458,Fern (Walking),Curiosity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2459,Feverfew,Beneficence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2460,Fir Balsam,Health,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2461,Flax,Domestic industry,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2462,Flower-of-an-Hour,Trifling beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2463,Four-o'clock,Time,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2464,Foxglove,Delirium,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2465,Fritillaria,Persecution,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2466,Fuchsia,Grace,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2467,Gentian,Intrinsic worth,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2468,Geranium,Confidence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2469,Gladiolus,Ready armed,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2470,Globe Flower,Fancy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2471,Gourd,Extent,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2472,Grass,Utility,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2473,Ground Ivy,Enjoyment,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2474,Ground Pine,Complaint,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2475,Gum Tree,Enthusiasm,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2476,Hawkweed,Quick-sightedness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2477,Heath,Solitude,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2478,Helenium,Tears,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2479,Heliotrope,Devotion,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2480,Hellebore,Calumny,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2481,Hemp,Fate,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2482,Hollyhock,Ambition,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2483,Holly,Foresight,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2484,Honesty,Honesty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2485,Honeysuckle,Bonds of love,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2486,Hop,Injustice,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2487,Horse Chestnut,Luxury,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2488,HousELEEK,Vivacity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2489,HoYA,Sculpture,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2490,Hydraxgea,Boasting,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2491,Hyssop,Purification,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2492,Ice Plant,Formality,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2493,Indian Mallow,Estimation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2494,Ipomoea,Attachment,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2495,Ipomopsis,Suspense,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2496,Iris,A messenger,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2497,Ivy,Lasting friendship,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2498,Jasmine (White),Amiability,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2499,Juniper,Asylum,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2500,Justicia,Female loveliness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2501,Kennedya,Mental beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2502,Lady's Slipper,Fickleness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2503,Lake-flower,Retirement,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2504,Lantana,Rigor,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2505,Larkspur,Levity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2506,Laurel,Glory,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2507,Laurestine,I die if neglected,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2508,Lavender,Confession,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2509,Lemon Blossom,Discretion,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2510,Lettuce,Cold-hearted,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2511,Lilac,Awakening love,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2512,Lily,Purity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2513,Lily of the Valley,Return of happiness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2514,Lion's Heart,Braver^',turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2515,Loasa,Pleasure,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2516,Lobelia,Malevolence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2517,Locust,Vicissitude,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2518,LopHosPERMUM,Ecstasy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2519,Lupine,Voraciousness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2520,Magnolia,Love of nature,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2521,Mallow,Goodness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2522,Maple (Rock),Reserve,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2523,Marigold,Cruelty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2524,Marjoram (Sweet),Blushes,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2525,Matthiola,Promptitude,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2526,Maurandia,Courtes}',turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2527,Medick,Agriculture,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2528,Melilot,Philanthropy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2529,Mermaid Weed,Necessity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2530,Mignonette,Your qualities surpass your,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2531,Mint,Virtue,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2532,Mistletoe,Obstacles to be overcome,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2533,Monkshood,Knight-errantry,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2534,Morning Glory,Repose,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2535,Mourning Bride,Unfortunate attachment,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2536,Mullein,Goodnature,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2537,Musk Plant,"A meeting, - •",turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2538,Mustard,Indifference,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2539,Myrtle,Love,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2540,Nasturtium,Heroism,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2541,Nemophila,Prosperity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2542,Nettle,Slander,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2543,Oak,Honor,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2544,Oats,Country life,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2545,Oleander,Beware,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2546,Oleaster,Providence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2547,Olive,Peace,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2548,Orange,Chastityj,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2549,Orchis,A belle,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2550,Osier (Basket),Frankness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2551,Oxalis,Parental affection,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2552,PyEONY,Shame,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2553,Parsley,Festivity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2554,Passion Flower,Holy love,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2555,Pea (Sweet),Departure,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2556,Peach Blossom,I am your captive,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2557,Pentstemon,High-bred,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2558,Periwinkle,Early friendship,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2559,Persimmon,Amid nature's beauties,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2560,Petunia,Keep your promises,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2561,Phaseolus,Opportunity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2562,Phlox,Unanimity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2563,Pimpernel,Mirth,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2564,Pine,Philosophy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2565,Pitcher Plant,Instinct,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2566,Plumbago,Meekness with dignity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2567,Poinsettia,Brilliancy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2568,Pomegranate,Lightning,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2569,Poppy (Opium),Sleep,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2570,Portulaca,Variety,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2571,PoTENTiLLA,Bclovcd daughter,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2572,Primrose,Youth,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2573,Privet,Defense,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2574,Queen of the Meadow,Praise,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2575,Queen of the Prairie,Nobility,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2576,Quince,Allurement,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2577,Ragged Robin,Wit,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2578,Ranunculus,Ingratitude,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2579,Rhodora,Beauty in retirement,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2580,Rocket,Rivalry,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2581,Rose (Austrian),Loveliness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2582,Rose (Damask),Blushing beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2583,Rose-leaved Rubus,Threats,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2584,Rosemary,Remembrance,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2585,Rose (Musk),Charms,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2586,Rose (White),Secrecy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2587,RuDBECKiA,Justice,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2588,Rue,Repentance,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2589,Sage,Domestic virtue,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2590,Salvia,Energy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2591,Sarsaparilla,Experience,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2592,Sassafras,Favor,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2593,Sensitive Plant,Bashful modesty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2594,Shamrock,Light-heartedness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2595,Snapdragon,Presumption,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2596,Snowball,Thoughts of heaven,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2597,Snowdrop,Consolation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2598,Snowdrop Tree,Exhilaration,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2599,Southernwood,Jesting,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2600,Speedwell,Female fidelity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2601,Spiderwort,Transient happiness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2602,Spikenard,Benefits,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2603,Spruce,Farewell,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2604,Stapelia,Offense,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2605,Star Flower,Reciprocity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2606,Star of Bethlehem,Reconciliation,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2607,Strawberry,Perfect goodness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2608,Sumach,Splendor,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2609,Summer Savory,Success,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2610,Sunflower,Lofty thoughts,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2611,Sweet Flag,Fitness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2612,Sweet Potato,Hidden qualities,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2613,Sweet Sultan,Felicitj',turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2614,Sweet William,Stratagem,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2615,Sycamore,Woodland beauty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2616,Syringa,Memory,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2617,Tansy,Resistance,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2618,Teasel,Misanthropy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2619,Thistle,Austerity,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2620,Thorn,Difficulty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2621,Thorn Apple,Deceitful charms,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2622,Thrift,Sympathy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2623,Tiger Flower,Pride befriend me,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2624,Trumpet Flower,Fame,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2625,Tuberose,Voluptuousness,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2626,Tulip,Declaration of love,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2627,TussiLAGo,Justice to you,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2628,Valerian,Obliging disposition,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2629,Venus's Fly-trap,Deceit,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2630,Venus's Looking-glass,Flattery,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2631,Verbena,Sensibility,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2632,Violet,Modesty,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2633,Virgin's Bower,Filial affection,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2634,Wallflower,Fidelity in misfortune,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2635,Walnut,Intellect,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2636,Water Lily,Eloquence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2637,Weeping Willow,Melancholy,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2638,Wheat,Riches,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2639,White Walnut,Understanding,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2640,Winter Cherry,Deception,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2641,Witch Hazel,Witchery,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2642,Wormwood,Absence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2643,Yarrow,War,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2644,Yew,Sorrow,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2645,Yucca,Authority,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2646,Zinnia,Thoughts in absence,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2647,Soils,Loam; Sand; Leaf- mold ; Turf ; Peat,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2648,Flower-Beds,In Relation to Symmetry,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2649,Propagating Plants,Sowing Seeds; Cut,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2650,Insects,Foliage Insects: Aphis Ros^,turner_1884,https://archive.org/details/cu31924000576425,public_domain_book,Victorian,historical_primary
+2651,Alstroemeria,prosperity,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2652,Daisy,"happiness, joy",missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2653,Pansy,thoughtfulness,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2654,Amaryllis,pride,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2655,Delphinium,"levity, fun",missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2656,Peony,honor,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2657,Anemone,forsaken,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2658,Freesia,thoughtfulness,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2659,Plumeria,perfection,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2660,Anthurium,happiness,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2661,Gladiolus,honor,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2662,Poppy,eternal sleep,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2663,Aster,"love, trust",missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2664,Heather,solitude,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2665,Primrose,eternal love,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2666,Azalea,take care,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2667,Hydrangea,vanity,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2668,Rose (red),romantic love,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2669,Baby's breath,innocence,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2670,Iris,good news,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2671,Snapdragon,graciousness,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2672,Begonia,beware,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2673,Lilac,first love,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2674,Statice,remembrance,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2675,Bellflower,unwavering love,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2676,Lily (white),purity,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2677,Stock,lasting beauty,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2678,Bouvardia,enthusiasm,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2679,Lisianthus,appreciation,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2680,Sunflower,adoration,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2681,Carnation (red),deep love,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2682,Mum,slighted love,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2683,Sweet pea,tenderness,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2684,Columbine,faithlessness,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2685,Narcissus,Self-love,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2686,Tulip (yellow),"sunshine, hope",missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2687,Dahlia,forever thine,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2688,Orchid (pink),gentleness,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2689,Zinnia,thinking of you,missouri,https://ipm.missouri.edu/meg/2023/2/floriography-DT,web_page,Modern,university_extension
+2690,Bluebell,"consistency, forgive and forget",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2691,"Campanula, white",gratitude,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2692,"Carnation, red",alas for my poor heart,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2693,"Carnation, striped",refusal,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2694,"Carnation, yellow",distain,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2695,"Carnation, pink",woman’s love,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2696,"Chrysanthemum, red",I love you,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2697,"Chrysanthemum, yellow",slighted love,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2698,"Chrysanthemum, white",truth,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2699,Daffodil,"regard, chivalry",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2700,Daisy,innocence,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2701,Forget-me-not,"true love, ‘the key to my heart",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2702,Freesia,friendship,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2703,Garden pink,pure love,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2704,Gladiolus,strength of character,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2705,"Hyacinth, blue",consistency,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2706,"Hyacinth, white",unobtrustive loveliness,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2707,"Iris, yellow",flame of love,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2708,Lavender,devotion,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2709,"Lilac, purple",first emotions of love,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2710,"Lilac, white",youthful innocence,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2711,Lily,pure and modest,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2712,Lily of the valley,return of happiness,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2713,Mimosa,"sensitivity, secret love",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2714,Narcissus,"self-esteem, female ambition",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2715,Orange blossom,"bridal festivities, ‘your purity equals your loveliness",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2716,Orchid,"longevity, elegance",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2717,Pansy,thoughtful,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2718,Peony,bashfulness,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2719,Ranunculus,you are rich in attractions,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2720,Rudbeckia,justice,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2721,Snowdrop,hope,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2722,Solidago,encouragement,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2723,Star of Bethlehem,purity,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2724,Stocks,lasting beauty,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2725,Sunflower,"pure thoughts, adoration, dedication",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2726,Sweet pea,"departure, delicate pleasures",rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2727,"Tulip, red",declaration of love,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2728,"Tulip, striped",beautiful eyes,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2729,Veronica,fidelity,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2730,Violet,faithfulnes,rhs,https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers,web_page,Modern,horticultural_society
+2731,Alstroemeria,"Devotion, Wealth, Prosperity, Fortune",bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2732,Chrysanthemum,"Joy, Happiness, Long life",bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2733,Gerbera,Innocence,bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2734,Roses,"Love, Good fortune",bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2735,White Rose,"Truth , Purity",bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2736,Yellow Rose,Friendship,bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2737,Pink Rose,Perfect happiness,bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2738,Red Rose,Eternal love,bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited
+2739,Sweet Pea,"Departure, Delicate pleasures",bfa,https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/,web_page,Modern,florist_trade_association_uncited

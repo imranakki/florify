@@ -102,7 +102,7 @@ def parse_bouquet_caption(caption):
 
 def clean_meaning(text):
     text = re.sub(r"\s+", " ", text.replace("_", "")).strip()
-    return text.strip(" .;,")
+    return text.strip(" .;,-")
 
 
 def parse_greenaway(text):
@@ -306,6 +306,113 @@ def parse_illinois(html):
     return records
 
 
+# 19th century floral dictionaries on the Internet Archive (public domain, plain-text OCR).
+ARCHIVE_BOOKS = {
+    "hooper_1845": "ladysbookflower00hoop",
+    "ward_lock_1877": "languageflowers00f",
+    "turner_1884": "cu31924000576425",
+}
+EXTRA_WEB_SOURCES = {
+    "missouri": "https://ipm.missouri.edu/meg/2023/2/floriography-DT",
+    "rhs": "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/the-meaning-of-flowers",
+    "bfa": "https://britishfloristassociation.org/buying-flowers/the-language-of-flowers/",
+}
+EXTRA_RELIABILITY = {"missouri": "university_extension", "rhs": "horticultural_society",
+                     "bfa": "florist_trade_association_uncited"}
+
+
+def archive_text_url(item_id):
+    return f"https://archive.org/download/{item_id}/{item_id}_djvu.txt"
+
+
+def lines_between(text, start_pattern, end_pattern, start_at=0):
+    lines = [re.sub(r"\s+", " ", line).strip() for line in text.replace("\r", "").split("\n")]
+    start = next(i for i in range(start_at, len(lines)) if re.match(start_pattern, lines[i]))
+    end = next(i for i in range(start, len(lines)) if re.match(end_pattern, lines[i]))
+    return lines[start:end + 1]
+
+
+def parse_hooper(text):
+    """Hooper (1845) dictionary lines look like 'Dahlia. \u2014 Instability.'"""
+    records = []
+    for line in lines_between(text, r"^Acacia\. ", r"^Zinnia\. "):
+        match = re.match(r"^([A-Z][^.\u2014]{1,40})\. ?[\u2014-]+ ?-?(.+?)\.?$", line)
+        if match:
+            records.append({"raw_name": match.group(1).strip(" ,"), "meaning": clean_meaning(match.group(2))})
+    return records
+
+
+def parse_ward_lock(text):
+    """Ward, Lock and Tyler (1877): 'Carnation, Striped. Refusal.' with poems between entries."""
+    records = []
+    for line in lines_between(text, r"^Acacia \. ", r"^Zinnia \. "):
+        # Names are short; poem lines are long and never use the 'Name . Meaning' split.
+        match = re.match(r"^([A-Z][A-Za-z' ,()-]{1,40}?) ?(?:\.{2,}|\. ) ?([A-Z][^.]{1,80})[.-]?$", line)
+        if match:
+            records.append({"raw_name": match.group(1).strip(" ,"), "meaning": clean_meaning(match.group(2))})
+    return records
+
+
+def parse_turner(text):
+    """Turner (1884) contents list: 'Gladiolus \u2014 Ready armed, 144'."""
+    records = []
+    lines = [re.sub(r"\s+", " ", line).strip() for line in text.split("\n")[:1300]]
+    for line in lines:
+        match = re.match(r"^([A-Z][A-Za-z' ()-]{1,40}?) \u2014 ([A-Za-z][^\u2014]{1,80}?)[,.]? ?\d*$", line)
+        if match:
+            # OCR leaves page numbers such as ', 18S' at the end of some meanings.
+            meaning = re.sub(r",\s*\S*[\d'\"]\S*$", "", match.group(2))
+            records.append({"raw_name": match.group(1), "meaning": clean_meaning(meaning)})
+    return records
+
+
+def parse_missouri(html):
+    """University of Missouri table: rows of [Flower, Meaning] pairs, three pairs per row."""
+    soup = BeautifulSoup(html, "html.parser")
+    records = []
+    for row in soup.find("table").find_all("tr"):
+        cells = [cell.get_text(" ", strip=True) for cell in row.find_all(["td", "th"])]
+        for name, meaning in zip(cells[0::2], cells[1::2]):
+            if name and meaning and name.lower() != "flower":
+                records.append({"raw_name": name, "meaning": clean_meaning(meaning)})
+    return records
+
+
+def parse_rhs(html):
+    """RHS list items: 'Carnation : red - alas for my poor heart, striped - refusal'."""
+    soup = BeautifulSoup(html, "html.parser")
+    heading = next(h for h in soup.find_all(["h2", "h3"]) if "meanings" in h.get_text().lower())
+    records = []
+    for item in heading.find_next("ul").find_all("li", recursive=False):
+        name, rest = (re.split(r"\s*:\s", item.get_text(" ", strip=True), maxsplit=1) + [""])[:2]
+        name = re.sub(r"\(.*?\)", "", name).strip()
+        if len(name) > 40:
+            continue  # one item on the page carries glossary text instead of a flower name
+        for part in re.split(r"[;,] (?=[a-z]+ - )", rest):
+            color, dash, meaning = part.partition(" - ")
+            raw_name = f"{name}, {color}" if dash else name
+            records.append({"raw_name": raw_name, "meaning": clean_meaning((meaning if dash else part).strip("\u2018\u2019 "))})
+    return records
+
+
+def parse_bfa(html):
+    """British Florist Association: alternating 'Name' and 'Meaning' lines."""
+    lines = page_lines(html)
+    start = next(i for i, line in enumerate(lines) if "Here are just a few" in line)
+    end = next(i for i, line in enumerate(lines) if line.startswith("Depending on which month"))
+    block = []
+    for line in lines[start + 1:end]:
+        if line.startswith("Each colour"):
+            continue
+        # The rose entry is a sentence: '... Roses symbolize Love and Good fortune. ...'
+        symbolized = re.search(r"symboli[sz]e (.+?)\.", line)
+        block.append(symbolized.group(1).replace(" and ", ", ") if symbolized else line)
+    records = []
+    for name, meaning in zip(block[0::2], block[1::2]):
+        records.append({"raw_name": re.sub(r"\(.*?\)", "", name).strip(), "meaning": clean_meaning(meaning.replace("/", ","))})
+    return records
+
+
 def collect_flower_meanings():
     """Download all flower sources and return one flat table of raw (name, meaning) records."""
     rows = []
@@ -328,6 +435,20 @@ def collect_flower_meanings():
         for record in parsers[name](html):
             rows.append({**record, "source": name, "source_url": url, "source_type": "web_page",
                          "era": "Modern", "reliability": reliability[name]})
+
+    # Sources added later are appended, so earlier record ids stay stable.
+    book_parsers = {"hooper_1845": parse_hooper, "ward_lock_1877": parse_ward_lock, "turner_1884": parse_turner}
+    for name, item_id in ARCHIVE_BOOKS.items():
+        text = download_file(archive_text_url(item_id), RAW_DIR / "archive" / f"{item_id}.txt")
+        for record in book_parsers[name](text):
+            rows.append({**record, "source": name, "source_url": f"https://archive.org/details/{item_id}",
+                         "source_type": "public_domain_book", "era": "Victorian", "reliability": "historical_primary"})
+    web_parsers = {"missouri": parse_missouri, "rhs": parse_rhs, "bfa": parse_bfa}
+    for name, url in EXTRA_WEB_SOURCES.items():
+        html = download_file(url, RAW_DIR / "web" / f"{name}.html")
+        for record in web_parsers[name](html):
+            rows.append({**record, "source": name, "source_url": url, "source_type": "web_page",
+                         "era": "Modern", "reliability": EXTRA_RELIABILITY[name]})
 
     frame = pd.DataFrame(rows)
     frame.insert(0, "record_id", range(1, len(frame) + 1))
