@@ -4,34 +4,34 @@
   "cpu_threads": 10,
   "emotion_model": "transformer_roberta_large_weighted",
   "requests_per_endpoint": 44,
-  "startup_seconds_including_imports": 4.88,
-  "process_rss_mb_after_startup": 1206,
-  "process_rss_mb_increase_from_startup": 1088,
+  "startup_seconds_including_imports": 5.81,
+  "process_rss_mb_after_startup": 1894,
+  "process_rss_mb_increase_from_startup": 1776,
   "gpu_peak_allocated_mb_during_requests": null,
   "latency": {
     "/v1/emotions": {
-      "mean_ms": 57.8,
-      "p50_ms": 56.3,
-      "p95_ms": 65.8,
-      "max_ms": 69.3
+      "mean_ms": 83.3,
+      "p50_ms": 83.3,
+      "p95_ms": 98.9,
+      "max_ms": 101.6
     },
     "/v1/flowers/recommend": {
-      "mean_ms": 2496.2,
-      "p50_ms": 2474.0,
-      "p95_ms": 2810.6,
-      "max_ms": 2925.6
+      "mean_ms": 861.8,
+      "p50_ms": 847.9,
+      "p95_ms": 1011.2,
+      "max_ms": 1159.9
     },
     "/v1/bouquets/generate": {
-      "mean_ms": 2541.4,
-      "p50_ms": 2524.9,
-      "p95_ms": 2867.9,
-      "max_ms": 2893.1
+      "mean_ms": 883.7,
+      "p50_ms": 884.3,
+      "p95_ms": 988.2,
+      "max_ms": 1033.4
     },
     "optimization_only": {
-      "mean_ms": 19.8,
-      "p50_ms": 15.9,
-      "p95_ms": 43.2,
-      "max_ms": 50.0
+      "mean_ms": 26.9,
+      "p50_ms": 20.6,
+      "p95_ms": 56.9,
+      "max_ms": 78.7
     }
   }
 }

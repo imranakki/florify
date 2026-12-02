@@ -219,16 +219,16 @@ The zero-shot model reacts to violent idioms as well: "I'd die for you", "I coul
 
 44 requests per endpoint through the FastAPI app:
 
-| | GPU (RTX 3060 Laptop) | CPU (16 threads) |
+| | GPU (RTX 3060 Laptop) | CPU (10 threads) |
 |---|---|---|
-| Startup, including imports | 5.3 s | 4.9 s |
-| Process memory after startup | 1,351 MB | 1,206 MB |
+| Startup, including imports | 5.3 s | 5.8 s |
+| Process memory after startup | 1,351 MB | 1,894 MB |
 | GPU memory, peak during requests | 2,391 MB | n/a |
-| `/v1/emotions` mean / P95 | 15.3 / 16.5 ms | 57.8 / 65.8 ms |
-| `/v1/bouquets/generate` mean / P95 | 77.8 / 111.6 ms | 2,541.4 / 2,867.9 ms |
-| Optimization alone mean / P95 | 20.3 / 46.9 ms | 19.8 / 43.2 ms |
+| `/v1/emotions` mean / P95 | 15.3 / 16.5 ms | 83.3 / 98.9 ms |
+| `/v1/bouquets/generate` mean / P95 | 77.8 / 111.6 ms | 883.7 / 988.2 ms |
+| Optimization alone mean / P95 | 20.3 / 46.9 ms | 26.9 / 56.9 ms |
 
-With RoBERTa-large and the meaning model. On CPU the zero-shot model dominates the time; `FLORIFY_MEANING=off` brings a bouquet to 106 ms (P95 131 ms) with keyword rules only. RoBERTa-large triples emotion latency against RoBERTa-base (6 to 15 ms on GPU, 17 to 57 ms on CPU).
+With RoBERTa-large and the meaning model. On CPU the zero-shot model dominates the time. Its checkpoint is stored in float16, which ran at 2,541 ms per bouquet on CPU in a first measurement. Loading it in float32 on CPU cut that to 884 ms with the same scores to three decimals. `FLORIFY_MEANING=off` brings a bouquet to 106 ms (P95 131 ms) with keyword rules only. On the free 2-core Hugging Face Space a bouquet takes 1.3 to 1.8 s. RoBERTa-large triples emotion latency against RoBERTa-base (6 to 15 ms on GPU, 17 to 57 ms on CPU).
 
 ## 10. Discussion
 

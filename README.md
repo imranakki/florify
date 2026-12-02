@@ -29,7 +29,7 @@ Victorian flower dictionaries and university extension pages, cited stem by stem
 | **140 flower and color pairs** | meanings collected from 13 sources (5 Victorian books, 8 modern references), every one cited in the output |
 | **100% of constraints met** | a CP-SAT optimizer picks whole stems under size, budget, color and variety limits |
 | **Meaning, not only mood** | a zero-shot model catches threats, distress and occasions the emotion model misses |
-| **78 ms per bouquet** | on a laptop GPU, or 106 ms on CPU with the meaning model off |
+| **78 ms per bouquet** | on a laptop GPU, 0.9 s on a 10-thread CPU, 1.3 to 1.8 s on the free 2-core Space |
 | **68 tests** | intent rules, solver constraints, API errors, harm routing, message collection, end-to-end citations |
 
 ## How it looks
@@ -167,7 +167,7 @@ The zero-shot model also reacts to violent idioms: "I'd die for you", "I could k
 
 ### Speed
 
-API latency (44 requests per endpoint, `POST /v1/bouquets/generate`): mean 78 ms and P95 112 ms on GPU with the meaning model, about 2.5 s on CPU with the meaning model, or 106 ms with `FLORIFY_MEANING=off`. Startup 5 s. Process memory 1.4 GB.
+API latency (44 requests per endpoint, `POST /v1/bouquets/generate`): mean 78 ms and P95 112 ms on GPU with the meaning model, mean 884 ms on a 10-thread CPU with the meaning model, or 106 ms with `FLORIFY_MEANING=off`. The meaning model ships in float16 and runs about 5 times slower on CPU in that format, so Florify loads it in float32 there. Startup 5 s. Process memory 1.4 GB.
 
 ## Project map
 
@@ -277,7 +277,7 @@ Copy `.env.example` to `.env` or export the variables:
 
 ## Deploy on Hugging Face Spaces
 
-The live app runs on a free CPU Space with the meaning model on, about 5 s per bouquet. The Space holds the app code and a Dockerfile that downloads the private emotion weights at build time. Add one Space secret, `HF_TOKEN`: a fine-grained token with read access to `imranakki/florify-models` and write access to `imranakki/florify-messages`. Kept messages land in that private dataset every 5 minutes, as JSONL files under `data/`.
+The live app runs on a free CPU Space with the meaning model on, 1.3 to 1.8 s per bouquet. The Space holds the app code and a Dockerfile that downloads the private emotion weights at build time. Add one Space secret, `HF_TOKEN`: a fine-grained token with read access to `imranakki/florify-models` and write access to `imranakki/florify-messages`. Kept messages land in that private dataset every 5 minutes, as JSONL files under `data/`.
 
 ## Docker
 
@@ -291,7 +291,7 @@ docker build --build-arg TORCH_INDEX=https://download.pytorch.org/whl/cu130 -t f
 docker run --gpus all -e FLORIFY_DEVICE=cuda -p 8000:8000 florify:gpu
 ```
 
-Build after training: the image copies `models/` and needs only the deployed model folder, the flower artifacts and the manifest. The CPU image is 6.3 GB (PyTorch, the 1.4 GB emotion model and the zero-shot meaning model) and starts offline in about 3 s. It sets `FLORIFY_MEANING=off` because the meaning model takes about 2.5 s per request on CPU. Pass `-e FLORIFY_MEANING=on` to enable it, or use the GPU image.
+Build after training: the image copies `models/` and needs only the deployed model folder, the flower artifacts and the manifest. The CPU image is 6.3 GB (PyTorch, the 1.4 GB emotion model and the zero-shot meaning model) and starts offline in about 3 s. The meaning model stays on, at about 0.9 s per bouquet on CPU. Pass `-e FLORIFY_MEANING=off` for keyword rules only, at about 0.1 s.
 
 ## API
 
@@ -326,7 +326,7 @@ for flower in response.json()["bouquet"]["flowers"]:
 
 Prices: the response always has `"estimated_price": null` and a warning, because no real price data exists. `demo_price_total` shows the demonstration total used for the budget check.
 
-Privacy: by default the API stores no request text, and Uvicorn access logs contain only the method, path and status. Setting `FLORIFY_COLLECT_REPO` turns on message collection for training: each `POST /v1/bouquets/generate` with `keep_message` true (the default) appends one row to a private Hugging Face dataset, with the message, the request options, the detected emotions, the notice code and the chosen flowers. Rows never hold an IP address or browser details. The web page shows a notice above the button and an opt-out box whenever collection is on. Messages flagged as harmful or self-harm are kept with their notice code, so review them before any training use.
+Privacy: by default the API stores no request text, and Uvicorn access logs contain only the method, path and status. Setting `FLORIFY_COLLECT_REPO` turns on message collection for training: each `POST /v1/bouquets/generate` with `keep_message` true (the default) appends one row to a private Hugging Face dataset, with the message, the request options, the detected emotions, the notice code and the chosen flowers. Rows never hold an IP address or browser details. The web page shows a short notice in the footer whenever collection is on. API clients can send `keep_message: false` to keep a message out. Messages flagged as harmful or self-harm are kept with their notice code, so review them before any training use.
 
 ## Tests
 

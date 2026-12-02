@@ -8,7 +8,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     HF_HOME=/app/.cache/huggingface \
     FLORIFY_DEVICE=cpu \
-    FLORIFY_MEANING=off
+    FLORIFY_MEANING=on
 
 WORKDIR /app
 COPY requirements.txt .

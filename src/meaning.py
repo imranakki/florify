@@ -67,9 +67,14 @@ def device():
     return 0 if torch.cuda.is_available() else -1
 
 
+def cpu_dtype(device_id):
+    """The checkpoint is stored in float16, which runs about 5 times slower than float32 on a CPU."""
+    return {"dtype": torch.float32} if device_id == -1 else {}
+
+
 def load_zeroshot():
     from transformers import pipeline
-    return pipeline("zero-shot-classification", model=ZEROSHOT_MODEL, device=device())
+    return pipeline("zero-shot-classification", model=ZEROSHOT_MODEL, device=device(), **cpu_dtype(device()))
 
 
 def load_toxic():
@@ -253,7 +258,8 @@ def load_meaning(device_name=None):
         device_id = device()
     else:
         device_id = 0 if str(device_name).startswith("cuda") else -1
-    classifier = pipeline("zero-shot-classification", model=config["zero_shot_model"], device=device_id)
+    classifier = pipeline("zero-shot-classification", model=config["zero_shot_model"], device=device_id,
+                          **cpu_dtype(device_id))
     return {"classifier": classifier, "thresholds": config["thresholds"]}
 
 

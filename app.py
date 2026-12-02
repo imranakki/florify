@@ -29,7 +29,7 @@ from src.recommender import embed, explain, recommend_flowers
 MAX_TEXT_LENGTH = int(os.getenv("FLORIFY_MAX_TEXT_LENGTH", "1000"))
 DEVICE = os.getenv("FLORIFY_DEVICE") or None
 MODEL_OVERRIDE = os.getenv("FLORIFY_MODEL") or None
-# The zero-shot meaning model adds about 25 ms per request on a GPU and about 2.5 s on a CPU.
+# The zero-shot meaning model adds about 25 ms per request on a GPU and about 0.8 s on a CPU.
 USE_MEANING = os.getenv("FLORIFY_MEANING", "on").lower() != "off"
 
 OCCASIONS = Literal["sympathy", "get_well", "apology", "reconciliation", "birthday", "anniversary", "wedding",
