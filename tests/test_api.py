@@ -82,3 +82,68 @@ def test_flowers_endpoints(client):
 def test_model_info(client):
     body = client.get("/v1/model/info").json()
     assert body["labels"][0] == "admiration" and len(body["thresholds"]) == 28
+
+
+def test_hostile_message_gets_a_notice_not_a_bouquet(client):
+    response = client.post("/v1/bouquets/generate", json={"text": "i hate you"})
+    assert response.status_code == 200
+    body = response.json()
+    assert body["notice"]["code"] == "hostile_message"
+    assert body["bouquet"]["flowers"] == [] and body["bouquet"]["emotional_alignment"] is None
+
+
+def test_web_ui_is_served(client):
+    page = client.get("/")
+    assert page.status_code == 200 and "What do you want your <em>flowers</em> to say?" in page.text
+    for path in ["/static/style.css", "/static/app.js", "/static/fonts/fraunces-latin.woff2"]:
+        assert client.get(path).status_code == 200
+
+
+def test_bouquet_flowers_carry_a_photo_or_none(client):
+    body = client.post("/v1/bouquets/generate", json={"text": "Thank you for everything you did for me."}).json()
+    for flower in body["bouquet"]["flowers"]:
+        if flower["image_url"]:
+            assert client.get(flower["image_url"]).status_code == 200
+            assert flower["image_credit"]["license"] and flower["image_credit"]["source"].startswith("https://commons.wikimedia.org/")
+        assert "cutout_url" in flower
+
+
+def test_harm_and_self_harm_get_their_own_notice(client):
+    harmful = client.post("/v1/bouquets/generate", json={"text": "i wish you die"}).json()
+    assert harmful["notice"]["code"] == "harmful_message" and harmful["bouquet"]["flowers"] == []
+    distress = client.post("/v1/bouquets/generate", json={"text": "i want to die"}).json()
+    assert distress["notice"]["code"] == "self_harm" and "988" in distress["notice"]["text"]
+
+
+class FakeCollector:
+    def __init__(self):
+        self.rows = []
+
+    def add(self, record):
+        self.rows.append(record)
+
+
+@pytest.fixture
+def collector(client):
+    from app import STATE
+    STATE["collector"] = fake = FakeCollector()
+    yield fake
+    STATE["collector"] = None
+
+
+def test_collection_keeps_message_and_answer(client, collector):
+    client.post("/v1/bouquets/generate", json={"text": "Thank you for always being there.", "occasion": "thank_you"})
+    row = collector.rows[-1]
+    assert row["text"] == "Thank you for always being there." and row["options"]["occasion"] == "thank_you"
+    assert row["flowers"] and row["notice"] is None
+    assert not {"ip", "client", "user_agent"} & set(row)
+
+
+def test_collection_respects_opt_out(client, collector):
+    client.post("/v1/bouquets/generate", json={"text": "Thank you for always being there.", "keep_message": False})
+    assert collector.rows == []
+
+
+def test_collection_flags_sensitive_messages(client, collector):
+    client.post("/v1/bouquets/generate", json={"text": "I want to die"})
+    assert collector.rows[-1]["notice"] == "self_harm"

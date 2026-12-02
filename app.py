@@ -6,33 +6,68 @@ Docs: http://localhost:8000/docs
 """
 
 import json
+import logging
 import os
 import time
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import Literal, Optional
 
+import pandas as pd
 from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
+from src.collect import message_record, start_collector
 from src.data_collection import GOEMOTIONS_LABELS
 from src.intent import extract_intent
+from src.meaning import read_meaning
 from src.pipeline import MODEL_VERSION, generate_bouquet, load_artifacts, predict_emotions
 from src.recommender import embed, explain, recommend_flowers
 
 MAX_TEXT_LENGTH = int(os.getenv("FLORIFY_MAX_TEXT_LENGTH", "1000"))
 DEVICE = os.getenv("FLORIFY_DEVICE") or None
 MODEL_OVERRIDE = os.getenv("FLORIFY_MODEL") or None
+# The zero-shot meaning model adds about 25 ms per request on a GPU and about 2.5 s on a CPU.
+USE_MEANING = os.getenv("FLORIFY_MEANING", "on").lower() != "off"
 
 OCCASIONS = Literal["sympathy", "get_well", "apology", "reconciliation", "birthday", "anniversary", "wedding",
-                    "romance", "congratulations", "thank_you", "celebration"]
+                    "romance", "congratulations", "thank_you", "celebration", "admiration", "friendship"]
 RELATIONSHIPS = Literal["romantic", "family", "friend", "professional"]
 STATE = {}
+WEB_DIR = Path(__file__).resolve().parent / "web"
+CREDITS_PATH = WEB_DIR / "images" / "credits.csv"
+
+
+def load_image_credits():
+    """Photo and credit per (flower, color), from the reviewed Wikimedia Commons choices."""
+    if not CREDITS_PATH.exists():
+        return {}
+    credits = pd.read_csv(CREDITS_PATH, keep_default_na=False)
+    cutouts = WEB_DIR / "images" / "cutouts"
+    return {(row.name, row.color): {"image_url": f"/static/images/{row.file}",
+                                    "cutout_url": f"/static/images/cutouts/{row.slug}.webp"
+                                    if (cutouts / f"{row.slug}.webp").exists() else None,
+                                    "author": row.author, "license": row.license,
+                                    "license_url": row.license_url, "source": row.source}
+            for row in credits.itertuples()}
+
+
+def add_image(flower):
+    """Attach image_url and image_credit; null means the UI shows a color swatch."""
+    credit = STATE.get("images", {}).get((flower["name"], flower["color"]))
+    flower["image_url"] = credit["image_url"] if credit else None
+    flower["cutout_url"] = credit["cutout_url"] if credit else None
+    flower["image_credit"] = {k: v for k, v in credit.items() if k not in ("image_url", "cutout_url")} if credit else None
+    return flower
 
 
 @asynccontextmanager
 async def lifespan(app):
-    STATE.update(load_artifacts(device=DEVICE, model_name=MODEL_OVERRIDE))
+    STATE.update(load_artifacts(device=DEVICE, model_name=MODEL_OVERRIDE, use_meaning=USE_MEANING))
+    STATE["images"] = load_image_credits()
+    STATE["collector"] = start_collector()
     yield
     STATE.clear()
 
@@ -81,6 +116,7 @@ class BouquetRequest(TextRequest):
     max_colors: Optional[int] = Field(None, ge=1, le=10)
     min_flowers: Optional[int] = Field(None, ge=1, le=20)
     max_per_flower: Optional[int] = Field(None, ge=1, le=100)
+    keep_message: bool = Field(True, description="Let Florify keep this message for training, when collection is on.")
 
 
 def elapsed_ms(start):
@@ -95,6 +131,8 @@ def health():
         "model_loaded": ready,
         "emotion_model": STATE.get("model_name"),
         "device": DEVICE or "auto",
+        "meaning_model": bool(STATE.get("meaning")),
+        "collecting_messages": bool(STATE.get("collector")),
         "startup_seconds": round(STATE.get("startup_seconds", 0.0), 2),
     }
 
@@ -116,8 +154,9 @@ def emotions(request: TextRequest):
 def recommend(request: RecommendRequest):
     start = time.perf_counter()
     probabilities, detected = predict_emotions(request.text, STATE)
+    meaning = read_meaning(request.text, STATE["meaning"]) if STATE.get("meaning") else None
     intent, target = extract_intent(request.text, probabilities, request.occasion, request.relationship,
-                                    request.romantic_intensity)
+                                    request.romantic_intensity, meaning)
     ranked = recommend_flowers(
         target, STATE["flowers"], STATE["reps"], intent, embed(STATE["encoder"], [request.text])[0],
         method=request.method, vectors=STATE["manifest"]["flower_representation"]["vectors"],
@@ -142,7 +181,7 @@ def recommend(request: RecommendRequest):
         "detected_emotions": detected,
         "intent": intent["summary"],
         "context": intent,
-        "flowers": flowers,
+        "flowers": [add_image(flower) for flower in flowers],
         "processing_time_ms": elapsed_ms(start),
     }
 
@@ -169,6 +208,14 @@ def generate(request: BouquetRequest):
         romantic_intensity=request.romantic_intensity, method=request.method, solver=request.solver,
         constraint_overrides=overrides,
     )
+    result["bouquet"]["flowers"] = [add_image(flower) for flower in result["bouquet"]["flowers"]]
+    if STATE.get("collector") and request.keep_message:
+        try:
+            STATE["collector"].add(message_record(request, result))
+        except Exception:
+            logging.getLogger("florify.collect").exception("Could not keep a message")
+    if result["notice"]:
+        return result  # 200: a valid request answered with an explanation instead of flowers
     if not result["bouquet"]["feasible"]:
         # 422: the request is valid JSON but no bouquet satisfies its constraints.
         return JSONResponse(status_code=422, content={"detail": "No bouquet satisfies the constraints.", **result})
@@ -180,7 +227,7 @@ def flower_record(row):
     record = json.loads(row.to_json())
     record["meanings"] = record.pop("meaning").split("; ")
     record.pop("meaning_sources", None)
-    return record
+    return add_image(record)
 
 
 @app.get("/v1/flowers")
@@ -219,3 +266,12 @@ def model_info():
         "flower_representation": manifest["flower_representation"],
         "prices": manifest["prices"],
     }
+
+
+# The web UI: one static page that calls the API above.
+app.mount("/static", StaticFiles(directory=WEB_DIR), name="static")
+
+
+@app.get("/", include_in_schema=False)
+def index():
+    return FileResponse(WEB_DIR / "index.html")
