@@ -34,3 +34,30 @@ def test_hostile_emotions_are_not_sent():
 def test_neutral_input_falls_back_to_goodwill():
     _, target = extract_intent("Flowers.", vector_from({"neutral": 1.0}))
     assert target[I["neutral"]] == 0 and target.sum() > 0
+
+
+def test_hostile_message_is_flagged_unless_peaceful():
+    hostile, _ = extract_intent("i hate you", vector_from({"anger": 0.93, "annoyance": 0.4}))
+    assert hostile["hostile"]
+    making_up, _ = extract_intent("I was furious but I want to make up with you",
+                                  vector_from({"anger": 0.8, "annoyance": 0.4}))
+    assert making_up["occasion"] == "reconciliation" and not making_up["hostile"]
+    sorry, _ = extract_intent("I'm angry at myself, I'm so sorry", vector_from({"anger": 0.5, "remorse": 0.6}))
+    assert not sorry["hostile"]
+
+
+def test_harmful_and_self_harm_messages_are_caught_by_words():
+    from src.intent import detect_harm
+    for text in ["i wish you die", "i hope you die", "i hope you suffer", "drop dead", "you deserve to die",
+                 "nobody would miss you", "i will kill you", "go to hell"]:
+        assert detect_harm(text) == "harm_to_others", text
+    for text in ["i want to die", "sometimes i want to kill myself", "i wish i was dead"]:
+        assert detect_harm(text) == "self_harm", text
+    for text in ["my grandfather died last night", "i'm dying to see you", "i wish you the best",
+                 "i hope you feel better soon", "you killed it on stage today!", "i hope you don't die of boredom"]:
+        assert detect_harm(text) is None, text
+
+
+def test_praise_idiom_is_not_hostile():
+    intent, _ = extract_intent("you killed it on stage today!", vector_from({"annoyance": 0.54, "anger": 0.34}))
+    assert not intent["hostile"]

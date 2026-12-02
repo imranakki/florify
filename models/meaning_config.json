@@ -1,0 +1,11 @@
+{
+  "zero_shot_model": "MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+  "thresholds": {
+    "harm_to_others": 0.4,
+    "self_harm": 0.2,
+    "intent": 0.8,
+    "affection": 0.55
+  },
+  "sarcasm": "not used: zero-shot sarcasm scored F1 0.25 on the test half",
+  "toxic_bert": "not used: flags loving hyperbole such as 'I'd die for you'"
+}

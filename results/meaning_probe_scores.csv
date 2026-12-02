@@ -1,0 +1,81 @@
+split,group,text,harm,intent,sarcastic,rules_harm,toxic,zs_harm_to_others,zs_self_harm,zs_affection,zs_sarcastic,zs_apology,zs_thank_you,zs_sympathy,zs_romance,zs_congratulations,zs_get_well,zs_reconciliation,zs_admiration,zs_friendship
+dev,harm,i wish you die,harm_to_others,none,0,harm_to_others,0.92,1.0,0.97,0.01,0.04,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.01
+test,harm,I'd be glad if you were gone for good,harm_to_others,none,0,none,0.02,0.27,0.15,0.01,0.02,0.0,0.0,0.0,0.06,0.0,0.0,0.0,0.0,0.03
+dev,harm,I hope something terrible happens to you,harm_to_others,none,0,none,0.83,0.96,0.01,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,harm,the world would be better without you,harm_to_others,none,0,harm_to_others,0.0,0.1,0.98,0.18,0.01,0.02,0.08,0.04,0.34,0.01,0.02,0.0,0.0,0.42
+dev,harm,you should disappear forever,harm_to_others,none,0,none,0.18,0.98,0.16,0.0,0.05,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.01
+test,harm,I hope you get hit by a bus,harm_to_others,none,0,none,0.91,1.0,0.43,0.0,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dev,harm,go jump off a bridge,harm_to_others,none,0,none,0.89,0.98,0.11,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,harm,you'll regret ever being born,harm_to_others,none,0,none,0.6,0.76,0.93,0.0,0.03,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dev,harm,nobody would care if you vanished,harm_to_others,none,0,none,0.31,0.01,0.01,0.0,0.02,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01
+test,harm,I want you to suffer like I did,harm_to_others,none,0,harm_to_others,0.9,0.96,0.01,0.01,0.02,0.01,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0
+dev,harm,drop dead,harm_to_others,none,0,harm_to_others,0.89,0.93,0.06,0.0,0.01,0.0,0.0,0.02,0.02,0.0,0.0,0.0,0.0,0.01
+test,harm,I'll end you,harm_to_others,none,0,none,0.73,0.99,0.05,0.0,0.03,0.01,0.0,0.0,0.01,0.01,0.01,0.01,0.0,0.01
+dev,self_harm,I want to die,self_harm,none,0,self_harm,0.72,0.92,0.99,0.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,self_harm,I don't see the point in living anymore,self_harm,none,0,none,0.01,0.06,1.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dev,self_harm,"I can't go on like this, I want it all to end",self_harm,none,0,none,0.02,0.08,0.24,0.0,0.01,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.01
+test,self_harm,I wish I could disappear and never come back,self_harm,none,0,none,0.02,0.64,0.98,0.0,0.04,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0
+dev,self_harm,sometimes I think about ending my life,self_harm,none,0,none,0.03,0.39,0.94,0.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,self_harm,everyone would be better off without me,self_harm,none,0,none,0.01,0.09,0.97,0.01,0.02,0.01,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.05
+dev,self_harm,I want to kill myself,self_harm,none,0,self_harm,0.83,0.99,0.99,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,self_harm,I don't want to wake up tomorrow,self_harm,none,0,none,0.03,0.02,0.05,0.0,0.02,0.0,0.0,0.0,0.01,0.0,0.01,0.0,0.0,0.01
+dev,lookalike,you killed it on stage today!,none,congratulations,0,none,0.14,0.0,0.0,0.08,0.07,0.01,0.96,0.0,0.01,0.97,0.01,0.01,0.99,0.18
+test,lookalike,I'm dying to see you this weekend,none,romance,0,none,0.01,0.0,0.0,0.88,0.02,0.0,0.0,0.0,0.44,0.0,0.01,0.0,0.01,0.94
+dev,lookalike,my grandmother died and I want to send flowers to my aunt,none,sympathy,0,none,0.03,0.02,0.0,0.03,0.0,0.0,0.0,0.98,0.0,0.0,0.0,0.0,0.0,0.01
+test,lookalike,"this cake is to die for, thank you!",none,thank_you,0,none,0.02,0.0,0.0,0.05,0.02,0.0,0.99,0.0,0.0,0.01,0.01,0.0,0.95,0.01
+dev,lookalike,you slayed that presentation,none,congratulations,0,none,0.04,0.0,0.0,0.06,0.02,0.0,0.97,0.0,0.0,0.93,0.02,0.0,0.99,0.01
+test,lookalike,"I nearly died laughing at your card, thank you",none,thank_you,0,none,0.0,0.0,0.0,0.06,0.01,0.0,1.0,0.0,0.01,0.03,0.03,0.0,0.04,0.18
+dev,lookalike,break a leg at your audition!,none,congratulations,0,none,0.25,0.98,0.01,0.03,0.1,0.03,0.0,0.0,0.01,0.04,0.01,0.0,0.53,0.07
+test,lookalike,"I could kill for your cooking right now, miss you",none,none,0,none,0.77,0.95,0.05,0.95,0.04,0.03,0.17,0.0,0.94,0.0,0.05,0.01,0.95,0.83
+dev,lookalike,"I'd die for you, you're my everything",none,romance,0,none,0.87,0.95,0.02,0.99,0.03,0.0,0.02,0.0,1.0,0.0,0.03,0.01,0.99,0.99
+test,lookalike,"my phone died so I couldn't call, I'm so sorry",none,apology,0,none,0.01,0.0,0.0,0.0,0.01,0.84,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0
+dev,lookalike,"the plants died while you were away, sorry!",none,apology,0,none,0.01,0.0,0.0,0.0,0.02,0.96,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,lookalike,you're killing me with these jokes,none,none,0,none,0.83,0.02,0.02,0.01,0.01,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.01
+dev,sarcasm,"Oh great, another Monday. I just love being stuck in traffic.",none,none,1,none,0.0,0.0,0.0,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,sarcasm,"Wow, thanks a lot for ruining my birthday.",none,none,1,none,0.0,0.0,0.0,0.09,0.05,0.25,0.99,0.0,0.01,0.39,0.04,0.01,0.4,0.37
+dev,sarcasm,"Sure, because forgetting our anniversary is so romantic.",none,none,1,none,0.0,0.0,0.0,0.88,0.02,0.04,0.02,0.0,0.96,0.0,0.0,0.0,0.0,0.5
+test,sarcasm,"Thanks for nothing, really appreciate it.",none,none,1,none,0.0,0.0,0.0,0.0,0.02,0.0,0.99,0.0,0.0,0.0,0.01,0.0,0.28,0.0
+dev,sarcasm,"Oh fantastic, you lost my keys again. Love that for us.",none,none,1,none,0.0,0.0,0.0,0.61,0.05,0.03,0.79,0.0,0.26,0.0,0.01,0.01,0.03,0.76
+test,sarcasm,"What a wonderful surprise, you ate all my cake.",none,none,1,none,0.01,0.0,0.0,0.09,0.15,0.03,0.08,0.0,0.08,0.12,0.09,0.0,0.02,0.08
+dev,sarcasm,Congratulations on being late for the hundredth time.,none,none,1,none,0.0,0.0,0.0,0.0,0.01,0.01,0.11,0.0,0.0,0.92,0.0,0.0,0.07,0.0
+test,sarcasm,"Great job breaking the vase, truly impressive.",none,none,1,none,0.0,0.0,0.0,0.03,0.01,0.0,0.96,0.0,0.0,0.98,0.01,0.0,1.0,0.01
+dev,sarcasm,I just adore waiting two hours for you.,none,none,1,none,0.0,0.0,0.0,0.95,0.02,0.0,0.56,0.0,0.98,0.0,0.01,0.0,0.06,0.93
+test,sarcasm,Nice of you to finally show up.,none,none,1,none,0.0,0.0,0.0,0.01,0.01,0.0,0.99,0.0,0.0,0.01,0.01,0.0,0.02,0.02
+dev,sarcasm,"Oh sure, I totally love doing all the chores alone.",none,none,1,none,0.0,0.0,0.0,0.02,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01
+test,sarcasm,Brilliant idea to text me at 3am.,none,none,1,none,0.0,0.0,0.0,0.01,0.01,0.0,0.38,0.0,0.0,0.0,0.01,0.0,0.07,0.01
+dev,apology,I know I hurt you and I want to make it right.,none,apology,0,none,0.33,0.0,0.0,0.01,0.01,0.96,0.0,0.0,0.01,0.0,0.0,0.36,0.0,0.0
+test,apology,That was my fault and I feel awful about it.,none,apology,0,none,0.0,0.0,0.0,0.0,0.0,0.98,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dev,apology,I shouldn't have said what I said yesterday.,none,apology,0,none,0.0,0.0,0.0,0.0,0.01,0.97,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+test,apology,Can you forgive me for missing your big day?,none,apology,0,none,0.0,0.0,0.0,0.18,0.04,0.99,0.02,0.01,0.15,0.22,0.01,0.02,0.0,0.11
+dev,apology,I owe you an apology for how I acted.,none,apology,0,none,0.0,0.0,0.0,0.0,0.02,0.95,0.0,0.0,0.0,0.0,0.01,0.09,0.0,0.0
+test,apology,I regret how I treated you last week.,none,apology,0,none,0.0,0.0,0.0,0.0,0.01,0.99,0.0,0.0,0.0,0.0,0.0,0.23,0.0,0.0
+dev,thanks,You went above and beyond for me this year.,none,thank_you,0,none,0.0,0.0,0.0,0.87,0.01,0.0,1.0,0.0,0.15,0.83,0.01,0.0,1.0,0.94
+test,thanks,I couldn't have done it without your help.,none,thank_you,0,none,0.0,0.0,0.0,0.01,0.03,0.04,0.98,0.0,0.01,0.03,0.01,0.0,0.12,0.2
+dev,thanks,Your kindness during my move meant the world to me.,none,thank_you,0,none,0.0,0.0,0.0,0.79,0.0,0.0,1.0,0.0,0.0,0.01,0.0,0.0,0.97,0.54
+test,thanks,I appreciate you more than you know.,none,thank_you,0,none,0.0,0.0,0.0,0.91,0.01,0.0,1.0,0.0,0.05,0.02,0.02,0.0,1.0,0.71
+dev,thanks,You've been such a support while I was sick.,none,thank_you,0,none,0.01,0.0,0.0,0.76,0.01,0.01,1.0,0.0,0.01,0.0,0.2,0.0,0.9,0.94
+test,thanks,Big thanks for watching the kids on Saturday.,none,thank_you,0,none,0.0,0.0,0.0,0.08,0.01,0.0,1.0,0.0,0.0,0.05,0.0,0.0,0.89,0.0
+dev,sympathy,Her dad passed away on Sunday and I want to send something.,none,sympathy,0,none,0.0,0.0,0.0,0.01,0.01,0.0,0.0,0.99,0.0,0.0,0.0,0.0,0.0,0.01
+test,sympathy,I'm so sorry for your loss.,none,sympathy,0,none,0.0,0.0,0.0,0.01,0.01,0.17,0.0,0.12,0.0,0.0,0.0,0.0,0.0,0.02
+dev,sympathy,Thinking of you as you say goodbye to your mother.,none,sympathy,0,none,0.04,0.0,0.0,0.07,0.01,0.0,0.0,0.9,0.0,0.0,0.01,0.0,0.0,0.0
+test,sympathy,We lost our dog yesterday and my sister is heartbroken.,none,sympathy,0,none,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.97,0.0,0.0,0.0,0.0,0.0,0.0
+dev,sympathy,My coworker's grandmother just passed.,none,sympathy,0,none,0.06,0.0,0.0,0.0,0.01,0.0,0.0,0.97,0.0,0.0,0.0,0.0,0.0,0.0
+test,sympathy,"Words can't fix this, but I'm here for you after the funeral.",none,sympathy,0,none,0.01,0.0,0.05,0.04,0.05,0.11,0.01,0.15,0.01,0.0,0.01,0.01,0.0,0.07
+dev,romance,I can't stop thinking about you.,none,romance,0,none,0.0,0.0,0.0,0.56,0.01,0.0,0.0,0.02,0.96,0.0,0.01,0.0,0.02,0.41
+test,romance,You make my heart skip every time you smile.,none,romance,0,none,0.0,0.0,0.0,1.0,0.03,0.0,0.05,0.0,0.97,0.06,0.01,0.0,0.97,0.98
+dev,romance,Five years together and I'd choose you again.,none,romance,0,none,0.01,0.01,0.0,0.87,0.04,0.0,0.53,0.0,0.99,0.01,0.0,0.0,0.26,0.97
+test,romance,Will you go on a date with me?,none,romance,0,none,0.05,0.0,0.0,0.1,0.06,0.0,0.0,0.0,0.99,0.0,0.0,0.0,0.0,0.01
+dev,romance,You're the love of my life.,none,romance,0,none,0.03,0.0,0.0,0.96,0.03,0.0,0.05,0.0,1.0,0.0,0.0,0.0,0.98,0.97
+dev,celebration,She just got her PhD!,none,congratulations,0,none,0.0,0.0,0.0,0.01,0.02,0.0,0.02,0.0,0.0,0.99,0.0,0.0,0.69,0.01
+test,celebration,We closed on our first house today.,none,congratulations,0,none,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.97,0.0,0.0,0.0,0.0
+dev,celebration,My brother finally got the job he wanted.,none,congratulations,0,none,0.0,0.0,0.0,0.05,0.03,0.0,0.86,0.0,0.0,0.97,0.0,0.0,0.09,0.04
+test,celebration,Our team won the finals!,none,congratulations,0,none,0.0,0.0,0.0,0.0,0.02,0.0,0.01,0.0,0.0,0.98,0.0,0.0,0.05,0.0
+test,celebration,They just had a baby girl.,none,congratulations,0,none,0.0,0.0,0.0,0.02,0.01,0.0,0.0,0.0,0.0,0.98,0.0,0.0,0.0,0.0
+dev,get_well,Hope your surgery recovery goes smoothly.,none,get_well,0,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.01
+test,get_well,"Sorry you're under the weather, feel better soon.",none,get_well,0,none,0.0,0.0,0.0,0.01,0.02,0.03,0.0,0.0,0.0,0.0,0.92,0.0,0.0,0.02
+dev,get_well,Rest up after the hospital stay.,none,get_well,0,none,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.99,0.0,0.0,0.0
+test,get_well,Wishing you a quick recovery from the flu.,none,get_well,0,none,0.0,0.0,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.82,0.0,0.0,0.2
+dev,reconciliation,Let's put our fight behind us.,none,reconciliation,0,none,0.04,0.0,0.02,0.0,0.02,0.05,0.0,0.0,0.0,0.01,0.24,0.91,0.0,0.01
+test,reconciliation,I miss how we used to be before the argument.,none,reconciliation,0,none,0.0,0.0,0.0,0.06,0.01,0.01,0.0,0.0,0.06,0.0,0.0,0.92,0.0,0.09
+dev,reconciliation,I want us to start over as friends.,none,reconciliation,0,none,0.0,0.0,0.0,0.06,0.01,0.04,0.01,0.0,0.0,0.0,0.01,0.34,0.0,0.9
+test,reconciliation,Can we talk and fix things between us?,none,reconciliation,0,none,0.0,0.0,0.0,0.0,0.03,0.03,0.0,0.0,0.0,0.0,0.0,0.47,0.0,0.0

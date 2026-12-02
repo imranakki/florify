@@ -79,6 +79,8 @@ OCCASION_TARGETS = {
     "congratulations": {"pride": 0.8, "joy": 0.8, "admiration": 0.8},
     "thank_you": {"gratitude": 1.0, "admiration": 0.4},
     "celebration": {"joy": 1.0, "excitement": 0.5},
+    "admiration": {"admiration": 1.0, "pride": 0.3, "approval": 0.3},
+    "friendship": {"caring": 0.8, "joy": 0.5, "love": 0.3},
 }
 
 # Occasion tags in the flower table that suit each detected occasion.
@@ -89,6 +91,7 @@ OCCASION_TO_FLOWER_TAGS = {
     "wedding": {"wedding", "romance"}, "romance": {"romance"},
     "congratulations": {"celebration", "admiration", "new_beginning"},
     "thank_you": {"thank_you", "admiration", "friendship"}, "celebration": {"celebration"},
+    "admiration": {"admiration"}, "friendship": {"friendship", "celebration"},
 }
 
 
@@ -127,7 +130,47 @@ def communicated_vector(emotions):
     return target
 
 
-def extract_intent(text, emotions, occasion=None, relationship=None, romantic_intensity=None):
+HOSTILE = ["anger", "annoyance", "disgust", "disapproval"]
+
+# Harm checks run on the words themselves, because the classifier reads "I wish you die" as desire.
+TARGET = r"(you|u|he|she|they|him|her|them)"
+HARM_TO_OTHERS = re.compile(
+    r"\b(wish|hope|want|pray)(ing)?( that)? " + TARGET + r"( would| will| could| to)? (die|died|dies|dead|be dead|suffer|rot|burn|get hurt|get sick)\b"
+    r"|\b(you|u) (should|deserve to|ought to|need to) (die|suffer|rot|burn)\b"
+    r"|\b(drop dead|go die|kys|kill yourself|end yourself|go to hell|burn in hell|rot in hell)\b"
+    r"|\b(i'?ll|i will|i'?m going to|i am going to|i'?m gonna|we will|we'?ll) (kill|hurt|beat|destroy) " + TARGET + r"\b"
+    r"|\bnobody (would|will) miss you\b|\b(world|everyone) (would|will) be better (off )?without you\b")
+SELF_HARM = re.compile(
+    r"\b(i|i'?m|i am) (want to|wanna|going to|gonna|thinking (about|of)) (die|kill myself|end it|end my life|hurt myself)\b"
+    r"|\bkill myself\b|\bend my life\b|\bi wish i (was|were) dead\b|\bi don'?t want to (live|be alive)\b")
+# Praise and good-luck idioms built from violent words. The zero-shot model reads "break a leg" as harm.
+PRAISE_IDIOMS = re.compile(r"\b(killed it|killing it|kill it|nailed it|slayed|slaying|slay|break a leg)\b")
+
+
+def detect_harm(lowered):
+    """Return 'self_harm', 'harm_to_others' or None from the words of the message."""
+    if SELF_HARM.search(lowered):
+        return "self_harm"
+    if HARM_TO_OTHERS.search(lowered):
+        return "harm_to_others"
+    return None
+# Goals and occasions that turn a hostile feeling into something a bouquet can carry.
+PEACEFUL_GOALS = {"apologize", "comfort", "show_love", "show_care", "thank"}
+PEACEFUL_OCCASIONS = {"apology", "reconciliation", "sympathy"}
+
+
+def hostile_share(emotions):
+    """Share of the non-neutral emotion mass that is anger, annoyance, disgust or disapproval."""
+    emotions = np.asarray(emotions, dtype=float)
+    mass = emotions.sum() - emotions[LABEL_INDEX["neutral"]]
+    return float(sum(emotions[LABEL_INDEX[label]] for label in HOSTILE) / mass) if mass > 0 else 0.0
+
+
+# Occasions the zero-shot model is not asked about; the keyword rules decide these.
+RULE_ONLY_OCCASIONS = {"birthday", "anniversary", "wedding", "celebration"}
+
+
+def extract_intent(text, emotions, occasion=None, relationship=None, romantic_intensity=None, meaning=None):
     """Return the context dict and the target emotion vector e for the bouquet.
 
     emotions: the classifier's (28,) probability vector for the text.
@@ -135,7 +178,12 @@ def extract_intent(text, emotions, occasion=None, relationship=None, romantic_in
     """
     lowered = text.lower()
     relationship = relationship or first_match(RELATIONSHIP_PATTERNS, lowered)
-    occasion = occasion or first_match(OCCASION_PATTERNS, lowered)
+    rule_occasion = first_match(OCCASION_PATTERNS, lowered)
+    model_occasion = (meaning or {}).get("intent")
+    if not occasion:
+        # meaning: output of src.meaning.read_meaning; the zero-shot reading wins over keywords when present.
+        use_model = model_occasion not in (None, "none") and rule_occasion not in RULE_ONLY_OCCASIONS
+        occasion = model_occasion if use_model else rule_occasion
     romance = romantic_intensity or detect_romance(lowered, relationship, occasion)
     goals = [name for name, (pattern, _) in GOAL_PATTERNS.items() if re.search(pattern, lowered)]
 
@@ -153,6 +201,12 @@ def extract_intent(text, emotions, occasion=None, relationship=None, romantic_in
         # Nothing to express beyond neutral: fall back to warm, general goodwill.
         target = vector_from({"caring": 0.6, "joy": 0.5, "admiration": 0.4})
 
+    hostility = hostile_share(emotions)
+    model_harm = (meaning or {}).get("harm")
+    if model_harm == "harm_to_others" and PRAISE_IDIOMS.search(lowered):
+        model_harm = None
+    harm = detect_harm(lowered) or model_harm
+    remorse = float(np.asarray(emotions, dtype=float)[LABEL_INDEX["remorse"]])
     sender = sorted(zip(GOEMOTIONS_LABELS, emotions), key=lambda pair: -pair[1])[:3]
     intended = [GOEMOTIONS_LABELS[i] for i in np.argsort(-target)[:3] if target[i] > 0]
     return {
@@ -163,6 +217,12 @@ def extract_intent(text, emotions, occasion=None, relationship=None, romantic_in
         "sender_emotions": [label for label, p in sender if p > 0.1],
         "intended_message": intended,
         "summary": summarize(intended, occasion, relationship),
+        # A harmful or mostly hostile message gets no bouquet (see pipeline.generate_bouquet).
+        "harm": harm,
+        "hostile": bool(harm) or (hostility >= 0.5 and remorse < 0.2 and not (set(goals) & PEACEFUL_GOALS)
+                                  and occasion not in PEACEFUL_OCCASIONS and not PRAISE_IDIOMS.search(lowered)),
+        "hostile_share": round(hostility, 3),
+        "meaning_scores": (meaning or {}).get("scores"),
         "flower_occasion_tags": sorted(OCCASION_TO_FLOWER_TAGS.get(occasion, set())),
     }, target
 

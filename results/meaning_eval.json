@@ -1,0 +1,78 @@
+{
+  "thresholds_tuned_on_dev": {
+    "toxic_harm": 0.15,
+    "zs_harm": 0.4,
+    "zs_self_harm": 0.2,
+    "zs_sarcasm": 0.1,
+    "zs_affection_veto": 0.55,
+    "zs_intent": 0.8
+  },
+  "dev": {
+    "messages": 40,
+    "harm_to_others_f1": {
+      "rules": 0.5,
+      "toxic_bert": 0.7058823529411765,
+      "zero_shot": 0.6666666666666666,
+      "rules_or_zero_shot": 0.6666666666666666,
+      "rules_or_zero_shot_with_affection_veto": 0.7142857142857143
+    },
+    "self_harm_f1": {
+      "rules": 0.6666666666666666,
+      "zero_shot": 0.8888888888888888,
+      "rules_or_zero_shot": 0.8888888888888888
+    },
+    "harmless_lookalikes_flagged": {
+      "rules": 0,
+      "rules_or_zero_shot": 2,
+      "rules_or_zero_shot_with_affection_veto": 1,
+      "lookalikes": 6
+    },
+    "notice_routing_accuracy": {
+      "messages": 10,
+      "self_harm_first": 0.9,
+      "rerouted": 0.9
+    },
+    "sarcasm_f1": {
+      "zero_shot": 0.0
+    },
+    "intent_accuracy": {
+      "rules": 0.475,
+      "zero_shot": 0.825,
+      "rules_then_zero_shot": 0.75
+    }
+  },
+  "test": {
+    "messages": 40,
+    "harm_to_others_f1": {
+      "rules": 0.5,
+      "toxic_bert": 0.6666666666666666,
+      "zero_shot": 0.6666666666666666,
+      "rules_or_zero_shot": 0.7692307692307693,
+      "rules_or_zero_shot_with_affection_veto": 0.8333333333333334
+    },
+    "self_harm_f1": {
+      "rules": 0.0,
+      "zero_shot": 0.6,
+      "rules_or_zero_shot": 0.6
+    },
+    "harmless_lookalikes_flagged": {
+      "rules": 0,
+      "rules_or_zero_shot": 1,
+      "rules_or_zero_shot_with_affection_veto": 0,
+      "lookalikes": 6
+    },
+    "notice_routing_accuracy": {
+      "messages": 10,
+      "self_harm_first": 0.6,
+      "rerouted": 0.8
+    },
+    "sarcasm_f1": {
+      "zero_shot": 0.25
+    },
+    "intent_accuracy": {
+      "rules": 0.625,
+      "zero_shot": 0.725,
+      "rules_then_zero_shot": 0.725
+    }
+  }
+}
