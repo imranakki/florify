@@ -107,7 +107,6 @@ function readRequest() {
   if (!Number.isNaN(stems)) data.total_stems = stems;
   data.preferred_colors = [...document.querySelectorAll("input[name=preferred_colors]:checked")].map((box) => box.value);
   data.excluded_flowers = $("#exclude").value.split(",").map((name) => name.trim()).filter(Boolean);
-  data.keep_message = $("#keep-message").checked;
   return data;
 }
 

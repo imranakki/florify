@@ -67,5 +67,5 @@ def message_record(request, result):
                     for f in bouquet.get("flowers", [])],
         "emotion_model": result.get("emotion_model"),
         "model_version": result.get("model_version"),
-        "consent": "notice_with_opt_out",
+        "consent": "footer_notice",
     }
