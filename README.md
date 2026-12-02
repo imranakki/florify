@@ -55,9 +55,9 @@ Bouquets on 44 author-written scenarios (automatic proxy metrics, no human ratin
 | Random | 0.183 | 0.239 | 15.3% | 48% |
 | Rule-based (occasion tags) | 0.243 | 0.909 | 8.5% | 89% |
 | Hybrid ranking, even split | 0.292 | 0.858 | 1.1% | 59% |
-| Hybrid + CP-SAT (deployed) | 0.306 | 0.722 | 0.9% | 100% |
+| Hybrid + CP-SAT (deployed) | 0.284 | 0.820 | 1.5% | 100% |
 
-Hybrid + CP-SAT beats random and rule-based alignment (Wilcoxon p < 0.001). The optimizer trades some occasion fit for emotion match; see notebook 09.
+Hybrid + CP-SAT beats random (p < 0.001) and rule-based (p = 0.002) alignment. The optimizer includes an occasion term tuned on 22 separate development scenarios; the term raised occasion fit from 0.72 to 0.82 (bereavement from 0.58 to 1.00) for 0.02 less alignment. See notebook 09.
 
 API latency (44 requests per endpoint, `POST /v1/bouquets/generate`): mean 44 ms and P95 76 ms on GPU, mean 60 ms and P95 89 ms on CPU. Startup 4 s. Process memory 1.2 GB.
 
@@ -106,6 +106,7 @@ Hand-written project files, all labeled as such:
 - `data/raw/manual/bouquet_catalog.csv`: 72 bouquet flowers with aliases, scientific names, roles and **demonstration prices** (no real price data was available).
 - `data/raw/manual/symbolism_rules.json`: meaning-to-emotion and meaning-to-occasion rules.
 - `data/raw/manual/evaluation_scenarios.csv`: 44 synthetic test messages.
+- `data/raw/manual/dev_scenarios.csv`: 22 separate synthetic messages, used only to tune the optimizer's occasion weight.
 - `data/raw/manual/flower_validation.csv`, `difficult_cases.csv`, `emotion_descriptions.json`.
 - `data/raw/manual/codex_phrase_labels.csv`: emotion labels for the 357 meaning phrases, proposed offline by Codex as a second annotator. Codex saw only the phrase text (prompt and schema in `docs/`). The API never calls Codex. On the 32-flower check: rules 0.94 top-1, rules and Codex averaged 0.91, Codex alone 0.78.
 
@@ -144,7 +145,15 @@ uvicorn app:app --host 0.0.0.0 --port 8000
 
 Smaller GPUs: add `--batch-size 16 --grad-accumulation 2`. Google Colab or Kaggle: clone the repo, run the same commands in a cell with `!`.
 
-Model weights are not in git (they total about 1.3 GB). Steps 2 and 3 recreate them.
+Model weights are not in git (they total about 1.3 GB). They live in the private Hugging Face repo `imranakki/florify-models`. With access, skip training:
+
+```bash
+hf auth login                              # once, with a token allowed to read the repo
+python -m src.download_models              # deployed model only (480 MB)
+python -m src.download_models --all        # every trained model plus the SamLowe reference
+```
+
+Without access, steps 2 and 3 recreate them.
 
 ### Configuration
 

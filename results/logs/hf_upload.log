@@ -1,0 +1,9 @@
+/opt/anaconda3/lib/python3.14/site-packages/huggingface_hub/hf_api.py:11477: UserWarning: Warnings while validating metadata in README.md:
+- empty or missing yaml metadata in repo card
+  warnings.warn(f"Warnings while validating metadata in README.md:\n{message}")
+uploaded baseline
+uploaded bilstm
+uploaded transformer_distilroberta_base
+uploaded transformer_roberta_base
+uploaded transformer_roberta_base_weighted
+DONE

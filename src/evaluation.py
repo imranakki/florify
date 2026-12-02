@@ -51,14 +51,14 @@ def rule_based_ranking(flowers, reps, intent):
     return table.sort_values(["score", "flower_id"], ascending=[False, True]).reset_index(drop=True)
 
 
-def bouquet_for(method, text, artifacts, rng, total_stems=12, budget=50.0, n_simple=4):
+def bouquet_for(method, text, artifacts, rng, total_stems=12, budget=50.0, n_simple=4, overrides=None):
     """Return (chosen flowers, stem counts, constraint dict, intent, seconds)."""
     start = time.perf_counter()
     flowers, reps = artifacts["flowers"], artifacts["reps"]
     vectors = artifacts["manifest"]["flower_representation"]["vectors"]
     probabilities, _ = predict_emotions(text, artifacts)
     intent, target = extract_intent(text, probabilities)
-    constraints = default_constraints(total_stems, budget)
+    constraints = {**default_constraints(total_stems, budget), **(overrides or {})}
 
     if method == "random":
         chosen = flowers.sample(n_simple, random_state=int(rng.integers(1 << 30))).reset_index(drop=True)
@@ -144,6 +144,25 @@ def export_human_form(bouquets, seed=42):
     out.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(form_rows).to_csv(out / "rating_form.csv", index=False)
     pd.DataFrame(key_rows).to_csv(out / "answer_key_do_not_share.csv", index=False)
+
+
+OCCASION_WEIGHT_GRID = [0.0, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0, 3.0]
+
+
+def tune_occasion_weight(artifacts, scenarios, grid=OCCASION_WEIGHT_GRID):
+    """Pick mu on the development scenarios: maximize mean NLP alignment + mean occasion fit."""
+    rows = []
+    for mu in grid:
+        for _, scenario in scenarios.iterrows():
+            text_embedding = embed(artifacts["encoder"], [scenario["text"]])[0]
+            chosen, x, constraints, _, _ = bouquet_for("hybrid_cpsat", scenario["text"], artifacts, None,
+                                                       overrides={"occasion_weight": mu})
+            metrics = score_bouquet(chosen, x, constraints, scenario, artifacts, text_embedding)
+            rows.append({"occasion_weight": mu, "scenario_id": scenario["scenario_id"], **metrics})
+    table = pd.DataFrame(rows).groupby("occasion_weight")[
+        ["alignment_nlp", "alignment_rule", "occasion_fit", "inappropriate_share", "constraints_met"]].mean()
+    table["criterion"] = table["alignment_nlp"] + table["occasion_fit"]
+    return table, float(table["criterion"].idxmax())
 
 
 def main():

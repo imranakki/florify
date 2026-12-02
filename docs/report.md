@@ -115,7 +115,9 @@ with $\phi$ the MiniLM sentence embedding, $\nu_i$, $\gamma_i$, $\rho_i$ the sha
 
 ## 8. Optimization
 
-$$\min_{\mathbf x \in \mathbb Z^n_{\ge 0}} \Big\lVert \hat{\mathbf e} - \frac{1}{N}\sum_i x_i \hat{\mathbf f}_i \Big\rVert_1 - \frac{\lambda}{N}\sum_i x_i r_i$$
+$$\min_{\mathbf x \in \mathbb Z^n_{\ge 0}} \Big\lVert \hat{\mathbf e} - \frac{1}{N}\sum_i x_i \hat{\mathbf f}_i \Big\rVert_1 - \frac{1}{N}\sum_i x_i\,(\lambda r_i + \mu\,o_i)$$
+
+with $r_i$ the ranking score, $o_i = 1$ when the flower's meanings fit the detected occasion, $\lambda = 0.2$, and $\mu = 1.2$. $\mu$ was tuned on 22 development scenarios (`data/raw/manual/dev_scenarios.csv`) with a criterion fixed in advance (mean NLP alignment plus mean occasion fit). Occasion fit on the development set rose from 0.659 at $\mu = 0$ to 0.712 at $\mu = 1.2$ and stayed flat above.
 
 subject to $\sum_i x_i = N$, $\sum_i p_i x_i \le B$, $x_i \le \min(\text{stock}_i, \lceil N/2 \rceil)$, at least 3 flowers, at most 3 named colors, at least 1 focal stem, at most 40% filler. Solved greedily (baseline) and exactly with CP-SAT after scaling by 1000 and adding deviation variables $d_j \ge |T_j - \sum_i x_i F_{ij}|$. Soft constraints relax in a fixed order when infeasible; size and budget never relax.
 
@@ -152,7 +154,7 @@ Rules and Codex agree on the top label of 62.5% of phrases (Cohen's kappa 0.588,
 
 ### 9.3 Optimization
 
-On the 44 scenarios (12 stems, CAD 50 demonstration budget), CP-SAT reaches an objective lower or equal to greedy in 98% of scenarios (strictly lower in 89%), with mean alignment 0.808 against 0.791. Both always satisfy every constraint. CP-SAT takes a median 17 ms, greedy 1.4 ms. On synthetic problems with 40 candidates and up to 48 stems, CP-SAT stays below 150 ms median.
+On the 44 scenarios (12 stems, CAD 50 demonstration budget), CP-SAT reaches an objective lower or equal to greedy in 98% of scenarios (strictly lower in 75%), with mean alignment 0.774 against 0.755. Both always satisfy every constraint. CP-SAT takes a median 14 ms, greedy 1.4 ms. On synthetic problems with 40 candidates and up to 48 stems, CP-SAT stays below 150 ms median.
 
 ### 9.4 Bouquets
 
@@ -163,10 +165,12 @@ On the 44 scenarios (12 stems, CAD 50 demonstration budget), CP-SAT reaches an o
 | emotion | 0.482 | 0.298 | 0.636 | 0.000 | 0.614 | 4.0 |
 | semantic | 0.419 | 0.252 | 0.574 | 0.034 | 0.477 | 4.0 |
 | hybrid | 0.471 | 0.292 | 0.858 | 0.011 | 0.591 | 4.0 |
-| hybrid_greedy | 0.517 | 0.291 | 0.752 | 0.008 | 1.000 | 5.1 |
-| hybrid_cpsat | 0.530 | 0.306 | 0.722 | 0.009 | 1.000 | 4.8 |
+| hybrid_greedy | 0.513 | 0.275 | 0.860 | 0.008 | 1.000 | 4.6 |
+| hybrid_cpsat | 0.525 | 0.284 | 0.820 | 0.015 | 1.000 | 4.5 |
 
-Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (38 of 44, p < 0.001), rule_based (36 of 44, p < 0.001) and semantic (33 of 44, p = 0.0005). Differences against emotion-only ranking (p = 0.29) and hybrid with even split (p = 0.31) are not significant.
+Before the occasion term ($\mu = 0$), `hybrid_cpsat` scored 0.530 / 0.306 alignment, 0.722 occasion fit (bereavement 0.58) and 0.9% inappropriate stems. With $\mu = 1.2$, bereavement occasion fit reaches 1.00.
+
+Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (37 of 44, p < 0.001), rule_based (32 of 44, p = 0.002) and semantic (29 of 44, p = 0.03). Differences against emotion-only ranking (p = 0.43) and hybrid with even split (p = 0.52) are small, slightly negative and not significant.
 
 ### 9.5 Serving
 
@@ -184,7 +188,7 @@ Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (38 of 44, p <
 ## 10. Discussion
 
 - The ranking does most of the emotional work. Optimization adds guarantees (size, budget, color, diversity, focal and filler rules) and a small, non-significant alignment gain.
-- The optimizer lowers occasion fit (0.858 to 0.722, bereavement 1.00 to 0.58) because its objective rewards emotion match and sees occasion only through the relevance term. A future version should add occasion fit to the objective explicitly and tune its weight on a separate development set, not on these 44 scenarios.
+- Without an occasion term, the optimizer lowered occasion fit (0.858 to 0.722, bereavement 1.00 to 0.58), because its objective rewarded emotion match only. Adding $\mu\,o_i$, tuned on a separate development set, raised occasion fit to 0.820 and bereavement to 1.00, at a cost of 0.022 in NLP alignment.
 - Intent translation matters more than raw classifier accuracy for bouquets. "I'm sad she lost someone" has 0.86 sadness, yet the target becomes 58% caring, and the bouquet follows.
 - Class weighting was the single largest classifier improvement. Rare emotions such as grief matter far more for flowers than for Reddit comments.
 
@@ -201,7 +205,7 @@ Paired Wilcoxon tests on NLP alignment: hybrid_cpsat beats random (38 of 44, p <
 ## 12. Future work
 
 1. Collect the human ratings and florist feedback, then fit the hybrid weights and $\lambda$ on those ratings.
-2. Add occasion fit to the optimizer objective.
+2. Tune $\lambda$ and $\mu$ jointly on human ratings instead of proxy metrics.
 3. Add non-Western symbolism sources and a `culture` request field.
 4. Replace demonstration prices with a supplier price feed.
 5. Fine-tune the classifier further on gift-message text once labeled examples exist.

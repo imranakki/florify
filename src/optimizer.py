@@ -3,13 +3,14 @@
 Problem (vectors are L1-normalized so the bouquet and the target are both distributions):
 
     b = (1/N) sum_i x_i f_i
-    minimize  ||e - b||_1  -  lambda * (1/N) sum_i x_i r_i
+    minimize  ||e - b||_1  -  (1/N) sum_i x_i (lambda r_i + mu o_i)
     subject to  sum_i x_i = N,  sum_i p_i x_i <= B,  0 <= x_i <= min(stock_i, max_per_flower),
                 at least min_flowers distinct flowers, at most max_colors colors,
                 at least min_focal focal stems, at most max_filler_share filler stems.
 
-r_i is the ranking score of flower i. lambda keeps the optimizer from picking flowers that fit the
-emotion mix but ranked poorly on meaning or occasion.
+r_i is the ranking score of flower i and o_i is 1 when its meanings fit the detected occasion.
+lambda keeps well-ranked flowers in the bouquet; mu keeps occasion-appropriate flowers in it. mu was
+tuned on the development scenarios (data/raw/manual/dev_scenarios.csv), never on the test scenarios.
 
 Two solvers:
     greedy_bouquet:  adds one stem at a time, the stem that lowers the objective most.
@@ -22,6 +23,7 @@ import numpy as np
 
 SCALE = 1000
 DEMO_STOCK = 24
+OCCASION_WEIGHT = 1.2
 
 
 def default_constraints(total_stems=12, budget=None):
@@ -34,6 +36,7 @@ def default_constraints(total_stems=12, budget=None):
         "min_focal": 1,
         "max_filler_share": 0.4,
         "relevance_weight": 0.2,
+        "occasion_weight": OCCASION_WEIGHT,
     }
 
 
@@ -42,9 +45,15 @@ def normalize_rows(matrix):
     return np.divide(matrix, sums, out=np.zeros_like(matrix, dtype=float), where=sums > 0)
 
 
-def objective(x, F, e, relevance, N, lam):
+def stem_bonus(candidates, c):
+    """Reward per stem of flower i: lambda * r_i + mu * o_i."""
+    occasion = candidates.get("occasion", np.zeros(len(candidates["relevance"])))
+    return c["relevance_weight"] * candidates["relevance"] + c.get("occasion_weight", 0.0) * occasion
+
+
+def objective(x, F, e, bonus, N):
     b = x @ F / N
-    return np.abs(e - b).sum() - lam * (x @ relevance) / N
+    return np.abs(e - b).sum() - (x @ bonus) / N
 
 
 def check_constraints(x, candidates, c):
@@ -74,6 +83,7 @@ def greedy_bouquet(candidates, target, constraints):
     c = constraints
     F = normalize_rows(candidates["vectors"])
     e = target / target.sum()
+    bonus = stem_bonus(candidates, c)
     N, n = c["total_stems"], len(F)
     upper = np.minimum(candidates["stock"], c["max_per_flower"])
     is_focal = candidates["role"] == "focal"
@@ -103,7 +113,7 @@ def greedy_bouquet(candidates, target, constraints):
                 continue
             trial = x.copy()
             trial[i] += 1
-            value = objective(trial, F, e, candidates["relevance"], step + 1, c["relevance_weight"])
+            value = objective(trial, F, e, bonus, step + 1)
             if value < best_value:
                 best, best_value = i, value
         if best is None:
@@ -115,7 +125,7 @@ def greedy_bouquet(candidates, target, constraints):
         "x": x,
         "status": "feasible" if not problems else "infeasible",
         "violations": problems,
-        "objective": float(objective(x, F, e, candidates["relevance"], N, c["relevance_weight"])) if x.sum() else None,
+        "objective": float(objective(x, F, e, bonus, N)) if x.sum() else None,
         "l1_distance": float(np.abs(e - x @ F / N).sum()) if x.sum() == N else None,
         "seconds": time.perf_counter() - start,
         "solver": "greedy",
@@ -134,7 +144,7 @@ def cpsat_bouquet(candidates, target, constraints, time_limit=5.0):
     F_int = np.rint(F * SCALE).astype(int)
     # The target for sum_i x_i F_ij is N * e_j, scaled to integers.
     T_int = np.rint(e * N * SCALE).astype(int)
-    relevance_int = np.rint(c["relevance_weight"] * SCALE * candidates["relevance"]).astype(int)
+    bonus_int = np.rint(SCALE * stem_bonus(candidates, c)).astype(int)
     upper = np.minimum(candidates["stock"], c["max_per_flower"]).astype(int)
 
     model = cp_model.CpModel()
@@ -171,7 +181,7 @@ def cpsat_bouquet(candidates, target, constraints, time_limit=5.0):
         model.Add(d >= int(T_int[j]) - weighted_sum)
         model.Add(d >= weighted_sum - int(T_int[j]))
         deviations.append(d)
-    model.Minimize(sum(deviations) - sum(int(r) * x[i] for i, r in enumerate(relevance_int)))
+    model.Minimize(sum(deviations) - sum(int(r) * x[i] for i, r in enumerate(bonus_int)))
 
     solver = cp_model.CpSolver()
     solver.parameters.max_time_in_seconds = time_limit
@@ -188,7 +198,7 @@ def cpsat_bouquet(candidates, target, constraints, time_limit=5.0):
         "x": x_values,
         "status": status_name,
         "violations": check_constraints(x_values, candidates, c),
-        "objective": float(objective(x_values, F, e, candidates["relevance"], N, c["relevance_weight"])),
+        "objective": float(objective(x_values, F, e, stem_bonus(candidates, c), N)),
         "l1_distance": float(np.abs(e - x_values @ F / N).sum()),
         "seconds": time.perf_counter() - start,
         "solver": "cpsat",
@@ -206,6 +216,7 @@ def make_candidates(ranked, vectors, flower_index, stock=DEMO_STOCK):
         "color": ranked["color"].to_numpy(),
         "role": ranked["role"].to_numpy(),
         "relevance": np.clip(ranked["score"].to_numpy(dtype=float), 0, None),
+        "occasion": ranked["occasion_score"].to_numpy(dtype=float) if "occasion_score" in ranked else np.zeros(len(ranked)),
     }
 
 

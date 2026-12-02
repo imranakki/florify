@@ -1,0 +1,23 @@
+scenario_id,category,text,expected_emotions,expected_flower_tags,romantic_ok
+101,romantic,You are the first thing I think about every morning.,love|desire,romance,1
+102,romantic,I want my wife to know I still adore her after all these years.,love|admiration,romance|wedding,1
+103,friendship,"My friend has had a rough month, I want to remind her she's not alone.",caring|love,friendship,0
+104,friendship,Sending something cheerful to my college buddy just because.,joy|caring,friendship|celebration,0
+105,gratitude,Thank you for driving me to all my appointments this year.,gratitude|caring,thank_you|friendship,0
+106,gratitude,I owe my aunt so much for raising me and I want to thank her.,gratitude|love,thank_you|admiration,0
+107,apology,I'm sorry I missed your graduation. I feel terrible about it.,remorse|sadness,apology,0
+108,apology,Please accept my apology for the harsh words yesterday.,remorse|caring,apology|friendship,0
+109,bereavement,I'm so sorry for the loss of your mother. Thinking of you.,caring|grief|sadness,sympathy,0
+110,bereavement,Our neighbor's husband passed away and we want to send our sympathy.,caring|grief,sympathy,0
+111,celebration,We just bought our first house!,joy|excitement|pride,celebration|new_beginning,0
+112,celebration,Congratulations on your new baby girl!,joy|love|optimism,celebration|new_beginning,0
+113,birthday,Happy birthday to my little brother!,joy|love,celebration|friendship,0
+114,birthday,Wishing my mentor a wonderful birthday.,joy|admiration,celebration|admiration,0
+115,admiration,I'm in awe of how my sister raised three kids on her own.,admiration|love,admiration,0
+116,admiration,Your art show was stunning. You are so talented.,admiration|joy,admiration|celebration,0
+117,reconciliation,"I know we both said things we regret, can we start over?",remorse|optimism|caring,apology|new_beginning,0
+118,reconciliation,I want to end the silence between me and my old friend.,caring|remorse,apology|friendship,0
+119,mixed,"I'm thrilled about your wedding but sad I can't be there.",joy|sadness|love,wedding|celebration,0
+120,mixed,"Relieved your surgery went well, but still worried about you.",relief|caring|nervousness,new_beginning|friendship,0
+121,professional,Thank you to the volunteers who organized the charity event.,gratitude|admiration,thank_you|admiration,0
+122,professional,Best wishes to my colleague on her retirement.,joy|gratitude|admiration,celebration|admiration|thank_you,0
