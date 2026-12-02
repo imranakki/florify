@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Florify: turn a message into a bouquet</title>
+  <meta name="description" content="Write what you want to say. Florify reads the feeling and builds a bouquet from flowers with documented meanings.">
+  <link rel="preload" href="/static/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css?v=4">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash of the wrong colors.
+    const saved = localStorage.getItem("florify-theme");
+    if (saved) document.documentElement.dataset.theme = saved;
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#composer">Skip to the message box</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="Florify home">Florify</a>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">
+      <span class="theme-toggle__label">Dark mode</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="composer" id="composer" aria-labelledby="composer-title">
+      <div class="composer__main">
+      <h1 id="composer-title">What do you want your <em>flowers</em> to say?</h1>
+      <p class="composer__lead">Write it the way you would say it out loud. Florify reads the feeling and gathers flowers whose meanings are on record, each one with its reason.</p>
+
+      <form id="bouquet-form" novalidate>
+        <label class="field-label" for="message">Your message</label>
+        <textarea id="message" name="text" rows="4" maxlength="1000" required
+                  placeholder="Drop your message here..." aria-describedby="message-count message-error"></textarea>
+        <div class="message-meta">
+          <p class="field-error" id="message-error" role="alert" hidden></p>
+          <span class="char-count" id="message-count" aria-live="polite">0 / 1000</span>
+        </div>
+
+        <details class="details-panel">
+          <summary>Add details <span class="summary-hint">occasion, recipient, size, colors</span></summary>
+          <div class="details-grid">
+            <div class="field">
+              <label class="field-label" for="occasion">Occasion</label>
+              <select id="occasion" name="occasion">
+                <option value="">Detect from my message</option>
+                <option value="thank_you">Thank you</option>
+                <option value="birthday">Birthday</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="romance">Romance</option>
+                <option value="apology">Apology</option>
+                <option value="reconciliation">Making up</option>
+                <option value="sympathy">Sympathy</option>
+                <option value="get_well">Get well</option>
+                <option value="congratulations">Congratulations</option>
+                <option value="wedding">Wedding</option>
+                <option value="celebration">Celebration</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="relationship">Who is it for?</label>
+              <select id="relationship" name="relationship">
+                <option value="">Detect from my message</option>
+                <option value="friend">A friend</option>
+                <option value="family">Family</option>
+                <option value="romantic">A partner</option>
+                <option value="professional">Someone from work</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="stems">Number of stems</label>
+              <input id="stems" name="total_stems" type="number" inputmode="numeric" min="1" max="100" step="1" value="12">
+            </div>
+            <fieldset class="field field--wide">
+              <legend class="field-label">Colors you like</legend>
+              <div class="color-picks" id="color-picks"></div>
+            </fieldset>
+            <div class="field field--wide">
+              <label class="field-label" for="exclude">Flowers to leave out</label>
+              <input id="exclude" name="excluded_flowers" type="text" placeholder="For example: lily, carnation">
+              <p class="field-help">Separate names with commas.</p>
+            </div>
+          </div>
+        </details>
+
+        <div class="keep" id="keep" hidden>
+          <p class="keep__notice">Florify keeps the messages you send, with the bouquet it made, to train better models. Leave out names and private details.</p>
+          <div class="keep__choice">
+            <input type="checkbox" id="keep-message" checked>
+            <label for="keep-message">Keep my message for training</label>
+          </div>
+        </div>
+
+        <button class="cta" type="submit" id="submit">Make my bouquet</button>
+      </form>
+      </div>
+
+      <div class="examples" id="examples">
+        <p class="examples__title">Or begin with one of these</p>
+        <ul class="examples__list" role="list"></ul>
+      </div>
+    </section>
+
+    <section class="status" id="status" aria-live="polite" hidden></section>
+
+    <section class="result" id="result" aria-labelledby="result-title" hidden>
+      <h2 id="result-title" class="visually-hidden" tabindex="-1">Your bouquet</h2>
+      <div class="result__top">
+        <div class="bouquet" id="fan" aria-hidden="true"></div>
+        <div class="result__summary">
+          <p class="result__eyebrow" id="result-intent"></p>
+          <p class="result__headline" id="result-headline"></p>
+          <dl class="facts" id="facts"></dl>
+        </div>
+      </div>
+
+      <h3 class="section-title">The flowers, one by one</h3>
+      <ul class="tags" id="tags" role="list"></ul>
+
+      <section class="why" aria-labelledby="why-title">
+        <h3 class="section-title" id="why-title">Does it say what you meant?</h3>
+        <p class="why__verdict" id="why-verdict"></p>
+        <p class="mix__legend" aria-hidden="true"><span class="mix__key mix__key--got">What the flowers say</span><span class="mix__key mix__key--aim">What your message says</span></p>
+        <ul class="mix" id="mix" role="list"></ul>
+        <p class="why__extra" id="why-extra"></p>
+        <p class="why__extra" id="why-left-out"></p>
+      </section>
+
+      <section class="notes" aria-labelledby="notes-title">
+        <h3 class="section-title" id="notes-title">Good to know</h3>
+        <ul id="notes" role="list"></ul>
+      </section>
+
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ul id="credits" role="list"></ul>
+      </details>
+    </section>
+  </main>
+
+  <dialog class="flower-dialog" id="flower-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" class="flower-dialog__close-row">
+      <button class="icon-button" value="close" aria-label="Close details">Close</button>
+    </form>
+    <div id="dialog-body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Meanings come from five 19th century flower dictionaries and eight modern references, cited on every flower. Photos from Wikimedia Commons under their own licenses.</p>
+  </footer>
+
+  <script src="/static/app.js?v=4" type="module"></script>
+</body>
+</html>
